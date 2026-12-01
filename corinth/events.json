@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-11-28",
+ "updated": "2026-12-01",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -386,59 +386,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/2nd-annual-santas-christmas-market/12244/"
   },
   {
-   "id": "2026-11-28-dynamo-vs-san-jose-earthquakes",
-   "category": "dynamo",
-   "title": "Houston Dynamo FC vs. San Jose Earthquakes",
-   "startDate": "2026-11-28",
-   "startTime": "13:30",
-   "location": "Shell Energy Stadium, Houston",
-   "tag": "Home",
-   "tv": "Apple TV",
-   "sourceURL": "https://mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-round-one-best-of-3-series"
-  },
-  {
-   "id": "2026-11-28-meangreen-bb-vs-boise-state",
-   "category": "meangreen-bb",
-   "title": "Mean Green vs. Boise State",
-   "startDate": "2026-11-28",
-   "location": "Idaho Falls, ID",
-   "tag": "Neutral site",
-   "sourceURL": "https://meangreensports.com/sports/mens-basketball/schedule",
-   "startTime": "14:30"
-  },
-  {
-   "id": "2026-11-28-meangreen-vs-uab",
-   "category": "meangreen",
-   "title": "Mean Green vs. UAB",
-   "startDate": "2026-11-28",
-   "location": "DATCU Stadium, Denton",
-   "tag": "Home",
-   "sourceURL": "https://meangreensports.com/sports/football/schedule",
-   "startTime": "15:00"
-  },
-  {
-   "id": "2026-11-28-rockets-vs-76ers",
-   "category": "rockets",
-   "title": "Rockets vs. 76ers",
-   "startDate": "2026-11-28",
-   "startTime": "19:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
-   "id": "2026-11-28-fcdallas-at-portland-timbers",
-   "category": "fcdallas",
-   "title": "FC Dallas at Portland Timbers",
-   "startDate": "2026-11-28",
-   "startTime": "21:30",
-   "location": "Providence Park, Portland",
-   "tag": "Away",
-   "tv": "Apple TV, FS1, FOX Deportes",
-   "sourceURL": "https://www.fcdallas.com/news/fc-dallas-kickoff-times-and-dates-set-for-audi-2026-mls-cup-playoffs-round-one-best-of-3-series-against-the-portland-timbers"
-  },
-  {
    "id": "2026-11-29-basically-basie-big-band-at-harvest-house",
    "category": "music",
    "title": "Basically Basie Big Band at Harvest House",
@@ -464,85 +411,6 @@
    "location": "Bramblitt's Yellow Dog Art Bar & Gallery, 219 E Hickory St., Denton",
    "description": "Bring a plant, trade it for something new, and stick around to paint with us! 🌿 Plant Swap | Sunday, November 29, 3–5 p.m. Bring a healthy plant, rooted cutting, or a few cuttings to share. If you know the plant’s nam…",
    "sourceURL": "https://www.discoverdenton.com/event/plant-swap-and-painting-%40-yellow-dog/12545/"
-  },
-  {
-   "id": "2026-11-29-texans-vs-ravens",
-   "category": "texans",
-   "title": "Texans vs. Ravens",
-   "startDate": "2026-11-29",
-   "location": "NRG Stadium, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.houstontexans.com/schedule/",
-   "startTime": "12:00",
-   "tv": "CBS"
-  },
-  {
-   "id": "2026-11-29-spurs-vs-celtics",
-   "category": "spurs",
-   "title": "Spurs vs. Celtics",
-   "startDate": "2026-11-29",
-   "startTime": "15:00",
-   "location": "Frost Bank Center, San Antonio",
-   "tag": "Home",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
-  },
-  {
-   "id": "2026-11-29-meangreen-bb-vs-drake",
-   "category": "meangreen-bb",
-   "title": "Mean Green vs. Drake",
-   "startDate": "2026-11-29",
-   "location": "Idaho Falls, ID",
-   "tag": "Neutral site",
-   "sourceURL": "https://meangreensports.com/sports/mens-basketball/schedule",
-   "startTime": "17:30"
-  },
-  {
-   "title": "LDE PTA Elf Shelf Holiday Store",
-   "startDate": "2026-11-30",
-   "startTime": "08:30",
-   "endTime": "15:00",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2026-11-30-lde-pta-elf-shelf-holiday-store"
-  },
-  {
-   "id": "2026-11-30-rockets-vs-lakers",
-   "category": "rockets",
-   "title": "Rockets vs. Lakers",
-   "startDate": "2026-11-30",
-   "startTime": "18:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
-   "id": "2026-11-30-spurs-at-bucks",
-   "category": "spurs",
-   "title": "Spurs at Bucks",
-   "startDate": "2026-11-30",
-   "startTime": "19:00",
-   "location": "Fiserv Forum, Milwaukee",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
-  },
-  {
-   "id": "2026-11-30-mavs-vs-celtics",
-   "category": "mavs",
-   "title": "Mavericks vs. Celtics",
-   "startDate": "2026-11-30",
-   "startTime": "19:00",
-   "location": "American Airlines Center, Dallas",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "KFAA 29 or MavsTV+"
   },
   {
    "title": "Guyer golf vs. Heath Invitational",
@@ -719,7 +587,7 @@
    "category": "hs-basketball",
    "location": "Heritage High School",
    "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "09:00",
+   "startTime": "10:30",
    "tags": [
     "school:lake-dallas-hs"
    ],
@@ -1003,6 +871,17 @@
    ],
    "audience": "local",
    "id": "sch-mcnair-es-2026-12-05-goal-game-day"
+  },
+  {
+   "id": "2026-12-05-meangreen-at-utsa",
+   "category": "meangreen",
+   "title": "Mean Green at UTSA",
+   "startDate": "2026-12-05",
+   "location": "San Antonio, TX",
+   "tag": "Away",
+   "sourceURL": "https://meangreensports.com/sports/football/schedule",
+   "startTime": "19:00",
+   "tv": "ABC"
   },
   {
    "id": "2026-12-06-meangreen-bb-vs-mississippi-valley-state",
@@ -3890,6 +3769,34 @@
    "tv": "Space City Home Network"
   },
   {
+   "title": "Lake Dallas boys soccer vs. Gainesville GHS",
+   "startDate": "2027-01-28",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "LDHS Falcon Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "18:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-01-28-lake-dallas-boys-soccer-vs-gainesville-ghs"
+  },
+  {
+   "title": "Lake Dallas girls soccer at Gainesville",
+   "startDate": "2027-01-28",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Gainesville High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "18:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-01-28-lake-dallas-girls-soccer-at-gainesville"
+  },
+  {
    "id": "2027-01-28-meangreen-bb-at-utsa",
    "category": "meangreen-bb",
    "title": "Mean Green at UTSA",
@@ -3928,6 +3835,20 @@
    "id": "sch-corinth-es-2027-01-29-leadership-assembly"
   },
   {
+   "title": "Guyer girls basketball vs. Hebron",
+   "startDate": "2027-01-29",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Guyer Main Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "18:00",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2027-01-29-guyer-girls-basketball-vs-hebron"
+  },
+  {
    "id": "2027-01-29-mavs-vs-pistons",
    "category": "mavs",
    "title": "Mavericks vs. Pistons",
@@ -3937,6 +3858,20 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "KFAA 29 or MavsTV+"
+  },
+  {
+   "title": "Guyer boys basketball vs. Hebron",
+   "startDate": "2027-01-29",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Guyer Main Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "19:15",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2027-01-29-guyer-boys-basketball-vs-hebron"
   },
   {
    "id": "2027-01-29-rockets-vs-magic",
@@ -4635,6 +4570,17 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
+   "id": "2027-02-20-austinfc-vs-fc-dallas",
+   "category": "austinfc",
+   "title": "Austin FC vs. FC Dallas",
+   "startDate": "2027-02-20",
+   "startTime": "19:00",
+   "location": "Q2 Stadium, Austin",
+   "tag": "Home",
+   "tv": "Apple TV",
+   "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
    "id": "2027-02-20-dynamo-vs-sporting-kansas-city",
    "category": "dynamo",
    "title": "Houston Dynamo FC vs. Sporting Kansas City",
@@ -4655,17 +4601,6 @@
    "tag": "Away",
    "tv": "Apple TV",
    "sourceURL": "https://www.fcdallas.com/news/fc-dallas-announces-2027-mls-sprint-season-schedule"
-  },
-  {
-   "id": "2027-02-20-austinfc-vs-fc-dallas",
-   "category": "austinfc",
-   "title": "Austin FC vs. FC Dallas",
-   "startDate": "2027-02-20",
-   "startTime": "19:00",
-   "location": "Q2 Stadium, Austin",
-   "tag": "Home",
-   "tv": "Apple TV",
-   "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
   },
   {
    "id": "2027-02-20-horns-bb-at-oklahoma",
@@ -4939,6 +4874,17 @@
    "tv": "KFAA 29 or MavsTV+"
   },
   {
+   "id": "2027-03-03-austinfc-vs-colorado-rapids",
+   "category": "austinfc",
+   "title": "Austin FC vs. Colorado Rapids",
+   "startDate": "2027-03-03",
+   "startTime": "19:00",
+   "location": "Q2 Stadium, Austin",
+   "tag": "Home",
+   "tv": "Apple TV",
+   "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
    "id": "2027-03-03-dynamo-vs-vancouver-whitecaps-fc",
    "category": "dynamo",
    "title": "Houston Dynamo FC vs. Vancouver Whitecaps FC",
@@ -4959,17 +4905,6 @@
    "tag": "Home",
    "tv": "Apple TV",
    "sourceURL": "https://www.fcdallas.com/news/fc-dallas-announces-2027-mls-sprint-season-schedule"
-  },
-  {
-   "id": "2027-03-03-austinfc-vs-colorado-rapids",
-   "category": "austinfc",
-   "title": "Austin FC vs. Colorado Rapids",
-   "startDate": "2027-03-03",
-   "startTime": "19:00",
-   "location": "Q2 Stadium, Austin",
-   "tag": "Home",
-   "tv": "Apple TV",
-   "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
   },
   {
    "id": "2027-03-03-rockets-vs-pelicans",
@@ -5048,17 +4983,6 @@
    "tv": "SEC Network"
   },
   {
-   "id": "2027-03-06-dynamo-at-st-louis-city-sc",
-   "category": "dynamo",
-   "title": "Houston Dynamo FC at St. Louis CITY SC",
-   "startDate": "2027-03-06",
-   "startTime": "19:00",
-   "location": "Energizer Park, St. Louis",
-   "tag": "Away",
-   "tv": "Apple TV",
-   "sourceURL": "https://houstondynamofc.com/news/houston-dynamo-fc-announce-2027-mls-sprint-season-schedule"
-  },
-  {
    "id": "2027-03-06-austinfc-vs-seattle-sounders-fc",
    "category": "austinfc",
    "title": "Austin FC vs. Seattle Sounders FC",
@@ -5068,6 +4992,17 @@
    "tag": "Home",
    "tv": "Apple TV",
    "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
+   "id": "2027-03-06-dynamo-at-st-louis-city-sc",
+   "category": "dynamo",
+   "title": "Houston Dynamo FC at St. Louis CITY SC",
+   "startDate": "2027-03-06",
+   "startTime": "19:00",
+   "location": "Energizer Park, St. Louis",
+   "tag": "Away",
+   "tv": "Apple TV",
+   "sourceURL": "https://houstondynamofc.com/news/houston-dynamo-fc-announce-2027-mls-sprint-season-schedule"
   },
   {
    "id": "2027-03-06-fcdallas-at-san-diego-fc",
@@ -5562,17 +5497,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-27-fcdallas-vs-vancouver-whitecaps-fc",
-   "category": "fcdallas",
-   "title": "FC Dallas vs. Vancouver Whitecaps FC",
-   "startDate": "2027-03-27",
-   "startTime": "19:00",
-   "location": "Toyota Stadium, Frisco",
-   "tag": "Home",
-   "tv": "Apple TV",
-   "sourceURL": "https://www.fcdallas.com/news/fc-dallas-announces-2027-mls-sprint-season-schedule"
-  },
-  {
    "id": "2027-03-27-austinfc-vs-los-angeles-football-club",
    "category": "austinfc",
    "title": "Austin FC vs. Los Angeles Football Club",
@@ -5582,6 +5506,17 @@
    "tag": "Home",
    "tv": "Apple TV",
    "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
+   "id": "2027-03-27-fcdallas-vs-vancouver-whitecaps-fc",
+   "category": "fcdallas",
+   "title": "FC Dallas vs. Vancouver Whitecaps FC",
+   "startDate": "2027-03-27",
+   "startTime": "19:00",
+   "location": "Toyota Stadium, Frisco",
+   "tag": "Home",
+   "tv": "Apple TV",
+   "sourceURL": "https://www.fcdallas.com/news/fc-dallas-announces-2027-mls-sprint-season-schedule"
   },
   {
    "id": "2027-03-27-astros-vs-rangers",
@@ -5846,17 +5781,6 @@
    "startTime": "18:15"
   },
   {
-   "id": "2027-04-03-dynamo-vs-austin-fc",
-   "category": "dynamo",
-   "title": "Houston Dynamo FC vs. Austin FC",
-   "startDate": "2027-04-03",
-   "startTime": "19:00",
-   "location": "Shell Energy Stadium, Houston",
-   "tag": "Home",
-   "tv": "Apple TV",
-   "sourceURL": "https://houstondynamofc.com/news/houston-dynamo-fc-announce-2027-mls-sprint-season-schedule"
-  },
-  {
    "id": "2027-04-03-austinfc-at-houston-dynamo-fc",
    "category": "austinfc",
    "title": "Austin FC at Houston Dynamo FC",
@@ -5866,6 +5790,17 @@
    "tag": "Away",
    "tv": "Apple TV",
    "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
+   "id": "2027-04-03-dynamo-vs-austin-fc",
+   "category": "dynamo",
+   "title": "Houston Dynamo FC vs. Austin FC",
+   "startDate": "2027-04-03",
+   "startTime": "19:00",
+   "location": "Shell Energy Stadium, Houston",
+   "tag": "Home",
+   "tv": "Apple TV",
+   "sourceURL": "https://houstondynamofc.com/news/houston-dynamo-fc-announce-2027-mls-sprint-season-schedule"
   },
   {
    "id": "2027-04-03-fcdallas-at-los-angeles-football-club",
@@ -6334,17 +6269,6 @@
    "startTime": "18:15"
   },
   {
-   "id": "2027-04-17-fcdallas-at-seattle-sounders-fc",
-   "category": "fcdallas",
-   "title": "FC Dallas at Seattle Sounders FC",
-   "startDate": "2027-04-17",
-   "startTime": "19:00",
-   "location": "Lumen Field, Seattle",
-   "tag": "Away",
-   "tv": "Apple TV",
-   "sourceURL": "https://www.fcdallas.com/news/fc-dallas-announces-2027-mls-sprint-season-schedule"
-  },
-  {
    "id": "2027-04-17-austinfc-vs-sporting-kansas-city",
    "category": "austinfc",
    "title": "Austin FC vs. Sporting Kansas City",
@@ -6354,6 +6278,17 @@
    "tag": "Home",
    "tv": "Apple TV",
    "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
+   "id": "2027-04-17-fcdallas-at-seattle-sounders-fc",
+   "category": "fcdallas",
+   "title": "FC Dallas at Seattle Sounders FC",
+   "startDate": "2027-04-17",
+   "startTime": "19:00",
+   "location": "Lumen Field, Seattle",
+   "tag": "Away",
+   "tv": "Apple TV",
+   "sourceURL": "https://www.fcdallas.com/news/fc-dallas-announces-2027-mls-sprint-season-schedule"
   },
   {
    "id": "2027-04-18-rangers-vs-cardinals",
@@ -6509,6 +6444,17 @@
    "startTime": "18:10"
   },
   {
+   "id": "2027-04-24-austinfc-at-minnesota-united-fc",
+   "category": "austinfc",
+   "title": "Austin FC at Minnesota United FC",
+   "startDate": "2027-04-24",
+   "startTime": "19:00",
+   "location": "Allianz Field, St. Paul",
+   "tag": "Away",
+   "tv": "Apple TV",
+   "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
    "id": "2027-04-24-dynamo-at-fc-dallas",
    "category": "dynamo",
    "title": "Houston Dynamo FC at FC Dallas",
@@ -6529,17 +6475,6 @@
    "tag": "Home",
    "tv": "Apple TV",
    "sourceURL": "https://www.fcdallas.com/news/fc-dallas-announces-2027-mls-sprint-season-schedule"
-  },
-  {
-   "id": "2027-04-24-austinfc-at-minnesota-united-fc",
-   "category": "austinfc",
-   "title": "Austin FC at Minnesota United FC",
-   "startDate": "2027-04-24",
-   "startTime": "19:00",
-   "location": "Allianz Field, St. Paul",
-   "tag": "Away",
-   "tv": "Apple TV",
-   "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
   },
   {
    "id": "2027-04-25-rangers-at-mets",
@@ -6689,7 +6624,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-11-28",
+   "asOf": "2026-12-01",
    "collector": "utilities"
   }
  ],
