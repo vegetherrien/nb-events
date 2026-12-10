@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -487,100 +487,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/salted-sanctuary-soaps-create-your-own-gift-set-event-at-triptych-coffee-co/12573/"
   },
   {
-   "id": "2026-12-05-meangreen-at-utsa",
-   "category": "meangreen",
-   "title": "Mean Green at UTSA",
-   "startDate": "2026-12-05",
-   "location": "San Antonio, TX",
-   "tag": "Away",
-   "sourceURL": "https://meangreensports.com/sports/football/schedule",
-   "startTime": "19:00",
-   "tv": "ABC"
-  },
-  {
-   "id": "2026-12-06-meangreen-bb-vs-mississippi-valley-state",
-   "category": "meangreen-bb",
-   "title": "Mean Green vs. Mississippi Valley State",
-   "startDate": "2026-12-06",
-   "location": "UNT Coliseum (The Super Pit), Denton",
-   "tag": "Home",
-   "sourceURL": "https://meangreensports.com/sports/mens-basketball/schedule",
-   "startTime": "15:00"
-  },
-  {
-   "id": "2026-12-06-texans-at-steelers",
-   "category": "texans",
-   "title": "Texans at Steelers",
-   "startDate": "2026-12-06",
-   "location": "Acrisure Stadium, Pittsburgh",
-   "tag": "Away",
-   "sourceURL": "https://www.houstontexans.com/schedule/",
-   "startTime": "19:20",
-   "tv": "NBC"
-  },
-  {
-   "title": "Holiday Gift Shop",
-   "startDate": "2026-12-07",
-   "location": "Nelson Elementary",
-   "sourceURL": "https://nelsones.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "school:nelson-es"
-   ],
-   "audience": "local",
-   "id": "sch-nelson-es-2026-12-07-holiday-gift-shop"
-  },
-  {
-   "id": "2026-12-07-cowboys-at-seahawks",
-   "category": "cowboys",
-   "title": "Cowboys at Seahawks",
-   "startDate": "2026-12-07",
-   "location": "Lumen Field",
-   "tag": "Away",
-   "sourceURL": "https://www.dallascowboys.com/schedule/",
-   "startTime": "19:15",
-   "tv": "ESPN"
-  },
-  {
-   "title": "Guyer girls basketball vs. South Grand Prairie South Grand",
-   "startDate": "2026-12-08",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Guyer Main Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-08-guyer-girls-basketball-vs-south-grand-prairie-south-gran"
-  },
-  {
-   "title": "Lake Dallas girls basketball vs. Irving MacArthur",
-   "startDate": "2026-12-08",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "LDHS Competition Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "18:45",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-08-lake-dallas-girls-basketball-vs-irving-macarthur"
-  },
-  {
-   "id": "2026-12-08-horns-bb-vs-jackson-state",
-   "category": "horns-bb",
-   "title": "Texas vs. Jackson State",
-   "startDate": "2026-12-08",
-   "location": "Moody Center, Austin",
-   "tag": "Home",
-   "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
-   "startTime": "19:00",
-   "tv": "SEC Network+"
-  },
-  {
    "id": "2026-12-10-bad-movie-bingo-killer-raccoons-2-yellow-dog",
    "category": "movies",
    "title": "Bad Movie Bingo: Killer Raccoons 2 @ Yellow Dog",
@@ -588,6 +494,20 @@
    "location": "Bramblitt's Yellow Dog Art Bar & Gallery, 219 E Hickory St., Denton",
    "description": "Just when you thought it was safe to take out the trash… Our holiday edition of Bad Movie Bingo continues at the Yellow Dog with Killer Raccoons 2: Dark Christmas in the Dark — because apparently one movie about kille…",
    "sourceURL": "https://www.discoverdenton.com/event/bad-movie-bingo%3a-killer-raccoons-2-%40-yellow-dog/12579/"
+  },
+  {
+   "title": "Guyer boys basketball at Gainesville GHS",
+   "startDate": "2026-12-10",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "Coppell High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "09:00",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2026-12-10-guyer-boys-basketball-at-gainesville-ghs"
   },
   {
    "title": "Lake Dallas boys basketball at Marble Falls",
@@ -753,18 +673,22 @@
    "sourceURL": "https://www.discoverdenton.com/event/miriam-studios-art-sale/12581/"
   },
   {
-   "title": "Jingle Bell Jog",
+   "id": "2026-12-12-dfw-pets",
+   "category": "fest",
+   "title": "DFW Pets",
    "startDate": "2026-12-12",
-   "startTime": "09:00",
-   "endTime": "11:00",
-   "location": "Nelson Elementary",
-   "sourceURL": "https://nelsones.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "school:nelson-es"
-   ],
-   "audience": "local",
-   "id": "sch-nelson-es-2026-12-12-jingle-bell-jog"
+   "location": "North Texas Fair & Rodeo, 2217 N. Carroll Blvd, Denton",
+   "description": "DFW Pets Are Family Drive-Thru event for Free pet food, vaccinations & more for dogs and cats. LOCATION: North Texas Fair & Rodeo Saturday | December 12 | 9 a.m. – 12 p.m. Dallas/Fort Worth area organizations will com…",
+   "sourceURL": "https://www.discoverdenton.com/event/dfw-pets/12588/"
+  },
+  {
+   "id": "2026-12-12-joan-of-bark-fest",
+   "category": "music",
+   "title": "Joan of Bark FEST",
+   "startDate": "2026-12-12",
+   "location": "University of North Texas (UNT), 415 Avenue C, Denton",
+   "description": "JOAN OF BARK FEST ~ SATURDAY, DEC 12, 2026 UNT COLLEGE OF MUSIC / MEIT (MU1001) 7:00PM A special event celebrating experimental, contemporary, free, and adventurous music! FREE ADMISSION! DONATIONS WELCOME! Chacon / N…",
+   "sourceURL": "https://www.discoverdenton.com/event/joan-of-bark-fest/12576/"
   },
   {
    "id": "2026-12-12-horns-bb-vs-miami-fla",
@@ -776,6 +700,24 @@
    "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
    "startTime": "16:30",
    "tv": "ESPN"
+  },
+  {
+   "id": "2026-12-13-denton-bach-choir-and-orchestra-present-handel-s-messiah",
+   "category": "music",
+   "title": "Denton Bach Choir and Orchestra present Handel's Messiah",
+   "startDate": "2026-12-13",
+   "location": "First Presbyterian Church, 1114 W University Drive, Denton",
+   "description": "Experience the grandeur of Handel's Messiah, performed with a Baroque orchestra as it would have been heard in the eighteenth century! Audiences around the world delight each and every year in the Christmas portion of…",
+   "sourceURL": "https://www.discoverdenton.com/event/denton-bach-choir-and-orchestra-present-handels-messiah/12575/"
+  },
+  {
+   "id": "2026-12-13-movie-and-craft-elf-and-smore-ornament-yellow-dog",
+   "category": "movies",
+   "title": "Movie and Craft: Elf and Smore ornament @ Yellow Dog",
+   "startDate": "2026-12-13",
+   "location": "Bramblitt's Yellow Dog Art Bar & Gallery, 219 E Hickory St., Denton",
+   "description": "Christmas Movie & Craft at Yellow Dog! The best way to spread Christmas cheer is watching Elf with your friends and getting a little crafty! Join us for a cozy afternoon of holiday laughs, creativity, and Christmas sp…",
+   "sourceURL": "https://www.discoverdenton.com/event/movie-and-craft%3a-elf-and-smore-ornament-%40-yellow-dog/12593/"
   },
   {
    "id": "2026-12-13-texans-at-commanders",
@@ -796,7 +738,7 @@
    "location": "Fort Worth, TX, Ariat Arena",
    "tag": "Neutral site",
    "sourceURL": "https://meangreensports.com/sports/mens-basketball/schedule",
-   "startTime": "16:30"
+   "startTime": "15:30"
   },
   {
    "id": "2026-12-13-rockets-at-bulls",
@@ -861,16 +803,13 @@
    "sourceURL": "https://www.discoverdenton.com/event/the-trammell-group-presents%3a-jingle-tales/12541/"
   },
   {
-   "title": "Grinch Day",
+   "id": "2026-12-15-coffee-convo-with-alexandra-murray",
+   "category": "fest",
+   "title": "Coffee + Convo with Alexandra Murray",
    "startDate": "2026-12-15",
-   "location": "Nelson Elementary",
-   "sourceURL": "https://nelsones.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "school:nelson-es"
-   ],
-   "audience": "local",
-   "id": "sch-nelson-es-2026-12-15-grinch-day"
+   "location": "Stoke Coworking, 608 E Hickory St Suite 128, Denton",
+   "description": "This low-key morning meetup is designed to make a big impact on your business tool-kit. Start with a quick intro, dive into a topic or guiding question, and tap into insights from both the mentor and peers. Each sessi…",
+   "sourceURL": "https://www.discoverdenton.com/event/coffee-%2b-convo-with-alexandra-murray/12590/"
   },
   {
    "title": "Guyer girls basketball at Braswell",
@@ -968,6 +907,17 @@
    "id": "sch-guyer-hs-2026-12-15-guyer-boys-basketball-at-arlington-bowie"
   },
   {
+   "id": "2026-12-15-meangreen-vs-buffalo",
+   "category": "meangreen",
+   "title": "Mean Green vs. Buffalo",
+   "startDate": "2026-12-15",
+   "location": "Frisco, TX",
+   "tag": "Neutral site",
+   "sourceURL": "https://meangreensports.com/sports/football/schedule",
+   "startTime": "20:00",
+   "tv": "ESPN"
+  },
+  {
    "id": "2026-12-16-frost-citizens-cookies-with-santa",
    "category": "holiday",
    "title": "Frost Citizens Cookies with Santa",
@@ -984,18 +934,6 @@
    "location": "Oak St Drafthouse and Cocktail Parlor, 308 E Oak St, Denton",
    "description": "Tis the season for giving and winning! Get ready to be part of something extraordinary at Denton Breakfast Kiwanis Club's Holiday Singo Event! It's an event like no other, and we want you to be there! Wear your most f…",
    "sourceURL": "https://www.discoverdenton.com/event/holiday-sing-o/12571/"
-  },
-  {
-   "title": "Polar Express Day",
-   "startDate": "2026-12-16",
-   "location": "Nelson Elementary",
-   "sourceURL": "https://nelsones.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "school:nelson-es"
-   ],
-   "audience": "local",
-   "id": "sch-nelson-es-2026-12-16-polar-express-day"
   },
   {
    "id": "2026-12-16-spurs-at-raptors",
@@ -1050,6 +988,30 @@
    "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
    "startTime": "20:00",
    "tv": "ESPN2"
+  },
+  {
+   "title": "Early Release for Students",
+   "startDate": "2026-12-17",
+   "location": "Crownover Middle School",
+   "sourceURL": "https://crownoverms.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:crownover-ms"
+   ],
+   "audience": "local",
+   "id": "sch-crownover-ms-2026-12-17-early-release-for-students"
+  },
+  {
+   "title": "Early Release for Students",
+   "startDate": "2026-12-17",
+   "location": "Hawk Elementary",
+   "sourceURL": "https://hawkes.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:hawk-es"
+   ],
+   "audience": "local",
+   "id": "sch-hawk-es-2026-12-17-early-release-for-students"
   },
   {
    "id": "2026-12-17-mavs-at-76ers",
@@ -1159,6 +1121,24 @@
    "sourceURL": "https://www.discoverdenton.com/event/general-audience-show%3a-the-planets-%26-beyond-live-show/12533/"
   },
   {
+   "id": "2026-12-19-lego-building-race-yellow-dog",
+   "category": "arts",
+   "title": "Lego Building Race @ Yellow Dog",
+   "startDate": "2026-12-19",
+   "location": "Bramblitt's Yellow Dog Art Bar & Gallery, 219 E Hickory St., Denton",
+   "description": "Ready, Set… LEGO! Christmas LEGO Building Race! Think you've got what it takes to be the fastest brick builder in Denton? Join us at the Yellow Dog for a little holiday competition, where quick fingers, flying bricks,…",
+   "sourceURL": "https://www.discoverdenton.com/event/lego-building-race-%40-yellow-dog/12589/"
+  },
+  {
+   "id": "2026-12-19-miriam-studios-holiday-sale",
+   "category": "holiday",
+   "title": "Miriam Studios Holiday Sale",
+   "startDate": "2026-12-19",
+   "location": "Miriam Studios, 1512 Panhandle St., Denton",
+   "description": "Come out and do some holiday shopping at Miriam Studios' pop-up multi-artist sale. There will be locally made ceramics, jewelry, and more!",
+   "sourceURL": "https://www.discoverdenton.com/event/miriam-studios-holiday-sale/12592/"
+  },
+  {
    "id": "2026-12-19-christmas-at-the-commons",
    "category": "holiday",
    "title": "Christmas at the Commons",
@@ -1252,6 +1232,30 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
    "tv": "DAZN"
+  },
+  {
+   "title": "Winter Break",
+   "startDate": "2026-12-21",
+   "location": "Crownover Middle School",
+   "sourceURL": "https://crownoverms.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:crownover-ms"
+   ],
+   "audience": "local",
+   "id": "sch-crownover-ms-2026-12-21-winter-break"
+  },
+  {
+   "title": "Winter Break",
+   "startDate": "2026-12-21",
+   "location": "Hawk Elementary",
+   "sourceURL": "https://hawkes.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:hawk-es"
+   ],
+   "audience": "local",
+   "id": "sch-hawk-es-2026-12-21-winter-break"
   },
   {
    "id": "2026-12-21-horns-bb-vs-prairie-view-a-m",
@@ -1995,6 +1999,15 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "id": "2027-01-09-2027-winter-creative-retreat",
+   "category": "arts",
+   "title": "2027 Winter Creative Retreat",
+   "startDate": "2027-01-09",
+   "location": "Wildflower Art Studio, 715 N Locust Street, Denton",
+   "description": "Welcome the new year with a slow, cozy day just for you. Step out of the January rush and into a warm, light-filled studio, where the coffee is hot, paint & pottery & magic await you… and there's nowhere else you need…",
+   "sourceURL": "https://www.discoverdenton.com/event/2027-winter-creative-retreat/12559/"
+  },
+  {
    "id": "2027-01-09-horns-bb-at-ole-miss",
    "category": "horns-bb",
    "title": "Texas at Ole Miss",
@@ -2661,6 +2674,24 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
+   "id": "2027-01-23-acrylic-painting-winter-landscape",
+   "category": "arts",
+   "title": "Acrylic Painting: Winter Landscape",
+   "startDate": "2027-01-23",
+   "location": "Wildflower Art Studio, 715 N Locust Street, Denton",
+   "description": "Get inspired and get creative! Join us in this FUN new workshop exploring Acrylic Painting techniques including: Color-mixing: Creating a personal color palette Paint techniques & mark-making Intuitive design + Captur…",
+   "sourceURL": "https://www.discoverdenton.com/event/acrylic-painting%3a-winter-landscape/12565/"
+  },
+  {
+   "id": "2027-01-23-beginning-hand-lettering",
+   "category": "arts",
+   "title": "Beginning Hand Lettering",
+   "startDate": "2027-01-23",
+   "location": "Wildflower Art Studio, 715 N Locust Street, Denton",
+   "description": "Experience the Art of Hand Lettering in one of our most popular workshops. Learn to design and style your favorite phrase in this beginner-level class. Workshop participants will learn a variety of techniques includin…",
+   "sourceURL": "https://www.discoverdenton.com/event/beginning-hand-lettering/12566/"
+  },
+  {
    "id": "2027-01-23-meangreen-bb-at-memphis",
    "category": "meangreen-bb",
    "title": "Mean Green at Memphis",
@@ -3213,6 +3244,62 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "title": "Guyer girls basketball vs. Flower Mound Flower",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Guyer Main Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "18:00",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2027-02-05-guyer-girls-basketball-vs-flower-mound-flower"
+  },
+  {
+   "title": "Lake Dallas girls basketball vs. Gainesville GHS",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "LDHS Competition Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "18:15",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-05-lake-dallas-girls-basketball-vs-gainesville-ghs"
+  },
+  {
+   "title": "Guyer boys basketball vs. Flower Mound Flower",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Guyer Main Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "19:15",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2027-02-05-guyer-boys-basketball-vs-flower-mound-flower"
+  },
+  {
+   "title": "Lake Dallas boys basketball vs. Gainesville GHS",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "LDHS Competition Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "19:30",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-05-lake-dallas-boys-basketball-vs-gainesville-ghs"
+  },
+  {
    "id": "2027-02-05-rockets-at-suns",
    "category": "rockets",
    "title": "Rockets at Suns",
@@ -3286,6 +3373,48 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "title": "Lake Dallas boys golf at Ryan 47th Bi-Annual",
+   "startDate": "2027-02-08",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Oakmont Country Club",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-boys-golf-at-ryan-47th-bi-annual"
+  },
+  {
+   "title": "Lake Dallas girls soccer at Ponder",
+   "startDate": "2027-02-08",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Ponder High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "16:30",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-girls-soccer-at-ponder"
+  },
+  {
+   "title": "Lake Dallas boys soccer at Ponder",
+   "startDate": "2027-02-08",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Ponder High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "18:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-boys-soccer-at-ponder"
   },
   {
    "id": "2027-02-09-horns-bb-vs-alabama",
@@ -3944,6 +4073,15 @@
    "tag": "Away",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
+  },
+  {
+   "id": "2027-03-08-midrift-denton",
+   "category": "music",
+   "title": "Midrift - Denton",
+   "startDate": "2027-03-08",
+   "location": "The Rubber Room at Rubber Gloves Rehearsal Studios, The Rubber Room at Rubber Gloves Rehea",
+   "description": "\"Get ready for an unforgettable night as Midrift takes the stage for \"\"Midrift - Denton\"\" at The Rubber Room at Rubber Gloves Rehearsal Studios! Nestled in the heart of Denton, Texas, this intimate venue is known for …",
+   "sourceURL": "https://www.discoverdenton.com/event/midrift-denton/12549/"
   },
   {
    "id": "2027-03-08-mavs-at-thunder",
@@ -5515,28 +5653,36 @@
  ],
  "notices": [
   {
-   "id": "corinth-road-txdot-ih0035e-northbound-2026-12-01",
-   "kind": "road",
-   "title": "I-35E: alternating lanes closed",
-   "detail": "Northbound, 1298.88 Feet East of I-35 on I-35E to 0 Feet North of I-35 on I-35E, through Wed Dec 23. Alternating lanes closed. Daytime closure only. Alternating lane closures on frontage road for misc construction…",
+   "id": "corinth-school-crownover-ms-planned-2026-12-17",
+   "kind": "school",
+   "title": "Early release Thu Dec 17 (Crownover MS)",
+   "detail": "Crownover MS calendar: early release Thu Dec 17. (Early Release for Students)",
    "level": "info",
-   "url": "http://conditions.drivetexas.org/current/",
-   "source": "TxDOT DriveTexas",
-   "until": "2026-12-13",
-   "asOf": "2026-12-06",
-   "collector": "civic"
+   "url": "https://crownoverms.dentonisd.org/",
+   "source": "Crownover MS campus calendar",
+   "asOf": "2026-12-10",
+   "until": "2026-12-17",
+   "tags": [
+    "school:crownover-ms"
+   ],
+   "audience": "local",
+   "collector": "schools_trash"
   },
   {
-   "id": "corinth-road-txdot-ih0035e-southbound-2026-12-01",
-   "kind": "road",
-   "title": "I-35E: alternating lanes closed",
-   "detail": "Southbound, 0.781 Miles East of I-35 on I-35E to 1209.12 Feet East of I-35 on I-35E, through Wed Dec 23. Alternating lanes closed. Daytime closure only. Various lane closures southbound frontage road for various…",
+   "id": "corinth-school-hawk-es-planned-2026-12-17",
+   "kind": "school",
+   "title": "Early release Thu Dec 17 (Hawk ES)",
+   "detail": "Hawk ES calendar: early release Thu Dec 17. (Early Release for Students)",
    "level": "info",
-   "url": "http://conditions.drivetexas.org/current/",
-   "source": "TxDOT DriveTexas",
-   "until": "2026-12-13",
-   "asOf": "2026-12-06",
-   "collector": "civic"
+   "url": "https://hawkes.dentonisd.org/",
+   "source": "Hawk ES campus calendar",
+   "asOf": "2026-12-10",
+   "until": "2026-12-17",
+   "tags": [
+    "school:hawk-es"
+   ],
+   "audience": "local",
+   "collector": "schools_trash"
   },
   {
    "id": "corinth-water-stage",
@@ -5546,7 +5692,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-10",
    "collector": "utilities"
   }
  ],
@@ -5587,14 +5733,6 @@
    "kind": "restaurant",
    "address": "303 Swisher Rd",
    "since": "2026-10-01",
-   "source": "Texas Comptroller sales-tax permits",
-   "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
-  },
-  {
-   "name": "Pizza Hut",
-   "kind": "quick bite",
-   "address": "7650 S Interstate 35 E",
-   "since": "2026-08-10",
    "source": "Texas Comptroller sales-tax permits",
    "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
   }
@@ -5647,12 +5785,6 @@
    "url": "https://whatnow.com/dallas/restaurants/starwood-cafe-plans-corinth-location/",
    "source": "WhatNow Dallas",
    "date": "2026-10-05"
-  },
-  {
-   "title": "Carniceria Nunez to Debut in Denton Next to Toros Tacos",
-   "url": "https://whatnow.com/dallas/retail/carniceria-nunez-to-debut-in-denton-next-to-toros-tacos/",
-   "source": "WhatNow Dallas",
-   "date": "2026-09-15"
   }
  ]
 }
