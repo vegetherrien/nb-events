@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "timeZone": "America/Chicago",
  "title": "Boerne Event Calendar",
  "city": {
@@ -1295,43 +1295,6 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/a-storybook-st-nicholas-day-and-a-visit-from-santa?instance_id=20261206160000"
   },
   {
-   "id": "2026-12-06-texans-at-steelers",
-   "category": "texans",
-   "title": "Texans at Steelers",
-   "startDate": "2026-12-06",
-   "location": "Acrisure Stadium, Pittsburgh",
-   "tag": "Away",
-   "sourceURL": "https://www.houstontexans.com/schedule/",
-   "startTime": "19:20",
-   "tv": "NBC"
-  },
-  {
-   "title": "Boerne golf at Holiday Classic-Toys For Tots",
-   "startDate": "2026-12-07",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Fair Oaks CC",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-07-boerne-golf-at-holiday-classic-toys-for-tots"
-  },
-  {
-   "title": "Champion golf at Holiday Classic - Toys For Tots",
-   "startDate": "2026-12-07",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Fair Oaks CC",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2026-12-07-champion-golf-at-holiday-classic-toys-for-tots"
-  },
-  {
    "id": "2026-12-07-movie-monday-rise-of-the-guardians-at-patrick-heath-public-l",
    "category": "movies",
    "title": "Movie Monday! – Rise of the Guardians at Patrick Heath Public Library",
@@ -1354,59 +1317,6 @@
    "sourceURL": "https://theboernelife.com/events/annual-boerne-chanukah-celebration-at-boerne-main-plaza/"
   },
   {
-   "title": "BMSN Bands Beginner Holiday Concert",
-   "startDate": "2026-12-07",
-   "startTime": "18:00",
-   "endTime": "20:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-07-bmsn-bands-beginner-holiday-concert"
-  },
-  {
-   "title": "Charger Band Holiday Concert 1-Jazz, Winterguard, Chamber Music",
-   "startDate": "2026-12-07",
-   "startTime": "18:30",
-   "endTime": "20:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-07-charger-band-holiday-concert-1-jazz-winterguard-chambe"
-  },
-  {
-   "id": "2026-12-07-cowboys-at-seahawks",
-   "category": "cowboys",
-   "title": "Cowboys at Seahawks",
-   "startDate": "2026-12-07",
-   "location": "Lumen Field, Seattle",
-   "tag": "Away",
-   "sourceURL": "https://www.dallascowboys.com/schedule/",
-   "startTime": "19:15",
-   "tv": "ESPN",
-   "description": "Monday Night Football."
-  },
-  {
-   "title": "Boerne girls basketball vs. OPEN",
-   "startDate": "2026-12-08",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Boerne High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-08-boerne-girls-basketball-vs-open"
-  },
-  {
    "id": "2026-12-08-boerne-farmers-market",
    "category": "nature",
    "title": "Boerne Farmers Market",
@@ -1416,20 +1326,6 @@
    "location": "Boerne Farmers’ Market, 157 S Main St",
    "description": "The Boerne Farmers Market is a hub for locally-sourced produce, artisan goods, and prepared foods, fostering a community that values sustainability and healthy living. It’s a place where local farmers, homesteaders, r…",
    "sourceURL": "https://theboernelife.com/events/boerne-farmers-market-2-2-3-3/2026-12-08/"
-  },
-  {
-   "title": "Winter WonderBAND",
-   "startDate": "2026-12-08",
-   "startTime": "17:00",
-   "endTime": "19:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-08-winter-wonderband"
   },
   {
    "id": "2026-12-08-a-walk-in-bethlehem-at-st-helena-s-episcopal-church",
@@ -1442,121 +1338,15 @@
    "sourceURL": "https://theboernelife.com/events/a-walk-in-bethlehem-at-st-helenas-episcopal-church-2/"
   },
   {
-   "title": "Cub Choir Concert",
-   "startDate": "2026-12-08",
-   "startTime": "18:00",
-   "endTime": "20:00",
-   "location": "Cibolo Creek Elementary",
-   "sourceURL": "https://cces.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "school:cibolo-creek-es"
-   ],
-   "audience": "local",
-   "id": "sch-cibolo-creek-es-2026-12-08-cub-choir-concert"
-  },
-  {
-   "title": "BHS Band Winter Concert",
-   "startDate": "2026-12-08",
-   "startTime": "18:30",
-   "endTime": "20:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-08-bhs-band-winter-concert"
-  },
-  {
-   "title": "Boerne boys basketball vs. Wimberley",
-   "startDate": "2026-12-08",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Boerne High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-08-boerne-boys-basketball-vs-wimberley"
-  },
-  {
-   "title": "Champion girls basketball at Seguin",
-   "startDate": "2026-12-08",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Seguin High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2026-12-08-champion-girls-basketball-at-seguin"
-  },
-  {
-   "title": "Charger Band Concert #2-Concert Bands",
-   "startDate": "2026-12-08",
-   "startTime": "19:00",
-   "endTime": "20:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-08-charger-band-concert-2-concert-bands"
-  },
-  {
-   "id": "2026-12-08-horns-bb-vs-jackson-state",
-   "category": "horns-bb",
-   "title": "Texas vs. Jackson State",
-   "startDate": "2026-12-08",
-   "location": "Moody Center, Austin",
-   "tag": "Home",
-   "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
-   "startTime": "19:00",
-   "tv": "SEC Network+"
-  },
-  {
-   "id": "2026-12-08-utsa-bb-at-smu",
-   "category": "utsa-bb",
-   "title": "UTSA at SMU",
-   "startDate": "2026-12-08",
-   "location": "Dallas, Texas",
-   "tag": "Away",
-   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
-   "startTime": "19:00"
-  },
-  {
-   "title": "Champion boys basketball at Sam Houston",
-   "startDate": "2026-12-08",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "SAM HOUSTON HIGH SCHOOL",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "startTime": "19:30",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2026-12-08-champion-boys-basketball-at-sam-houston"
-  },
-  {
-   "title": "BMSS Band Beginner Concert",
+   "id": "2026-12-10-the-jones-christmas-ranch-at-jones-christmas-ranch",
+   "category": "holiday",
+   "title": "The Jones CHRISTmas Ranch at Jones CHRISTmas Ranch",
    "startDate": "2026-12-10",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-10-bmss-band-beginner-concert"
+   "endDate": "2026-12-22",
+   "location": "The Jones Christmas Ranch, 43360 Interstate 10 West Frontage Rd",
+   "description": "Select dates Dec 10 to Dec 22, 6 PM to 10 PM. Check the source for each day.",
+   "sourceURL": "https://theboernelife.com/events/the-jones-christmas-ranch-at-jones-christmas-ranch/2026-12-10/",
+   "featured": true
   },
   {
    "title": "Boerne boys basketball at Saisd Tournament",
@@ -1598,6 +1388,17 @@
    "id": "sch-boerne-hs-2026-12-10-boerne-swimming-diving-at-nisd-relay-meet"
   },
   {
+   "id": "2026-12-10-scenic-overlook-nature-hike-at-guadalupe-river-state-park",
+   "category": "nature",
+   "title": "Scenic Overlook Nature Hike at Guadalupe River State Park",
+   "startDate": "2026-12-10",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Guadalupe River State Park, 3350 Park Road 31",
+   "description": "Discover the natural beauty of the Texas Hill Country during the Scenic Overlook Nature Hike at Guadalupe River State Park. Led by a Texas Master Naturalist, this guided hike explores local geological features, the im…",
+   "sourceURL": "https://theboernelife.com/events/scenic-overlook-nature-hike-at-guadalupe-river-state-park-2/2026-12-10/"
+  },
+  {
    "id": "2026-12-10-cowboy-christmas-at-sonora-bank",
    "category": "holiday",
    "title": "Cowboy Christmas at Sonora Bank",
@@ -1609,20 +1410,6 @@
    "sourceURL": "https://theboernelife.com/events/cowboy-christmas-at-sonora-bank-2/"
   },
   {
-   "title": "FORES Choir Winter Concert",
-   "startDate": "2026-12-10",
-   "startTime": "17:00",
-   "endTime": "17:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-10-fores-choir-winter-concert"
-  },
-  {
    "id": "2026-12-10-frost-boerne-holiday-open-house",
    "category": "holiday",
    "title": "Frost Boerne Holiday Open House",
@@ -1632,20 +1419,6 @@
    "location": "Boerne Financial Center, 1300 S Main St",
    "description": "Join us at our Boerne Financial Center for a festive evening with your friends at Frost. We’ll have cookies and a special guest, Santa Claus. Be sure to invite your family and friends. This event is free and open to t…",
    "sourceURL": "https://theboernelife.com/events/frost-boerne-holiday-open-house/"
-  },
-  {
-   "title": "HES Polar Express Night",
-   "startDate": "2026-12-10",
-   "startTime": "17:30",
-   "endTime": "18:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-10-hes-polar-express-night"
   },
   {
    "id": "2026-12-10-hill-country-poets-monthly-open-mic-at-the-boerne-bookshop",
@@ -1670,32 +1443,14 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/rustic-christmas-trees?instance_id=20261210180000"
   },
   {
-   "title": "VRES Choir Winter Concert",
+   "id": "2026-12-10-crumbling-castle-lights",
+   "category": "fest",
+   "title": "Crumbling Castle Lights",
    "startDate": "2026-12-10",
    "startTime": "18:00",
-   "endTime": "18:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-10-vres-choir-winter-concert"
-  },
-  {
-   "title": "VWES 4th grade musical",
-   "startDate": "2026-12-10",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-10-vwes-4th-grade-musical"
+   "location": "Crumbling Castle, 571 FM289",
+   "description": "A magical holiday adventure awaits at Crumbling Castle Lights, a spectacular Christmas drive-through experience in the Texas Hill Country. Located at 571 FM 289, Comfort, TX 78013, this festive attraction features mor…",
+   "sourceURL": "https://theboernelife.com/events/crumbling-castle-lights/"
   },
   {
    "id": "2026-12-10-men-s-night-at-free-roam-brewing-company",
@@ -1720,16 +1475,15 @@
    "featured": true
   },
   {
-   "title": "HS Region Orchestra Clinic & Concert",
+   "id": "2026-12-11-old-west-christmas-light-fest-2026-at-enchanted-springs-ranc",
+   "category": "holiday",
+   "title": "Old West Christmas Light Fest 2026 at Enchanted Springs Ranch",
    "startDate": "2026-12-11",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-11-hs-region-orchestra-clinic-concert"
+   "endDate": "2026-12-23",
+   "location": "Enchanted Springs Ranch, 242 SH46 West, #Unit A",
+   "description": "Select dates Dec 11 to Dec 23, 5 PM to 10 PM. Check the source for each day.",
+   "sourceURL": "https://theboernelife.com/events/old-west-christmas-light-fest-2026-at-enchanted-springs-ranch/2026-12-11/",
+   "featured": true
   },
   {
    "title": "Boerne boys basketball at Saisd Tournament",
@@ -1769,20 +1523,6 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/devino-sommelier-series-ask-the-somm?instance_id=20261211070000"
   },
   {
-   "title": "Blizzard of Bows Outreach Performance for 5th Grade",
-   "startDate": "2026-12-11",
-   "startTime": "10:00",
-   "endTime": "11:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-11-blizzard-of-bows-outreach-performance-for-5th-grade"
-  },
-  {
    "id": "2026-12-11-utsa-bb-vs-denver",
    "category": "utsa-bb",
    "title": "UTSA vs. Denver",
@@ -1804,18 +1544,18 @@
    "sourceURL": "https://theboernelife.com/events/christmas-in-the-park-at-guadalupe-river-state-park-2/2026-12-11/"
   },
   {
-   "title": "VMS Fall Musical: \"Finding Neverland\"",
+   "title": "Boerne girls basketball vs. Madison",
    "startDate": "2026-12-11",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Boerne High School Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
    "startTime": "18:00",
-   "endTime": "20:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
    "tags": [
-    "district:boerne-isd"
+    "school:boerne-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-isd-2026-12-11-vms-fall-musical-finding-neverland"
+   "id": "sch-boerne-hs-2026-12-11-boerne-girls-basketball-vs-madison"
   },
   {
    "title": "Champion girls soccer at Brandeis",
@@ -1846,20 +1586,6 @@
    "id": "sch-voss-ms-2026-12-11-theatre-fall-musical-finding-neverland"
   },
   {
-   "title": "Boerne girls basketball vs. Madison",
-   "startDate": "2026-12-11",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Boerne High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-11-boerne-girls-basketball-vs-madison"
-  },
-  {
    "id": "2026-12-11-ugly-sweater-party-at-lost-oak-cellars",
    "category": "music",
    "title": "Ugly Sweater Party at Lost Oak Cellars",
@@ -1871,18 +1597,18 @@
    "sourceURL": "https://theboernelife.com/events/ugly-sweater-party-at-lost-oak-cellars-2/"
   },
   {
-   "title": "Boerne girls soccer vs. Fredericksburg",
+   "title": "Boerne boys football at Ford Bend Crawford",
    "startDate": "2026-12-11",
-   "tag": "Home",
-   "category": "hs-soccer",
-   "location": "Boerne ISD Stadium",
+   "tag": "Away",
+   "category": "hs-football",
+   "location": "MCLANE STADIUM - BAYLOR UNIVERSITY",
    "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
    "startTime": "19:00",
    "tags": [
     "school:boerne-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-hs-2026-12-11-boerne-girls-soccer-vs-fredericksburg"
+   "id": "sch-boerne-hs-2026-12-11-boerne-boys-football-at-ford-bend-crawford"
   },
   {
    "title": "Champion boys soccer vs. Medina Valley",
@@ -1906,18 +1632,6 @@
    "location": "DeVino Cellars, 1109 S Main St",
    "description": "Holiday preparations get a festive touch at DeVino Cellars with Wine & Wrapping on Saturday, December 12, 2026. Guests can enjoy a glass of wine while taking care of their Christmas gift-wrapping, turning a seasonal t…",
    "sourceURL": "https://theboernelife.com/events/wine-wrapping-at-devino-cellars/"
-  },
-  {
-   "title": "HS Region Orchestra Clinic & Concert",
-   "startDate": "2026-12-12",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-12-hs-region-orchestra-clinic-concert"
   },
   {
    "title": "Boerne boys basketball at Saisd Tournament",
@@ -2025,6 +1739,17 @@
    "sourceURL": "https://theboernelife.com/events/kuhlmann-king-museum-tours-2-2/2026-12-12/"
   },
   {
+   "id": "2026-12-12-matt-kersh-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Matt Kersh Live at Singing Water Vineyards",
+   "startDate": "2026-12-12",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Enjoy an afternoon of live music with local favorite Matt Kersh at Singing Water Vineyards on Saturday, December 12, from 1 to 4 pm. Matt will perform a mix of acoustic covers and original songs, bringing his signatur…",
+   "sourceURL": "https://theboernelife.com/events/matt-kersh-live-at-singing-water-vineyards-3/"
+  },
+  {
    "id": "2026-12-12-horns-bb-vs-miami-fla",
    "category": "horns-bb",
    "title": "Texas vs. Miami (Fla.)",
@@ -2045,20 +1770,6 @@
    "location": "Guadalupe River State Park, 3350 Park Road 31",
    "description": "Enjoy holiday crafts, stories and family activities at the Discovery Center and amphitheater from 5 pm to 7 pm, followed by a drive-through light show in the Turkey Sink campground from 6 pm to 9 pm. The event runs Fr…",
    "sourceURL": "https://theboernelife.com/events/christmas-in-the-park-at-guadalupe-river-state-park-2/2026-12-12/"
-  },
-  {
-   "title": "VMS Fall Musical: \"Finding Neverland\"",
-   "startDate": "2026-12-12",
-   "startTime": "18:00",
-   "endTime": "20:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-12-vms-fall-musical-finding-neverland"
   },
   {
    "title": "Theatre Fall Musical - Finding Neverland",
@@ -2084,6 +1795,31 @@
    "location": "Lost Oak Cellars, 111 Rosewood Ave",
    "description": "Josh Flores performs classic country spanning the 1990s through today. Guests can enjoy Texas wines, cider, charcuterie, tapas, flatbreads and dessert flights. The concert takes place Saturday, December 12, from 7 pm …",
    "sourceURL": "https://theboernelife.com/events/live-music-saturday-josh-flores-at-lost-oak-cellars/"
+  },
+  {
+   "id": "2026-12-12-dj-tee-reckz-at-frosted-jack-christmas-tavern",
+   "category": "holiday",
+   "title": "DJ Tee Reckz at Frosted Jack Christmas Tavern",
+   "startDate": "2026-12-12",
+   "startTime": "19:00",
+   "endTime": "22:00",
+   "location": "Frosted Jack @ 421 S. Main Street, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/dj-night-square_lZ5J.jpg' /></div><p>Get into the holiday groove at Frosted Jack Christmas T…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/dj-tee-reckz-at-frosted-jack-christmas-tavern?instance_id=20261212190000"
+  },
+  {
+   "title": "Boerne girls soccer at Fredericksburg",
+   "startDate": "2026-12-12",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "FREDERICKSBURG HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2026-12-12-boerne-girls-soccer-at-fredericksburg"
   },
   {
    "title": "Boerne boys soccer vs. Alumni Game",
@@ -2131,6 +1867,17 @@
    "location": "Free Roam Brewing Company, 325 S Main Street",
    "description": "Santa is making a holiday stop at Free Roam Brewing Company on Sunday, December 13! Families can enjoy an afternoon of festive activities, including photos with Santa from 11 am to 3 pm, a kids’ craft corner, and oppo…",
    "sourceURL": "https://theboernelife.com/events/photos-with-santa-at-free-roam-brewing-company/"
+  },
+  {
+   "id": "2026-12-13-free-roam-s-brunch-with-santa-at-free-roam-brewing-co",
+   "category": "holiday",
+   "title": "Free Roam’s Brunch with Santa at Free Roam Brewing Co.",
+   "startDate": "2026-12-13",
+   "startTime": "11:00",
+   "endTime": "15:00",
+   "location": "Free Roam Brewing Company, 325 S Main Street",
+   "description": "Celebrate the holiday season with a festive, family-friendly brunch with Santa at Free Roam Brewing Co. on December 13 from 11 am to 3 pm. Families and their four-legged companions can enjoy a cheerful gathering along…",
+   "sourceURL": "https://theboernelife.com/events/free-roams-brunch-with-santa-at-free-roam-brewing-co/"
   },
   {
    "id": "2026-12-13-texans-at-commanders",
@@ -2188,32 +1935,15 @@
    "tv": "DAZN"
   },
   {
-   "title": "BMSN Band Advanced Bands Holiday Concert",
+   "id": "2026-12-14-movie-monday-rise-of-the-guardians-at-patrick-heath-public-l",
+   "category": "movies",
+   "title": "Movie Monday! – Rise of the Guardians at Patrick Heath Public Library",
    "startDate": "2026-12-14",
-   "startTime": "18:00",
-   "endTime": "20:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-14-bmsn-band-advanced-bands-holiday-concert"
-  },
-  {
-   "title": "Musical Revue",
-   "startDate": "2026-12-14",
-   "startTime": "18:00",
-   "endTime": "20:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-14-musical-revue"
+   "startTime": "16:00",
+   "endTime": "18:00",
+   "location": "Patrick Heath Public Library, 451 N. Main Street",
+   "description": "The Hub at Patrick Heath Public Library transforms into a teen movie theater once a month during the school year, featuring a variety of popular films rated G, PG, or PG-13. This month’s featured movie is the live-act…",
+   "sourceURL": "https://theboernelife.com/events/movie-monday-rise-of-the-guardians-at-patrick-heath-public-library-2/"
   },
   {
    "title": "Band - Advanced Concert",
@@ -2252,30 +1982,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "MS Blizzard of Bows Orchestra Concert (BMSN, BMSS, VMS)",
-   "startDate": "2026-12-15",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-15-ms-blizzard-of-bows-orchestra-concert-bmsn-bmss-vms"
-  },
-  {
-   "title": "BMSS Band Advanced Concert",
-   "startDate": "2026-12-15",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-15-bmss-band-advanced-concert"
-  },
-  {
    "title": "PTO Cookies & Coffee",
    "startDate": "2026-12-15",
    "location": "Boerne Middle School North",
@@ -2286,34 +1992,6 @@
    ],
    "audience": "local",
    "id": "sch-boerne-ms-north-ms-2026-12-15-pto-cookies-coffee"
-  },
-  {
-   "title": "FORES 5th Grade Winter Performance",
-   "startDate": "2026-12-15",
-   "startTime": "17:00",
-   "endTime": "17:45",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-15-fores-5th-grade-winter-performance"
-  },
-  {
-   "title": "Voss Beginning Band Winter Concert",
-   "startDate": "2026-12-15",
-   "startTime": "17:45",
-   "endTime": "18:15",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-15-voss-beginning-band-winter-concert"
   },
   {
    "title": "Beginning Band Winter Concert",
@@ -2328,20 +2006,6 @@
    ],
    "audience": "local",
    "id": "sch-voss-ms-2026-12-15-beginning-band-winter-concert"
-  },
-  {
-   "title": "BHS/BMSN Combined Winter Concert",
-   "startDate": "2026-12-15",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-15-bhs-bmsn-combined-winter-concert"
   },
   {
    "title": "Orchestra Concert @ BMSN",
@@ -2424,20 +2088,6 @@
    "id": "sch-boerne-hs-2026-12-15-boerne-girls-soccer-at-davenport"
   },
   {
-   "title": "Champion boys basketball at Clemens",
-   "startDate": "2026-12-15",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "CLEMENS HIGH SCHOOL",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "startTime": "19:00",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2026-12-15-champion-boys-basketball-at-clemens"
-  },
-  {
    "title": "Champion girls soccer at Johnson",
    "startDate": "2026-12-15",
    "tag": "Away",
@@ -2450,6 +2100,20 @@
    ],
    "audience": "local",
    "id": "sch-champion-hs-2026-12-15-champion-girls-soccer-at-johnson"
+  },
+  {
+   "title": "Champion boys basketball at Clemens",
+   "startDate": "2026-12-15",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "CLEMENS HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2026-12-15-champion-boys-basketball-at-clemens"
   },
   {
    "title": "Champion boys soccer vs. Roosevelt",
@@ -2585,6 +2249,17 @@
    "id": "sch-cibolo-creek-es-2026-12-17-5th-grade-business-fair"
   },
   {
+   "id": "2026-12-17-scenic-overlook-nature-hike-at-guadalupe-river-state-park",
+   "category": "nature",
+   "title": "Scenic Overlook Nature Hike at Guadalupe River State Park",
+   "startDate": "2026-12-17",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Guadalupe River State Park, 3350 Park Road 31",
+   "description": "Discover the natural beauty of the Texas Hill Country during the Scenic Overlook Nature Hike at Guadalupe River State Park. Led by a Texas Master Naturalist, this guided hike explores local geological features, the im…",
+   "sourceURL": "https://theboernelife.com/events/scenic-overlook-nature-hike-at-guadalupe-river-state-park-2/2026-12-17/"
+  },
+  {
    "id": "2026-12-17-christine-crowley-s-retirement-reception-at-boerne-community",
    "category": "fest",
    "title": "Christine Crowley’s Retirement Reception at Boerne Community Theatre",
@@ -2605,20 +2280,6 @@
    "tag": "Away",
    "tv": "NBA TV",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
-   "title": "Voss Advanced Bands Winter Concert",
-   "startDate": "2026-12-17",
-   "startTime": "18:15",
-   "endTime": "19:45",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-17-voss-advanced-bands-winter-concert"
   },
   {
    "title": "Advanced Band Winter Concert",
@@ -2800,6 +2461,17 @@
    "id": "sch-champion-hs-2026-12-18-champion-boys-basketball-vs-brandeis"
   },
   {
+   "id": "2026-12-18-dj-tee-reckz-at-frosted-jack-christmas-tavern",
+   "category": "holiday",
+   "title": "DJ Tee Reckz at Frosted Jack Christmas Tavern",
+   "startDate": "2026-12-18",
+   "startTime": "19:00",
+   "endTime": "22:00",
+   "location": "Frosted Jack @ 421 S. Main Street, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/dj-night-square_lZ5J.jpg' /></div><p>Get into the holiday groove at Frosted Jack Christmas T…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/dj-tee-reckz-at-frosted-jack-christmas-tavern-2?instance_id=20261218190000"
+  },
+  {
    "id": "2026-12-18-spurs-vs-bulls",
    "category": "spurs",
    "title": "Spurs vs. Bulls",
@@ -2866,6 +2538,17 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/weekly-abk-sna-guided-hike-bear-mt-loop?instance_id=20261219150000"
   },
   {
+   "id": "2026-12-19-winter-solstice-activity-at-albert-bessie-kronkosky-state-na",
+   "category": "market",
+   "title": "Winter Solstice Activity at Albert & Bessie Kronkosky State Natural Area",
+   "startDate": "2026-12-19",
+   "startTime": "15:00",
+   "endTime": "16:00",
+   "location": "Albert and Bessie Kronkosky State Natural Area, 7754 TX State HWY-46",
+   "description": "Discover the traditions and celebrations surrounding the winter solstice during a ranger-led activity at Albert & Bessie Kronkosky State Natural Area on Saturday, December 19, 2026, from 3 pm to 4 pm. Participants wil…",
+   "sourceURL": "https://theboernelife.com/events/winter-solstice-activity-at-albert-bessie-kronkosky-state-natural-area/"
+  },
+  {
    "id": "tapatio-springs-2026-12-19-storytime-with-mrs-claus",
    "category": "hood",
    "title": "Storytime with Mrs. Claus",
@@ -2878,6 +2561,17 @@
     "community:tapatio-springs"
    ],
    "audience": "local"
+  },
+  {
+   "id": "2026-12-19-christmas-in-boerne-at-free-roam-brewing-company",
+   "category": "holiday",
+   "title": "Christmas in Boerne at Free Roam Brewing Company",
+   "startDate": "2026-12-19",
+   "startTime": "18:30",
+   "endTime": "20:30",
+   "location": "Free Roam Brewing Company, 325 S Main Street",
+   "description": "Celebrate the Christmas season with an evening of carols, live music, and community at Free Roam Brewing Company on Saturday, December 19, from 6:30 to 8:30 pm. Guests can enjoy singing Christmas favorites, whether th…",
+   "sourceURL": "https://theboernelife.com/events/christmas-in-boerne-at-free-roam-brewing-company/"
   },
   {
    "id": "2026-12-19-live-music-saturday-nef-hernandez-at-lost-oak-cellars",
@@ -2922,6 +2616,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2026-12-20-complimentary-cookie-decorating-at-frosted-jack-christmas-ta",
+   "category": "holiday",
+   "title": "Complimentary Cookie Decorating at Frosted Jack Christmas Tavern",
+   "startDate": "2026-12-20",
+   "startTime": "15:00",
+   "endTime": "21:00",
+   "location": "Frosted Jack @ 421 S. Main Street, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/cookie-decorating-square_ayuK.jpg' /></div><p>Add a little sweetness to the holiday season a…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/complimentary-cookie-decorating-at-frosted-jack-christmas-tavern?instance_id=20261220150000"
   },
   {
    "id": "2026-12-20-cowboys-at-rams",
@@ -3043,6 +2748,17 @@
    "tag": "Away",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2026-12-23-bookshop-under-the-windmill-holiday-closure",
+   "category": "holiday",
+   "title": "Bookshop Under the Windmill Holiday Closure",
+   "startDate": "2026-12-23",
+   "endDate": "2027-01-05",
+   "location": "Patrick Heath Public Library, 451 N. Main Street",
+   "description": "The Bookshop Under the Windmill will be closed for a holiday break from Wednesday, December 23, 2026, through Tuesday, January 5, 2027. The temporary closure will give the volunteers who operate the bookshop time to s…",
+   "sourceURL": "https://theboernelife.com/events/bookshop-under-the-windmill-holiday-closure/",
+   "featured": true
   },
   {
    "id": "2026-12-23-spurs-at-nets",
@@ -3213,19 +2929,6 @@
    "id": "sch-boerne-hs-2026-12-28-boerne-boys-soccer-at-alamo-heights-bruce-fink"
   },
   {
-   "title": "Boerne girls basketball vs. Boerne Isd Holiday Tournament",
-   "startDate": "2026-12-28",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Boerne High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-28-boerne-girls-basketball-vs-boerne-isd-holiday-tournamen"
-  },
-  {
    "title": "Boerne boys basketball vs. Boerne Isd Holiday Tournament",
    "startDate": "2026-12-28",
    "tag": "Home",
@@ -3237,6 +2940,19 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2026-12-28-boerne-boys-basketball-vs-boerne-isd-holiday-tournament"
+  },
+  {
+   "title": "Boerne girls basketball vs. Boerne Isd Holiday Tournament",
+   "startDate": "2026-12-28",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Boerne High School Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2026-12-28-boerne-girls-basketball-vs-boerne-isd-holiday-tournamen"
   },
   {
    "title": "Champion girls basketball vs. Boerne Isd Holiday Tournament",
@@ -3278,19 +2994,6 @@
    "id": "sch-boerne-hs-2026-12-29-boerne-boys-soccer-at-alamo-heights-bruce-fink"
   },
   {
-   "title": "Boerne girls basketball vs. Boerne Isd Holiday Tournament",
-   "startDate": "2026-12-29",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Boerne High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-29-boerne-girls-basketball-vs-boerne-isd-holiday-tournamen"
-  },
-  {
    "title": "Boerne boys basketball vs. Boerne Isd Holiday Tournament",
    "startDate": "2026-12-29",
    "tag": "Home",
@@ -3302,6 +3005,19 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2026-12-29-boerne-boys-basketball-vs-boerne-isd-holiday-tournament"
+  },
+  {
+   "title": "Boerne girls basketball vs. Boerne Isd Holiday Tournament",
+   "startDate": "2026-12-29",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Boerne High School Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2026-12-29-boerne-girls-basketball-vs-boerne-isd-holiday-tournamen"
   },
   {
    "title": "Champion boys basketball vs. Boerne Isd Holiday Tournament",
@@ -3446,6 +3162,17 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
+   "id": "2026-12-31-midnight-in-paris-early-new-year-s-eve-at-singing-water-vine",
+   "category": "holiday",
+   "title": "Midnight in Paris: Early New Year’s Eve at Singing Water Vineyards",
+   "startDate": "2026-12-31",
+   "startTime": "14:00",
+   "endTime": "18:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Celebrate the arrival of the New Year with a taste of Paris at Singing Water Vineyards on Thursday, December 31, from 2 to 6 pm. This early New Year’s Eve celebration follows the Paris time zone, allowing guests to en…",
+   "sourceURL": "https://theboernelife.com/events/midnight-in-paris-early-new-years-eve-at-singing-water-vineyards/"
+  },
+  {
    "id": "2026-12-31-bond-blackjack-bubbly-at-tapatio-springs-hill-country-resort",
    "category": "holiday",
    "title": "Bond, Blackjack & Bubbly at Tapatio Springs Hill Country Resort",
@@ -3562,6 +3289,17 @@
    "id": "sch-boerne-hs-2027-01-02-boerne-girls-soccer-at-northside-isd-tournament"
   },
   {
+   "id": "2027-01-02-jeremy-parsons-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Jeremy Parsons Live at Singing Water Vineyards",
+   "startDate": "2027-01-02",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Enjoy an afternoon of live music in the Hill Country with New Braunfels favorite Jeremy Parsons on Saturday, January 2, from 1 to 4 pm. Known for his original musical style, Jeremy will perform a mix of original songs…",
+   "sourceURL": "https://theboernelife.com/events/jeremy-parsons-live-at-singing-water-vineyards/"
+  },
+  {
    "title": "Champion boys basketball vs. South San",
    "startDate": "2027-01-02",
    "tag": "Home",
@@ -3632,6 +3370,17 @@
    "tv": "FOX"
   },
   {
+   "id": "2027-01-03-noah-kurtis-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Noah Kurtis Live at Singing Water Vineyards",
+   "startDate": "2027-01-03",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Spend Sunday afternoon enjoying live music at Singing Water Vineyards with singer-songwriter Noah Kurtis on January 3, from 1 to 4 pm. This young performer brings a lively mix of country favorites and blues classics f…",
+   "sourceURL": "https://theboernelife.com/events/noah-kurtis-live-at-singing-water-vineyards/"
+  },
+  {
    "id": "2027-01-03-spurs-at-timberwolves",
    "category": "spurs",
    "title": "Spurs at Timberwolves",
@@ -3688,6 +3437,15 @@
    "sourceURL": "https://www.houstontexans.com/schedule/",
    "startTime": "19:15",
    "tv": "ESPN"
+  },
+  {
+   "id": "2027-01-05-first-day-of-school-at-nest-nature-school",
+   "category": "fest",
+   "title": "First Day of School at Nest Nature School",
+   "startDate": "2027-01-05",
+   "location": "The Nest Nature School, 33 Herff Rd.",
+   "description": "A new school year begins at Nest Nature School on Tuesday, January 5, 2027. Students will return to campus at the school’s Boerne location, 33 Herff Road, Boerne, TX 78006.",
+   "sourceURL": "https://theboernelife.com/events/first-day-of-school-at-nest-nature-school-2/"
   },
   {
    "title": "Student Holiday/Teacher Exchange",
@@ -3856,6 +3614,17 @@
    ],
    "audience": "local",
    "id": "sch-champion-hs-2027-01-07-champion-girls-soccer-at-a-academy"
+  },
+  {
+   "id": "2027-01-07-open-mic-night-at-cibolo-creek-brewing-company",
+   "category": "music",
+   "title": "Open Mic Night at Cibolo Creek Brewing Company",
+   "startDate": "2027-01-07",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "Cibolo Creek Brewing Company, 448 South Main St",
+   "description": "Music lovers and aspiring performers can enjoy a relaxed evening of live entertainment at Open Mic Night in the Biergarten at Cibolo Creek Brewing Company on Wednesday, January 7, from 6–8 pm. Whether you’re an experi…",
+   "sourceURL": "https://theboernelife.com/events/open-mic-night-at-cibolo-creek-brewing-company-3/"
   },
   {
    "id": "2027-01-07-utsa-bb-vs-tulsa",
@@ -4125,6 +3894,17 @@
    "tv": "ESPNU"
   },
   {
+   "id": "2027-01-09-sean-slater-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Sean Slater Live at Singing Water Vineyards",
+   "startDate": "2027-01-09",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Enjoy an afternoon of blues and rock at Singing Water Vineyards with live music by Sean Slater on Saturday, January 9, from 1 to 4 pm. Known for his unique style and tasteful takes on blues and rock favorites, Sean br…",
+   "sourceURL": "https://theboernelife.com/events/sean-slater-live-at-singing-water-vineyards/"
+  },
+  {
    "title": "Boerne boys soccer at Georgetown Governors Cup",
    "startDate": "2027-01-09",
    "tag": "Away",
@@ -4159,6 +3939,17 @@
    "location": "Guadalupe River State Park, 3350 Park Road 31",
    "description": "Explore the natural beauty of the Bauer Unit with a guided dog walk led by park volunteer Ed and B.A.R.K. Ranger Baxter. This approximately two-mile hike offers an opportunity to enjoy the outdoors with your canine co…",
    "sourceURL": "https://theboernelife.com/events/paws-and-paths-exploring-the-bauer-unit-at-guadalupe-river-state-park-2/2027-01-10/"
+  },
+  {
+   "id": "2027-01-10-henry-lee-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Henry Lee Live at Singing Water Vineyards",
+   "startDate": "2027-01-10",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Spend Sunday afternoon enjoying live music at Singing Water Vineyards with San Antonio musician Henry Lee on January 10, from 1 to 4 pm. Henry brings his acoustic covers and original music to the vineyard, featuring f…",
+   "sourceURL": "https://theboernelife.com/events/henry-lee-live-at-singing-water-vineyards/"
   },
   {
    "id": "2027-01-10-utsa-bb-at-east-carolina",
@@ -4405,6 +4196,17 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
+   "id": "2027-01-14-hill-country-poets-monthly-open-mic-at-the-boerne-bookshop",
+   "category": "market",
+   "title": "Hill Country Poets Monthly Open Mic at The Boerne Bookshop",
+   "startDate": "2027-01-14",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "The Boerne Bookshop, 153 S Main Street",
+   "description": "Poetry enthusiasts and aspiring writers can share their work and enjoy an evening of spoken word at the Hill Country Poets Monthly Open Mic. Hosted by The Boerne Bookshop, this gathering takes place on the second Thur…",
+   "sourceURL": "https://theboernelife.com/events/hill-country-poets-monthly-open-mic-at-the-boerne-bookshop-2/2027-01-14/"
+  },
+  {
    "id": "2027-01-14-mavs-at-pistons",
    "category": "mavs",
    "title": "Mavericks at Pistons",
@@ -4537,16 +4339,17 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "South Texas Honor Band Clinic/Concert",
+   "title": "Champion boys soccer at Legacy Ranch Tournament",
    "startDate": "2027-01-16",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Legacy Ranch Tournament",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
    "tags": [
-    "district:boerne-isd"
+    "school:champion-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-isd-2027-01-16-south-texas-honor-band-clinic-concert"
+   "id": "sch-champion-hs-2027-01-16-champion-boys-soccer-at-legacy-ranch-tournament"
   },
   {
    "title": "Champion girls soccer at Game 3 Dependent On W",
@@ -4560,19 +4363,6 @@
    ],
    "audience": "local",
    "id": "sch-champion-hs-2027-01-16-champion-girls-soccer-at-game-3-dependent-on-w"
-  },
-  {
-   "title": "Champion boys soccer at Legacy Ranch Tournament",
-   "startDate": "2027-01-16",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Legacy Ranch Tournament",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2027-01-16-champion-boys-soccer-at-legacy-ranch-tournament"
   },
   {
    "title": "All Region Band Clinic/Concert @ BMSN",
@@ -4620,6 +4410,17 @@
    "startTime": "11:00"
   },
   {
+   "id": "2027-01-16-josh-flores-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Josh Flores Live at Singing Water Vineyards",
+   "startDate": "2027-01-16",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Enjoy an afternoon of upbeat live music at Singing Water Vineyards with Hill Country native Josh Flores on Saturday, January 16, from 1 to 4 pm. Known for his energetic performances and distinctive style, Josh will pl…",
+   "sourceURL": "https://theboernelife.com/events/josh-flores-live-at-singing-water-vineyards/"
+  },
+  {
    "id": "2027-01-16-mavs-at-knicks",
    "category": "mavs",
    "title": "Mavericks at Knicks",
@@ -4653,6 +4454,17 @@
    "tv": "Space City Home Network"
   },
   {
+   "id": "2027-01-16-sean-slater-with-brian-heckler-at-salvador-dobbs",
+   "category": "music",
+   "title": "Sean Slater with Brian Heckler at Salvador DOBBS",
+   "startDate": "2027-01-16",
+   "startTime": "21:00",
+   "endTime": "23:30",
+   "location": "Salvador DOBBS, 512 River Rd",
+   "description": "Enjoy an evening of live music at Salvador DOBBS on January 16, 2027, from 9 pm to midnight, featuring Sean Slater with Brian Heckler. Sean Slater performs a mix of nostalgic mellow classic rock, folk favorites, and o…",
+   "sourceURL": "https://theboernelife.com/events/sean-slater-with-brian-heckler-at-salvador-dobbs/"
+  },
+  {
    "id": "2027-01-17-spurs-at-pelicans-nba-manchester-game",
    "category": "spurs",
    "title": "Spurs at Pelicans (NBA Manchester Game)",
@@ -4662,6 +4474,17 @@
    "tag": "Away",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
+  },
+  {
+   "id": "2027-01-17-tim-russo-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Tim Russo Live at Singing Water Vineyards",
+   "startDate": "2027-01-17",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Enjoy an afternoon of music spanning multiple genres with singer-songwriter Tim Russo at Singing Water Vineyards on Sunday, January 17, from 1 to 4 pm. Known for his smooth vocals and versatile musical style, Tim perf…",
+   "sourceURL": "https://theboernelife.com/events/tim-russo-live-at-singing-water-vineyards/"
   },
   {
    "id": "2027-01-17-utsa-bb-vs-tulane",
@@ -4806,18 +4629,30 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "title": "Champion Theatre: West Side Story - All-School Musical",
-   "startDate": "2027-01-21",
-   "startTime": "19:00",
-   "endTime": "21:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
+   "title": "Boerne tennis at Clark",
+   "startDate": "2027-01-22",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "ATC- Annemarie Tennis Center",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
    "tags": [
-    "district:boerne-isd"
+    "school:boerne-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-isd-2027-01-21-champion-theatre-west-side-story-all-school-musical"
+   "id": "sch-boerne-hs-2027-01-22-boerne-tennis-at-clark"
+  },
+  {
+   "title": "Champion tennis at Clark Invitational",
+   "startDate": "2027-01-22",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "NORTHSIDE ISD TENNIS CENTER",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-01-22-champion-tennis-at-clark-invitational"
   },
   {
    "title": "Champion swimming & diving at District Meet",
@@ -4882,20 +4717,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Boerne girls basketball at South San",
-   "startDate": "2027-01-22",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "South San Athletic Complex",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2027-01-22-boerne-girls-basketball-at-south-san"
-  },
-  {
    "title": "Boerne girls soccer at Harlandale",
    "startDate": "2027-01-22",
    "tag": "Away",
@@ -4910,18 +4731,18 @@
    "id": "sch-boerne-hs-2027-01-22-boerne-girls-soccer-at-harlandale"
   },
   {
-   "title": "Boerne boys soccer vs. Harlandale",
+   "title": "Boerne girls basketball at South San",
    "startDate": "2027-01-22",
-   "tag": "Home",
-   "category": "hs-soccer",
-   "location": "Boerne ISD Stadium",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "South San Athletic Complex",
    "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
    "startTime": "18:30",
    "tags": [
     "school:boerne-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-hs-2027-01-22-boerne-boys-soccer-vs-harlandale"
+   "id": "sch-boerne-hs-2027-01-22-boerne-girls-basketball-at-south-san"
   },
   {
    "title": "Boerne boys basketball vs. South San",
@@ -4938,6 +4759,20 @@
    "id": "sch-boerne-hs-2027-01-22-boerne-boys-basketball-vs-south-san"
   },
   {
+   "title": "Boerne boys soccer vs. Harlandale",
+   "startDate": "2027-01-22",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Boerne ISD Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-01-22-boerne-boys-soccer-vs-harlandale"
+  },
+  {
    "title": "Champion girls soccer vs. John Jay",
    "startDate": "2027-01-22",
    "tag": "Home",
@@ -4950,20 +4785,6 @@
    ],
    "audience": "local",
    "id": "sch-champion-hs-2027-01-22-champion-girls-soccer-vs-john-jay"
-  },
-  {
-   "title": "Champion Theatre: West Side Story - All-School Musical",
-   "startDate": "2027-01-22",
-   "startTime": "19:00",
-   "endTime": "21:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-01-22-champion-theatre-west-side-story-all-school-musical"
   },
   {
    "title": "Champion boys soccer at John Jay",
@@ -5002,16 +4823,15 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "title": "TECA Color Guard Contest @ Sotomayor HS",
+   "id": "2027-01-23-matt-kersh-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Matt Kersh Live at Singing Water Vineyards",
    "startDate": "2027-01-23",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-01-23-teca-color-guard-contest-sotomayor-hs"
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Spend a Saturday afternoon enjoying live music at Singing Water Vineyards with local favorite Matt Kersh on January 23, from 1 to 4 pm. Matt will perform a mix of acoustic covers and original songs, bringing his signa…",
+   "sourceURL": "https://theboernelife.com/events/matt-kersh-live-at-singing-water-vineyards-4/"
   },
   {
    "id": "2027-01-23-utsa-bb-vs-south-florida",
@@ -5034,20 +4854,6 @@
    "startTime": "17:00"
   },
   {
-   "title": "Champion Theatre: West Side Story - All-School Musical",
-   "startDate": "2027-01-23",
-   "startTime": "19:00",
-   "endTime": "21:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-01-23-champion-theatre-west-side-story-all-school-musical"
-  },
-  {
    "id": "2027-01-23-mavs-vs-cavaliers",
    "category": "mavs",
    "title": "Mavericks vs. Cavaliers",
@@ -5057,6 +4863,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-01-23-bobby-joe-and-rock-solid-at-salvador-dobbs",
+   "category": "music",
+   "title": "Bobby Joe and Rock Solid at Salvador DOBBS",
+   "startDate": "2027-01-23",
+   "startTime": "21:00",
+   "endTime": "23:30",
+   "location": "Salvador DOBBS, 512 River Rd",
+   "description": "Enjoy a lively night of live music with Bobby Joe and Rock Solid at Salvador DOBBS on January 23, 2027, from 9 pm to midnight. Bobby Joe and the band will bring an energetic set of hot tunes while the staff serves up …",
+   "sourceURL": "https://theboernelife.com/events/bobby-joe-and-rock-solid-at-salvador-dobbs/"
   },
   {
    "id": "2027-01-24-spurs-vs-trail-blazers",
@@ -5081,18 +4898,15 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Champion Theatre: West Side Story - All-School Musical",
-   "startDate": "2027-01-24",
-   "startTime": "19:00",
-   "endTime": "21:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-01-24-champion-theatre-west-side-story-all-school-musical"
+   "id": "2027-01-25-movie-monday-turtles-all-the-way-down-at-patrick-heath-publi",
+   "category": "movies",
+   "title": "Movie Monday! – Turtles All the Way Down at Patrick Heath Public Library",
+   "startDate": "2027-01-25",
+   "startTime": "16:00",
+   "endTime": "18:00",
+   "location": "Patrick Heath Public Library, 451 N. Main Street",
+   "description": "Teens can enjoy a movie theater experience at the Hub during Movie Monday! at Patrick Heath Public Library on Monday, January 25, from 4 to 6 pm. Held once a month throughout the school year, this program transforms t…",
+   "sourceURL": "https://theboernelife.com/events/movie-monday-turtles-all-the-way-down-at-patrick-heath-public-library/"
   },
   {
    "id": "2027-01-25-mavs-at-bulls",
@@ -5147,20 +4961,6 @@
    "id": "sch-boerne-hs-2027-01-26-boerne-girls-basketball-vs-mccollum"
   },
   {
-   "title": "Champion boys soccer at Harlandale",
-   "startDate": "2027-01-26",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "HARLANDALE MEMORIAL STADIUM",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2027-01-26-champion-boys-soccer-at-harlandale"
-  },
-  {
    "title": "Champion boys basketball at South San",
    "startDate": "2027-01-26",
    "tag": "Away",
@@ -5173,6 +4973,20 @@
    ],
    "audience": "local",
    "id": "sch-champion-hs-2027-01-26-champion-boys-basketball-at-south-san"
+  },
+  {
+   "title": "Champion boys soccer at Harlandale",
+   "startDate": "2027-01-26",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "HARLANDALE MEMORIAL STADIUM",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-01-26-champion-boys-soccer-at-harlandale"
   },
   {
    "title": "Champion girls soccer vs. Harlandale",
@@ -5297,19 +5111,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "HS Region 29 Band Clinic and Concert",
-   "startDate": "2027-01-28",
-   "endDate": "2027-01-29",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-01-28-hs-region-29-band-clinic-and-concert"
-  },
-  {
    "id": "2027-01-28-utsa-bb-vs-north-texas",
    "category": "utsa-bb",
    "title": "UTSA vs. North Texas",
@@ -5330,17 +5131,28 @@
    "sourceURL": "https://theboernelife.com/events/revive-refresh-renew-sale-at-the-8th-street-market/2027-01-29/"
   },
   {
-   "title": "MS Region Orchestra Clinic and Concert",
+   "title": "Champion tennis at A&M Consolidated Invitational",
    "startDate": "2027-01-29",
-   "endDate": "2027-01-30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "TEXAS A&M COLLEGE STATION",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
    "tags": [
-    "district:boerne-isd"
+    "school:champion-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-isd-2027-01-29-ms-region-orchestra-clinic-and-concert"
+   "id": "sch-champion-hs-2027-01-29-champion-tennis-at-a-m-consolidated-invitational"
+  },
+  {
+   "id": "2027-01-29-mardi-gras-masquerade-at-cibolo-ballroom",
+   "category": "music",
+   "title": "Mardi Gras Masquerade at Cibolo Ballroom",
+   "startDate": "2027-01-29",
+   "startTime": "18:30",
+   "endTime": "21:00",
+   "location": "Tapatio Springs Hill Country Resort, 1 Resort Way",
+   "description": "Celebrate the spirit of Mardi Gras with an elegant evening of festive dining, dancing, and entertainment at Cibolo Ballroom on January 29, 2027, from 6:30 pm to 9 pm. Guests can dress in their finest attire and masks …",
+   "sourceURL": "https://theboernelife.com/events/mardi-gras-masquerade-at-cibolo-ballroom/"
   },
   {
    "title": "Boerne girls basketball at Alamo Heights",
@@ -5449,6 +5261,19 @@
    "tv": "Space City Home Network"
   },
   {
+   "title": "Champion tennis at A&M Consolidated Invitational",
+   "startDate": "2027-01-30",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "TEXAS A&M COLLEGE STATION",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-01-30-champion-tennis-at-a-m-consolidated-invitational"
+  },
+  {
    "id": "2027-01-30-horns-bb-vs-kentucky",
    "category": "horns-bb",
    "title": "Texas vs. Kentucky",
@@ -5457,6 +5282,17 @@
    "tag": "Home",
    "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
    "startTime": "11:00"
+  },
+  {
+   "id": "2027-01-30-collie-miller-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Collie Miller Live at Singing Water Vineyards",
+   "startDate": "2027-01-30",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Enjoy an afternoon of country and folk music at Singing Water Vineyards with local singer-songwriter Collie Miller on Saturday, January 30, from 1 to 4 pm. Bringing her country and folk roots to the stage, Collie will…",
+   "sourceURL": "https://theboernelife.com/events/collie-miller-live-at-singing-water-vineyards-3/"
   },
   {
    "title": "Boerne girls softball at Dripping Springs",
@@ -5496,6 +5332,28 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2027-01-30-bhs-winter-formal"
+  },
+  {
+   "id": "2027-01-30-matt-parker-live-at-salvador-dobbs",
+   "category": "music",
+   "title": "Matt Parker Live at Salvador DOBBS",
+   "startDate": "2027-01-30",
+   "startTime": "21:00",
+   "endTime": "23:30",
+   "location": "Salvador DOBBS, 512 River Rd",
+   "description": "Matt Parker returns to the Salvador DOBBS stage on January 30, 2027, from 9 pm to midnight, with a mix of rock, country, and Texas blues. Guests can enjoy an evening of live music, tasty drinks, and a welcoming atmosp…",
+   "sourceURL": "https://theboernelife.com/events/matt-parker-live-at-salvador-dobbs-3/"
+  },
+  {
+   "id": "2027-01-31-andy-garcia-live-at-singing-water-vineyards",
+   "category": "music",
+   "title": "Andy Garcia Live at Singing Water Vineyards",
+   "startDate": "2027-01-31",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Singing Water Vineyards, 316 Mill Dam Rd",
+   "description": "Spend Sunday afternoon enjoying live music at Singing Water Vineyards with local singer-songwriter and community favorite Andy Garcia on January 31, from 1 to 4 pm. Andy will perform a variety of acoustic favorites sp…",
+   "sourceURL": "https://theboernelife.com/events/andy-garcia-live-at-singing-water-vineyards-3/"
   },
   {
    "id": "2027-01-31-utsa-bb-at-wichita-state",
@@ -5569,20 +5427,6 @@
    "id": "sch-boerne-ms-north-ms-2027-02-02-rising-6th-grade-parent-night-auditorium"
   },
   {
-   "title": "Boerne girls basketball at Champion",
-   "startDate": "2027-02-02",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Boerne Champion High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2027-02-02-boerne-girls-basketball-at-champion"
-  },
-  {
    "title": "Boerne girls soccer at Mccollum",
    "startDate": "2027-02-02",
    "tag": "Away",
@@ -5595,6 +5439,20 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2027-02-02-boerne-girls-soccer-at-mccollum"
+  },
+  {
+   "title": "Boerne girls basketball at Champion",
+   "startDate": "2027-02-02",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "Boerne Champion High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-02-boerne-girls-basketball-at-champion"
   },
   {
    "title": "Boerne boys soccer vs. Mccollum",
@@ -5742,6 +5600,19 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
+   "title": "Champion tennis at Dominion Winter Classic",
+   "startDate": "2027-02-04",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "DOMINION COUNTRY CLUB",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-04-champion-tennis-at-dominion-winter-classic"
+  },
+  {
    "title": "Boerne track & field at Champion Meet",
    "startDate": "2027-02-04",
    "tag": "Away",
@@ -5802,6 +5673,170 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "title": "Boerne tennis at Mason Puncher Invitational",
+   "startDate": "2027-02-05",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Mason High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-05-boerne-tennis-at-mason-puncher-invitational"
+  },
+  {
+   "title": "Boerne boys basketball at John Jay",
+   "startDate": "2027-02-05",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "JOHN JAY HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-05-boerne-boys-basketball-at-john-jay"
+  },
+  {
+   "title": "Champion tennis at Dominion Winter Classic",
+   "startDate": "2027-02-05",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "DOMINION COUNTRY CLUB",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-05-champion-tennis-at-dominion-winter-classic"
+  },
+  {
+   "title": "Champion swimming & diving at Regional Prelims",
+   "startDate": "2027-02-05",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Regional Prelims",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-05-champion-swimming-diving-at-regional-prelims"
+  },
+  {
+   "title": "Boerne boys soccer at Alamo Heights",
+   "startDate": "2027-02-05",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "ALAMO HEIGHTS HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-05-boerne-boys-soccer-at-alamo-heights"
+  },
+  {
+   "title": "Boerne girls basketball vs. John Jay",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Boerne High School Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-05-boerne-girls-basketball-vs-john-jay"
+  },
+  {
+   "title": "Boerne girls soccer vs. Alamo Heights",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Boerne ISD Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-05-boerne-girls-soccer-vs-alamo-heights"
+  },
+  {
+   "title": "Champion girls basketball at Alamo Heights",
+   "startDate": "2027-02-05",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "ALAMO HEIGHTS HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-05-champion-girls-basketball-at-alamo-heights"
+  },
+  {
+   "title": "Champion boys soccer at Mccollum",
+   "startDate": "2027-02-05",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "HARLANDALE MEMORIAL STADIUM",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-05-champion-boys-soccer-at-mccollum"
+  },
+  {
+   "title": "Champion boys basketball vs. Alamo Heights",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Champion High School Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-05-champion-boys-basketball-vs-alamo-heights"
+  },
+  {
+   "title": "Champion girls soccer vs. Mccollum",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Champion High School Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-05-champion-girls-soccer-vs-mccollum"
+  },
+  {
+   "title": "Boerne girls softball vs. Fredericksburg",
+   "startDate": "2027-02-05",
+   "tag": "Home",
+   "category": "hs-baseball",
+   "location": "Boerne High School Softball Field",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-05-boerne-girls-softball-vs-fredericksburg"
+  },
+  {
    "id": "2027-02-05-rockets-at-suns",
    "category": "rockets",
    "title": "Rockets at Suns",
@@ -5813,28 +5848,30 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Champion Charms Host MA Dance Competition",
+   "title": "Boerne tennis at Mason Puncher Invitational",
    "startDate": "2027-02-06",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Mason High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
    "tags": [
-    "district:boerne-isd"
+    "school:boerne-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-isd-2027-02-06-champion-charms-host-ma-dance-competition"
+   "id": "sch-boerne-hs-2027-02-06-boerne-tennis-at-mason-puncher-invitational"
   },
   {
-   "title": "TECA Color Guard Contest @ Wagner HS",
+   "title": "Champion swimming & diving at Regional Finals",
    "startDate": "2027-02-06",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Regional Finals",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
    "tags": [
-    "district:boerne-isd"
+    "school:champion-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-isd-2027-02-06-teca-color-guard-contest-wagner-hs"
+   "id": "sch-champion-hs-2027-02-06-champion-swimming-diving-at-regional-finals"
   },
   {
    "title": "Shining Stars Dance Competition @ CHS",
@@ -5927,6 +5964,19 @@
    "tv": "Space City Home Network"
   },
   {
+   "title": "Champion golf at Nbhs Spring Invitational",
+   "startDate": "2027-02-08",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Landa Park Golf Course",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-08-champion-golf-at-nbhs-spring-invitational"
+  },
+  {
    "title": "Orchestra Pre-UIL Concert @ CHS (Time TBD)",
    "startDate": "2027-02-09",
    "location": "Boerne Middle School North",
@@ -5937,20 +5987,6 @@
    ],
    "audience": "local",
    "id": "sch-boerne-ms-north-ms-2027-02-09-orchestra-pre-uil-concert-chs-time-tbd"
-  },
-  {
-   "title": "Boerne ISD Orchestras Pre-UIL Concert & Clinic",
-   "startDate": "2027-02-09",
-   "startTime": "16:45",
-   "endTime": "19:45",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-02-09-boerne-isd-orchestras-pre-uil-concert-clinic"
   },
   {
    "id": "2027-02-09-horns-bb-vs-alabama",
@@ -5995,6 +6031,17 @@
    "tag": "Away",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
+  },
+  {
+   "id": "2027-02-11-hill-country-poets-monthly-open-mic-at-the-boerne-bookshop",
+   "category": "market",
+   "title": "Hill Country Poets Monthly Open Mic at The Boerne Bookshop",
+   "startDate": "2027-02-11",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "The Boerne Bookshop, 153 S Main Street",
+   "description": "Poetry enthusiasts and aspiring writers can share their work and enjoy an evening of spoken word at the Hill Country Poets Monthly Open Mic. Hosted by The Boerne Bookshop, this gathering takes place on the second Thur…",
+   "sourceURL": "https://theboernelife.com/events/hill-country-poets-monthly-open-mic-at-the-boerne-bookshop-2/2027-02-11/"
   },
   {
    "id": "2027-02-11-mavs-vs-trail-blazers",
@@ -6050,18 +6097,6 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
-  },
-  {
-   "title": "Bisd Uil One-Act Play Clinic",
-   "startDate": "2027-02-13",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-02-13-bisd-uil-one-act-play-clinic"
   },
   {
    "title": "Shining Stars Dance Competition -Crowdpleasers (Seguin)",
@@ -6277,20 +6312,6 @@
    "id": "sch-boerne-ms-north-ms-2027-02-19-shining-stars-competition-showmakers-o-connor-"
   },
   {
-   "title": "BMSN Spring Musical",
-   "startDate": "2027-02-19",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-02-19-bmsn-spring-musical"
-  },
-  {
    "title": "Musical Public Performance",
    "startDate": "2027-02-19",
    "startTime": "18:00",
@@ -6303,20 +6324,6 @@
    ],
    "audience": "local",
    "id": "sch-boerne-ms-north-ms-2027-02-19-musical-public-performance"
-  },
-  {
-   "title": "BMSN Spring Musical",
-   "startDate": "2027-02-20",
-   "startTime": "14:00",
-   "endTime": "15:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-02-20-bmsn-spring-musical"
   },
   {
    "title": "Musical Public Performance",
@@ -6398,18 +6405,6 @@
    "startTime": "14:00"
   },
   {
-   "title": "HS & MS Full Orchestra UIL",
-   "startDate": "2027-02-23",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-02-23-hs-ms-full-orchestra-uil"
-  },
-  {
    "title": "Panoramic Pictures",
    "startDate": "2027-02-23",
    "location": "Boerne Middle School North",
@@ -6420,20 +6415,6 @@
    ],
    "audience": "local",
    "id": "sch-boerne-ms-north-ms-2027-02-23-panoramic-pictures"
-  },
-  {
-   "title": "BMSN Pre UIL Choir Concert",
-   "startDate": "2027-02-23",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-02-23-bmsn-pre-uil-choir-concert"
   },
   {
    "title": "Spring Picture Day",
@@ -6478,18 +6459,6 @@
    "tag": "Home",
    "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
    "startTime": "19:00"
-  },
-  {
-   "title": "CES 2nd Grade Musical-\"It's A Hit!\" 8:00 AM & 5:30 PM",
-   "startDate": "2027-02-25",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-02-25-ces-2nd-grade-musical-it-s-a-hit-8-00-am-5-30-pm"
   },
   {
    "title": "Panoramic Pictures Sales (During all lunches)",
@@ -6608,20 +6577,6 @@
    ],
    "audience": "local",
    "id": "sch-boerne-ms-north-ms-2027-02-27-shining-stars-dance-competition-crowdpleasers-"
-  },
-  {
-   "title": "HS Orchestra Solo & Ensemble Contest",
-   "startDate": "2027-02-27",
-   "startTime": "10:00",
-   "endTime": "14:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-02-27-hs-orchestra-solo-ensemble-contest"
   },
   {
    "id": "2027-02-27-austinfc-at-st-louis-city-sc",
@@ -6748,33 +6703,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "UIL HS String Orch",
-   "startDate": "2027-03-02",
-   "endDate": "2027-03-03",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-03-02-uil-hs-string-orch"
-  },
-  {
-   "title": "Champion Cluster PreUIL",
-   "startDate": "2027-03-02",
-   "startTime": "16:00",
-   "endTime": "21:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-03-02-champion-cluster-preuil"
-  },
-  {
    "title": "VMS Pre-UIL Performance at CHS",
    "startDate": "2027-03-02",
    "startTime": "17:00",
@@ -6865,31 +6793,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "title": "UIL MS String Orchestra",
-   "startDate": "2027-03-04",
-   "endDate": "2027-03-05",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-03-04-uil-ms-string-orchestra"
-  },
-  {
-   "title": "UIL Hill Country MS/HS Concert and Sight reading Evaluations",
-   "startDate": "2027-03-04",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-03-04-uil-hill-country-ms-hs-concert-and-sight-reading-evalu"
-  },
-  {
    "title": "Orchestra - UIL @ O'Connor High School",
    "startDate": "2027-03-04",
    "endDate": "2027-03-05",
@@ -6901,20 +6804,6 @@
    ],
    "audience": "local",
    "id": "sch-boerne-ms-north-ms-2027-03-04-orchestra-uil-o-connor-high-school"
-  },
-  {
-   "title": "FORES Choir Spring Concert",
-   "startDate": "2027-03-04",
-   "startTime": "17:00",
-   "endTime": "17:30",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-03-04-fores-choir-spring-concert"
   },
   {
    "id": "2027-03-04-utsa-bb-at-uab",
@@ -6936,19 +6825,6 @@
    "tag": "Home",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
-   "title": "Hs Uil One-Act Play District Contest",
-   "startDate": "2027-03-05",
-   "endDate": "2027-03-06",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2027-03-05-hs-uil-one-act-play-district-contest"
   },
   {
    "title": "Nine Weeks Ends",
@@ -7074,6 +6950,20 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
+   "title": "Spring Break",
+   "startDate": "2027-03-08",
+   "startTime": "08:00",
+   "endTime": "17:00",
+   "location": "All campuses",
+   "sourceURL": "https://www.boerneisd.net/",
+   "category": "school",
+   "tags": [
+    "district:boerne-isd"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-isd-2027-03-08-spring-break"
+  },
+  {
    "id": "2027-03-08-mavs-at-thunder",
    "category": "mavs",
    "title": "Mavericks at Thunder",
@@ -7094,6 +6984,20 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "title": "Spring Break",
+   "startDate": "2027-03-09",
+   "startTime": "08:00",
+   "endTime": "17:00",
+   "location": "All campuses",
+   "sourceURL": "https://www.boerneisd.net/",
+   "category": "school",
+   "tags": [
+    "district:boerne-isd"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-isd-2027-03-09-spring-break"
   },
   {
    "id": "2027-03-09-spurs-vs-wizards",
@@ -7128,6 +7032,20 @@
    "startTime": "07:00"
   },
   {
+   "title": "Spring Break",
+   "startDate": "2027-03-10",
+   "startTime": "08:00",
+   "endTime": "17:00",
+   "location": "All campuses",
+   "sourceURL": "https://www.boerneisd.net/",
+   "category": "school",
+   "tags": [
+    "district:boerne-isd"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-isd-2027-03-10-spring-break"
+  },
+  {
    "id": "2027-03-10-rockets-at-jazz",
    "category": "rockets",
    "title": "Rockets at Jazz",
@@ -7137,6 +7055,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-03-11-hill-country-poets-monthly-open-mic-at-the-boerne-bookshop",
+   "category": "market",
+   "title": "Hill Country Poets Monthly Open Mic at The Boerne Bookshop",
+   "startDate": "2027-03-11",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "The Boerne Bookshop, 153 S Main Street",
+   "description": "Poetry enthusiasts and aspiring writers can share their work and enjoy an evening of spoken word at the Hill Country Poets Monthly Open Mic. Hosted by The Boerne Bookshop, this gathering takes place on the second Thur…",
+   "sourceURL": "https://theboernelife.com/events/hill-country-poets-monthly-open-mic-at-the-boerne-bookshop-2/2027-03-11/"
   },
   {
    "id": "2027-03-11-spurs-vs-76ers",
@@ -7159,6 +7088,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-03-13-boerne-market-days-at-main-plaza",
+   "category": "market",
+   "title": "Boerne Market Days at Main Plaza",
+   "startDate": "2027-03-13",
+   "startTime": "10:00",
+   "endTime": "17:00",
+   "location": "Boerne Main Plaza, 100 N. Main Street",
+   "description": "Boerne Market Days brings a lively outdoor shopping experience to the heart of Boerne’s historic district on the second full weekend of every month. Artists, craftsmen, and local vendors gather at Main Plaza to showca…",
+   "sourceURL": "https://theboernelife.com/events/boerne-market-days-at-main-plaza-2/2027-03-13/"
   },
   {
    "id": "2027-03-13-dynamo-vs-la-galaxy",
@@ -7225,6 +7165,17 @@
    "location": "Guadalupe River State Park, 3350 Park Road 31",
    "description": "Explore the natural beauty of the Bauer Unit with a guided dog walk led by park volunteer Ed and B.A.R.K. Ranger Baxter. This approximately two-mile hike offers an opportunity to enjoy the outdoors with your canine co…",
    "sourceURL": "https://theboernelife.com/events/paws-and-paths-exploring-the-bauer-unit-at-guadalupe-river-state-park-2/2027-03-14/"
+  },
+  {
+   "id": "2027-03-14-boerne-market-days-at-main-plaza",
+   "category": "market",
+   "title": "Boerne Market Days at Main Plaza",
+   "startDate": "2027-03-14",
+   "startTime": "10:00",
+   "endTime": "16:00",
+   "location": "Boerne Main Plaza, 100 N. Main Street",
+   "description": "Boerne Market Days brings a lively outdoor shopping experience to the heart of Boerne’s historic district on the second full weekend of every month. Artists, craftsmen, and local vendors gather at Main Plaza to showca…",
+   "sourceURL": "https://theboernelife.com/events/boerne-market-days-at-main-plaza-3/2027-03-14/"
   },
   {
    "id": "2027-03-14-spurs-at-thunder",
@@ -8057,6 +8008,17 @@
    "startTime": "13:40"
   },
   {
+   "id": "2027-04-08-hill-country-poets-monthly-open-mic-at-the-boerne-bookshop",
+   "category": "market",
+   "title": "Hill Country Poets Monthly Open Mic at The Boerne Bookshop",
+   "startDate": "2027-04-08",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "The Boerne Bookshop, 153 S Main Street",
+   "description": "Poetry enthusiasts and aspiring writers can share their work and enjoy an evening of spoken word at the Hill Country Poets Monthly Open Mic. Hosted by The Boerne Bookshop, this gathering takes place on the second Thur…",
+   "sourceURL": "https://theboernelife.com/events/hill-country-poets-monthly-open-mic-at-the-boerne-bookshop-2/2027-04-08/"
+  },
+  {
    "id": "2027-04-09-rangers-at-cubs",
    "category": "rangers",
    "title": "Rangers at Cubs",
@@ -8116,6 +8078,17 @@
    "location": "Wrigley Field, Chicago",
    "tag": "Away",
    "sourceURL": "https://www.mlb.com/rangers/schedule"
+  },
+  {
+   "id": "2027-04-10-boerne-market-days-at-main-plaza",
+   "category": "market",
+   "title": "Boerne Market Days at Main Plaza",
+   "startDate": "2027-04-10",
+   "startTime": "10:00",
+   "endTime": "17:00",
+   "location": "Boerne Main Plaza, 100 N. Main Street",
+   "description": "Boerne Market Days brings a lively outdoor shopping experience to the heart of Boerne’s historic district on the second full weekend of every month. Artists, craftsmen, and local vendors gather at Main Plaza to showca…",
+   "sourceURL": "https://theboernelife.com/events/boerne-market-days-at-main-plaza-2/2027-04-10/"
   },
   {
    "id": "2027-04-10-astros-vs-guardians",
@@ -8179,6 +8152,17 @@
    "location": "Guadalupe River State Park, 3350 Park Road 31",
    "description": "Explore the natural beauty of the Bauer Unit with a guided dog walk led by park volunteer Ed and B.A.R.K. Ranger Baxter. This approximately two-mile hike offers an opportunity to enjoy the outdoors with your canine co…",
    "sourceURL": "https://theboernelife.com/events/paws-and-paths-exploring-the-bauer-unit-at-guadalupe-river-state-park-2/2027-04-11/"
+  },
+  {
+   "id": "2027-04-11-boerne-market-days-at-main-plaza",
+   "category": "market",
+   "title": "Boerne Market Days at Main Plaza",
+   "startDate": "2027-04-11",
+   "startTime": "10:00",
+   "endTime": "16:00",
+   "location": "Boerne Main Plaza, 100 N. Main Street",
+   "description": "Boerne Market Days brings a lively outdoor shopping experience to the heart of Boerne’s historic district on the second full weekend of every month. Artists, craftsmen, and local vendors gather at Main Plaza to showca…",
+   "sourceURL": "https://theboernelife.com/events/boerne-market-days-at-main-plaza-3/2027-04-11/"
   },
   {
    "id": "2027-04-11-astros-vs-guardians",
@@ -8694,57 +8678,57 @@
   {
    "category": "music",
    "title": "Live music around Boerne",
-   "detail": "Most weeks at Dodging Duck Brewhaus, Lost Oak Cellars, Valeria, Cibolo Creek Brewing, Pinchy’s Lobster & Raw Bar, Tapatio Springs, 259 Brantley’s Bistro & Bar and Bevy Hotel, and more. See The Boerne Life for the week's lineup.",
+   "detail": "Most weeks at Dodging Duck Brewhaus, Valeria, Cibolo Creek Brewing, Pinchy’s Lobster & Raw Bar, Tapatio Springs, 259 Brantley’s Bistro & Bar, Bevy Hotel and AgriCultural Museum and Arts Center, and more. See The Boerne Life for the week's lineup.",
    "sourceURL": "https://theboernelife.com/things-to-do-in-boerne-this-week/"
   }
  ],
  "notices": [
   {
-   "id": "boerne-agenda-council-2026-12-08",
+   "id": "boerne-agenda-boerne-isd-2026-12-14",
    "kind": "agenda",
-   "title": "City Council meets Tue Dec 8, 6:00 PM",
-   "detail": "Boerne City Council regular meeting Tue Dec 8 at 6:00 PM, City Council Chambers. The agenda is posted; tap to read it.",
+   "title": "Boerne ISD board meets Mon Dec 14, 5:00 PM",
+   "detail": "Boerne ISD board of trustees regular meeting Mon Dec 14 at 5:00 PM, BISD Board Room, 235 Johns Road. The agenda is posted; tap to read it.",
    "level": "info",
-   "url": "https://boerne.legistar1.com/boerne/meetings/2026/12/2085_A_City_Council_26-12-08_Agenda.pdf",
-   "source": "City of Boerne",
-   "until": "2026-12-08",
-   "asOf": "2026-12-06",
+   "url": "https://meetings.boardbook.org/Public/Agenda/1350?meeting=778361",
+   "source": "Boerne ISD (BoardBook)",
+   "until": "2026-12-14",
+   "asOf": "2026-12-10",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-41371359",
+   "id": "boerne-pet-50259928",
    "kind": "pets",
-   "title": "Adoptable: Kane, kitten Siamese/Domestic Shorthair",
+   "title": "Adoptable: Carson, 2-month-old Domestic Shorthair",
    "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/41371359-boerne-texas-cat",
+   "url": "https://www.adoptapet.com/pet/50259928-boerne-texas-cat",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-07",
-   "asOf": "2026-12-06",
+   "until": "2026-12-11",
+   "asOf": "2026-12-10",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-48578503",
+   "id": "boerne-pet-50259929",
    "kind": "pets",
-   "title": "Adoptable: Comet, 1-year-old labrador retriever/cattle dog",
-   "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Whiskers, 3-month-old Domestic Mediumhair",
+   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/48578503-boerne-texas-labrador-retriever-mix",
+   "url": "https://www.adoptapet.com/pet/50259929-boerne-texas-cat",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-07",
-   "asOf": "2026-12-06",
+   "until": "2026-12-11",
+   "asOf": "2026-12-10",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-49266547",
+   "id": "boerne-pet-50272630",
    "kind": "pets",
-   "title": "Adoptable: Iris, Australian Cattle Dog/Terrier (Unknown…",
+   "title": "Adoptable: Holly, Rat Terrier/Jack Russell Terrier",
    "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/49266547-boerne-texas-australian-cattle-dog-terrier-unknown-type-medium-mix",
+   "url": "https://www.adoptapet.com/pet/50272630-boerne-texas-rat-terrier-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-07",
-   "asOf": "2026-12-06",
+   "until": "2026-12-11",
+   "asOf": "2026-12-10",
    "collector": "civic"
   },
   {
@@ -8755,7 +8739,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/1947/Water-Restrictions",
    "source": "City of Boerne (Boerne Utilities)",
-   "asOf": "2026-12-06",
+   "asOf": "2026-12-10",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -8838,14 +8822,6 @@
    "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
   },
   {
-   "name": "The Cypress Bar",
-   "kind": "bar & restaurant",
-   "address": "170 S. Main St",
-   "since": "2026-08-11",
-   "source": "Texas Alcoholic Beverage Commission",
-   "url": "https://data.texas.gov/Government-and-Taxes/TABC-License-Information/7hf9-qc9f"
-  },
-  {
    "name": "Bad Ass Coffee of Hawii",
    "kind": "coffee & treats",
    "address": "34590 Interstate 10 W",
@@ -8913,6 +8889,12 @@
   ]
  },
  "newPlacesNews": [
+  {
+   "title": "7 Brew Coffee Is One Step Closer to Coming to Boerne: Here’s What We Know",
+   "url": "https://theboernelife.com/7-brew-coffee-is-one-step-closer-to-coming-to-boerne-heres-what-we-know/",
+   "source": "The Boerne Life",
+   "date": "2026-12-09"
+  },
   {
    "title": "Mystery Solved: DiCicco’s Pizzeria & Backyard Oasis Coming to Former Z’s Pizza Location in Boerne",
    "url": "https://theboernelife.com/diciccos-pizzeria-backyard-oasis-boerne/",
