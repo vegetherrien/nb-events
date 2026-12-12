@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -505,90 +505,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/ugly-sweater-party-w-dj-rob-%40-yellow-dog/12580/"
   },
   {
-   "title": "Lake Dallas boys basketball at Waco",
-   "startDate": "2026-12-11",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Robinson High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "09:55",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-11-lake-dallas-boys-basketball-at-waco"
-  },
-  {
-   "title": "Guyer boys basketball at Coppell",
-   "startDate": "2026-12-11",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Coppell High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
-   "startTime": "16:30",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-11-guyer-boys-basketball-at-coppell"
-  },
-  {
-   "title": "Lake Dallas girls soccer at Faith Family Academy -Oak Cliff…",
-   "startDate": "2026-12-11",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Faith Family Acadmey Dallas",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "17:00",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-11-lake-dallas-girls-soccer-at-faith-family-academy-o"
-  },
-  {
-   "title": "Guyer girls basketball vs. Wakeland",
-   "startDate": "2026-12-11",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Guyer Main Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
-   "startTime": "18:00",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-11-guyer-girls-basketball-vs-wakeland"
-  },
-  {
-   "title": "Lake Dallas girls basketball at Whitesboro Lady Cats",
-   "startDate": "2026-12-11",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Whitesboro High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "18:15",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-11-lake-dallas-girls-basketball-at-whitesboro-lady-ca"
-  },
-  {
-   "title": "Lake Dallas boys soccer vs. Denton DHS",
-   "startDate": "2026-12-11",
-   "tag": "Home",
-   "category": "hs-soccer",
-   "location": "LDHS Falcon Stadium",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "19:15",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-11-lake-dallas-boys-soccer-vs-denton-dhs"
-  },
-  {
    "id": "2026-12-12-cookies-cocoa",
    "category": "holiday",
    "title": "Cookies & Cocoa",
@@ -661,6 +577,20 @@
    "location": "University of North Texas (UNT), 415 Avenue C, Denton",
    "description": "JOAN OF BARK FEST ~ SATURDAY, DEC 12, 2026 UNT COLLEGE OF MUSIC / MEIT (MU1001) 7:00PM A special event celebrating experimental, contemporary, free, and adventurous music! FREE ADMISSION! DONATIONS WELCOME! Chacon / N…",
    "sourceURL": "https://www.discoverdenton.com/event/joan-of-bark-fest/12576/"
+  },
+  {
+   "title": "GOAL Game Day",
+   "startDate": "2026-12-12",
+   "startTime": "11:00",
+   "endTime": "12:30",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2026-12-12-goal-game-day"
   },
   {
    "id": "2026-12-12-horns-bb-vs-miami-fla",
@@ -973,14 +903,70 @@
   {
    "title": "Early Release for Students",
    "startDate": "2026-12-17",
-   "location": "Guyer High School",
-   "sourceURL": "https://guyerhs.dentonisd.org/",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
    "category": "school",
    "tags": [
-    "school:guyer-hs"
+    "school:mcnair-es"
    ],
    "audience": "local",
-   "id": "sch-guyer-hs-2026-12-17-early-release-for-students"
+   "id": "sch-mcnair-es-2026-12-17-early-release-for-students"
+  },
+  {
+   "title": "School Holiday Sing Along",
+   "startDate": "2026-12-17",
+   "startTime": "08:15",
+   "endTime": "09:00",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2026-12-17-school-holiday-sing-along"
+  },
+  {
+   "title": "4th Grade Holiday Party",
+   "startDate": "2026-12-17",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2026-12-17-4th-grade-holiday-party"
+  },
+  {
+   "title": "2nd Grade Holiday Party",
+   "startDate": "2026-12-17",
+   "startTime": "09:00",
+   "endTime": "09:45",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2026-12-17-2nd-grade-holiday-party"
+  },
+  {
+   "title": "1st Grade Holiday Party",
+   "startDate": "2026-12-17",
+   "startTime": "10:45",
+   "endTime": "12:00",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2026-12-17-1st-grade-holiday-party"
   },
   {
    "id": "2026-12-17-mavs-at-76ers",
@@ -1010,6 +996,20 @@
    "location": "Crafted Connection, 207 West Hickory Street Suite 110, Denton",
    "description": "Step out of the holiday chaos for a couple of hours. Join Crafted Connection on the Square in downtown Denton for a relaxed evening of painting, unwinding, and meeting new people. Come on your own or bring a friend. A…",
    "sourceURL": "https://www.discoverdenton.com/event/mr-and-mrs-mistletoe-paint-night/12601/"
+  },
+  {
+   "title": "5th Grade Holiday Party",
+   "startDate": "2026-12-18",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2026-12-18-5th-grade-holiday-party"
   },
   {
    "title": "Guyer girls basketball at Lewisville LHS",
@@ -1219,18 +1219,6 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
    "tv": "DAZN"
-  },
-  {
-   "title": "Winter Break",
-   "startDate": "2026-12-21",
-   "location": "Guyer High School",
-   "sourceURL": "https://guyerhs.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-21-winter-break"
   },
   {
    "id": "2026-12-21-horns-bb-vs-prairie-view-a-m",
@@ -5666,17 +5654,17 @@
  ],
  "notices": [
   {
-   "id": "corinth-school-guyer-hs-planned-2026-12-17",
+   "id": "corinth-school-mcnair-es-planned-2026-12-17",
    "kind": "school",
-   "title": "Early release Thu Dec 17 (Guyer HS)",
-   "detail": "Guyer HS calendar: early release Thu Dec 17. (Early Release for Students)",
+   "title": "Early release Thu Dec 17 (Mcnair ES)",
+   "detail": "Mcnair ES calendar: early release Thu Dec 17. (Early Release for Students)",
    "level": "info",
-   "url": "https://guyerhs.dentonisd.org/",
-   "source": "Guyer HS campus calendar",
-   "asOf": "2026-12-11",
+   "url": "https://mcnaires.dentonisd.org/",
+   "source": "Mcnair ES campus calendar",
+   "asOf": "2026-12-12",
    "until": "2026-12-17",
    "tags": [
-    "school:guyer-hs"
+    "school:mcnair-es"
    ],
    "audience": "local",
    "collector": "schools_trash"
@@ -5689,7 +5677,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-11",
+   "asOf": "2026-12-12",
    "collector": "utilities"
   }
  ],
