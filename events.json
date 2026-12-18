@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "timeZone": "America/Chicago",
  "title": "New Braunfels Event Calendar",
  "city": {
@@ -2783,47 +2783,6 @@
    "sourceURL": "https://www.visitnbtx.com/events/the-pretzel-meisters-at-krauses-cafe"
   },
   {
-   "title": "5th Grade to the McNay",
-   "startDate": "2026-12-17",
-   "startTime": "10:00",
-   "endTime": "14:00",
-   "location": "Seele Elementary",
-   "sourceURL": "https://nbisd.org/se/",
-   "category": "school",
-   "tags": [
-    "school:seele-es"
-   ],
-   "audience": "local",
-   "id": "sch-seele-es-2026-12-17-5th-grade-to-the-mcnay"
-  },
-  {
-   "title": "Nbms Christmas Band Visit",
-   "startDate": "2026-12-17",
-   "startTime": "13:00",
-   "endTime": "13:30",
-   "location": "Walnut Springs Elementary",
-   "sourceURL": "https://nbisd.org/wse/",
-   "category": "school",
-   "tags": [
-    "school:walnut-springs-es"
-   ],
-   "audience": "local",
-   "id": "sch-walnut-springs-es-2026-12-17-nbms-christmas-band-visit"
-  },
-  {
-   "title": "Pack Party",
-   "startDate": "2026-12-17",
-   "startTime": "13:50",
-   "location": "Danville Middle School",
-   "sourceURL": "https://www.comalisd.org/apps/events/60795638/",
-   "category": "school",
-   "tags": [
-    "school:danville-ms"
-   ],
-   "audience": "local",
-   "id": "sch-danville-ms-2026-12-17-pack-party"
-  },
-  {
    "id": "2026-12-17-cohere-office-open-late",
    "category": "hood",
    "title": "Cohere office open late",
@@ -2852,45 +2811,6 @@
    ]
   },
   {
-   "title": "Christmas Programs",
-   "startDate": "2026-12-17",
-   "startTime": "18:00",
-   "endTime": "19:30",
-   "location": "Goodwin Frazier Elementary School",
-   "sourceURL": "https://www.comalisd.org/apps/events/63857963/",
-   "category": "school",
-   "tags": [
-    "school:goodwin-frazier-es"
-   ],
-   "audience": "local",
-   "id": "sch-goodwin-frazier-es-2026-12-17-christmas-programs"
-  },
-  {
-   "id": "2026-12-17-mavs-at-76ers",
-   "category": "mavs",
-   "title": "Mavericks at 76ers",
-   "startDate": "2026-12-17",
-   "startTime": "18:00",
-   "location": "Philadelphia",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
-   "title": "3rd Grade Winter Musical",
-   "startDate": "2026-12-17",
-   "startTime": "18:30",
-   "endTime": "19:00",
-   "location": "Freiheit Elementary School",
-   "sourceURL": "https://www.comalisd.org/apps/events/60781424/",
-   "category": "school",
-   "tags": [
-    "school:freiheit-es"
-   ],
-   "audience": "local",
-   "id": "sch-freiheit-es-2026-12-17-3rd-grade-winter-musical"
-  },
-  {
    "id": "2026-12-17-ballet-texas-presents-the-nutcracker",
    "category": "holiday",
    "title": "Ballet Texas Presents the Nutcracker",
@@ -2900,19 +2820,6 @@
    "location": "Brauntex Theatre, 290 W San Antonio St",
    "description": "Nothing captures the holiday magic better than Ballet Texas’ production of The Nutcracker! Enjoy the magic as Clara dreams that her beloved nutcracker toy has come to life. Swords clash as her nutcracker prince leads …",
    "sourceURL": "https://brauntex.org/event/ballet-texas-presents-the-nutcracker-11/"
-  },
-  {
-   "title": "Choir Winter Concert",
-   "startDate": "2026-12-17",
-   "startTime": "19:30",
-   "location": "Davenport High School",
-   "sourceURL": "https://www.comalisd.org/apps/events/60793303/",
-   "category": "school",
-   "tags": [
-    "school:davenport-hs"
-   ],
-   "audience": "local",
-   "id": "sch-davenport-hs-2026-12-17-choir-winter-concert"
   },
   {
    "id": "2026-12-17-william-clark-green-the-good-time-tour-acoustic",
@@ -2984,6 +2891,21 @@
    "endTime": "19:30",
    "location": "Iron Works, 508 Rusk Street New Braunfels, Texas 78130",
    "sourceURL": "https://www.visitnbtx.com/events/508-rusk-street"
+  },
+  {
+   "id": "2026-12-18-bowling-league-interest-meeting",
+   "category": "hood",
+   "title": "Bowling League interest meeting",
+   "startDate": "2026-12-18",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Winslet Provisions",
+   "description": "Join Jerry Bonomo, Del Webb of Veramendi resident, in Winslet Provisions and learn more about the Fiesta Bowling Lanes senior mixed league. Curious about joining a bowling league? Come learn about the Del Webb/Veramen…",
+   "sourceURL": "https://lifeatveramendi.org/event/bowling-league-interest-meeting-2/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2026-12-18-mckenna-s-christmas-concert",
@@ -3749,16 +3671,6 @@
    "id": "sch-long-creek-hs-2026-12-22-long-creek-girls-basketball-vs-smithson-valley-rang"
   },
   {
-   "id": "2026-12-22-utsa-bb-vs-huston-tillotson",
-   "category": "utsa-bb",
-   "title": "UTSA vs. Huston-Tillotson",
-   "startDate": "2026-12-22",
-   "location": "Convocation Center, San Antonio",
-   "tag": "Home",
-   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
-   "startTime": "12:00"
-  },
-  {
    "title": "New Braunfels girls basketball at MacArthuur",
    "startDate": "2026-12-22",
    "tag": "Away",
@@ -3771,6 +3683,16 @@
    ],
    "audience": "local",
    "id": "sch-new-braunfels-hs-2026-12-22-new-braunfels-girls-basketball-at-macarthuur"
+  },
+  {
+   "id": "2026-12-22-utsa-bb-vs-huston-tillotson",
+   "category": "utsa-bb",
+   "title": "UTSA vs. Huston-Tillotson",
+   "startDate": "2026-12-22",
+   "location": "Convocation Center, San Antonio",
+   "tag": "Home",
+   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
+   "startTime": "12:00"
   },
   {
    "title": "New Braunfels boys basketball vs. MacArthur",
@@ -4236,16 +4158,6 @@
    "id": "sch-canyon-hs-2026-12-29-canyon-girls-soccer-vs-harlan"
   },
   {
-   "id": "2026-12-29-utsa-bb-at-minnesota",
-   "category": "utsa-bb",
-   "title": "UTSA at Minnesota",
-   "startDate": "2026-12-29",
-   "location": "Minneapolis, Minn.",
-   "tag": "Away",
-   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
-   "startTime": "19:00"
-  },
-  {
    "id": "2026-12-29-horns-bb-vs-east-texas-a-m",
    "category": "horns-bb",
    "title": "Texas vs. East Texas A&M",
@@ -4255,6 +4167,16 @@
    "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
    "startTime": "19:00",
    "tv": "SEC Network+"
+  },
+  {
+   "id": "2026-12-29-utsa-bb-at-minnesota",
+   "category": "utsa-bb",
+   "title": "UTSA at Minnesota",
+   "startDate": "2026-12-29",
+   "location": "Minneapolis, Minn.",
+   "tag": "Away",
+   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
+   "startTime": "19:00"
   },
   {
    "id": "2026-12-29-spurs-at-grizzlies",
@@ -4494,17 +4416,6 @@
    "sourceURL": "https://www.visitnbtx.com/events/art-haus-in-downtown-nb"
   },
   {
-   "id": "2027-01-01-mavs-at-rockets",
-   "category": "mavs",
-   "title": "Mavericks at Rockets",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Houston",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "MavsTV+ or League Pass"
-  },
-  {
    "id": "2027-01-01-rockets-vs-mavericks",
    "category": "rockets",
    "title": "Rockets vs. Mavericks",
@@ -4514,6 +4425,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-01-01-mavs-at-rockets",
+   "category": "mavs",
+   "title": "Mavericks at Rockets",
+   "startDate": "2027-01-01",
+   "startTime": "19:30",
+   "location": "Houston",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
+   "tv": "MavsTV+ or League Pass"
   },
   {
    "id": "2027-01-01-red-iron-push",
@@ -5379,6 +5301,21 @@
    "id": "sch-davenport-hs-2027-01-08-davenport-boys-soccer-at-somerset-shs-bulldog"
   },
   {
+   "id": "2027-01-08-food-truck-friday-taste-of-808",
+   "category": "hood",
+   "title": "Food Truck Friday - Taste of 808",
+   "startDate": "2027-01-08",
+   "startTime": "17:00",
+   "endTime": "20:00",
+   "location": "Veramendi",
+   "description": "Skip the cooking and join your neighbors for Food Truck Friday! Grab dinner from a local food truck, catch up with friends, and meet someone new. Bring the family, a lawn chair or blanket, and your appetite. Where: on…",
+   "sourceURL": "https://lifeatveramendi.org/event/food-truck-friday-taste-of-808/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "title": "Davenport girls basketball at Kerrville Tivy Antlers",
    "startDate": "2027-01-08",
    "tag": "Away",
@@ -6085,16 +6022,6 @@
    "sourceURL": "https://gruenehall.com/event/austin-gilliam-14/"
   },
   {
-   "id": "2027-01-13-utsa-bb-at-charlotte",
-   "category": "utsa-bb",
-   "title": "UTSA at Charlotte",
-   "startDate": "2027-01-13",
-   "location": "Charlotte, N.C.",
-   "tag": "Away",
-   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
-   "startTime": "18:00"
-  },
-  {
    "title": "New Braunfels wrestling at Long Creek LC",
    "startDate": "2027-01-13",
    "tag": "Away",
@@ -6107,6 +6034,16 @@
    ],
    "audience": "local",
    "id": "sch-new-braunfels-hs-2027-01-13-new-braunfels-wrestling-at-long-creek-lc"
+  },
+  {
+   "id": "2027-01-13-utsa-bb-at-charlotte",
+   "category": "utsa-bb",
+   "title": "UTSA at Charlotte",
+   "startDate": "2027-01-13",
+   "location": "Charlotte, N.C.",
+   "tag": "Away",
+   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
+   "startTime": "18:00"
   },
   {
    "id": "2027-01-13-rockets-at-thunder",
@@ -7143,6 +7080,21 @@
    "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
    "startTime": "20:00",
    "tv": "SEC Network"
+  },
+  {
+   "id": "2027-01-20-coffee-with-cohere",
+   "category": "hood",
+   "title": "Coffee with Cohere",
+   "startDate": "2027-01-20",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Join the Community Life team from 9 – 10 a.m. every third Wednesday of the month at the Welcome Center. Grab a cup of coffee or tea, meet your neighbors, and hear the latest Veramendi updates. Each month has a main fo…",
+   "sourceURL": "https://lifeatveramendi.org/event/coffee-with-cohere/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "title": "Long Creek wrestling at Buda Johnson",
@@ -8334,6 +8286,21 @@
    "sourceURL": "https://tockify.com/mckennamuseum/detail/2519/1801242000000"
   },
   {
+   "id": "2027-01-29-food-truck-friday-taste-of-808",
+   "category": "hood",
+   "title": "Food Truck Friday - Taste of 808",
+   "startDate": "2027-01-29",
+   "startTime": "17:00",
+   "endTime": "20:00",
+   "location": "Veramendi",
+   "description": "Skip the cooking and join your neighbors for Food Truck Friday! Grab dinner from a local food truck, catch up with friends, and meet someone new. Bring the family, a lawn chair or blanket, and your appetite. Where: on…",
+   "sourceURL": "https://lifeatveramendi.org/event/food-truck-friday-taste-of-808-2/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "id": "2027-01-29-family-movie-night",
    "category": "movies",
    "title": "Family Movie Night",
@@ -8343,6 +8310,21 @@
    "location": "McKenna Children's Museum, 801 W San Antonio St",
    "description": "Family Movie Night - Friday, January 29th Join us for a showing of this family film! This is a free event located in the McKenna Events Center, down the hall from the museum! Doors will open at 5:30 PM and the movie w…",
    "sourceURL": "https://tockify.com/mckennamuseum/detail/2534/1801265400000"
+  },
+  {
+   "id": "2027-01-29-veramendi-game-night",
+   "category": "hood",
+   "title": "Veramendi Game Night",
+   "startDate": "2027-01-29",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "Veramendi",
+   "description": "Gather your family, friends, and neighbors for a fun night of board games and activities at the Welcome Center! Bring a favorite game to share or choose from the ones we have on hand. Come with a group or on your own,…",
+   "sourceURL": "https://lifeatveramendi.org/event/veramendi-game-night/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "title": "Davenport girls basketball at Bandera",
@@ -8861,17 +8843,6 @@
    "startTime": "13:00"
   },
   {
-   "id": "2027-01-31-mavs-vs-rockets",
-   "category": "mavs",
-   "title": "Mavericks vs. Rockets",
-   "startDate": "2027-01-31",
-   "startTime": "19:30",
-   "location": "American Airlines Center, Dallas",
-   "tag": "Home",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
    "id": "2027-01-31-rockets-at-mavericks",
    "category": "rockets",
    "title": "Rockets at Mavericks",
@@ -8881,6 +8852,17 @@
    "tag": "Away",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
+  },
+  {
+   "id": "2027-01-31-mavs-vs-rockets",
+   "category": "mavs",
+   "title": "Mavericks vs. Rockets",
+   "startDate": "2027-01-31",
+   "startTime": "19:30",
+   "location": "American Airlines Center, Dallas",
+   "tag": "Home",
+   "tv": "NBC",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
    "id": "2027-02-01-spurs-at-warriors",
@@ -9243,16 +9225,6 @@
    "id": "sch-memorial-es-2027-02-04-2nd-3rd-grade-music-program"
   },
   {
-   "id": "2027-02-04-utsa-bb-vs-florida-atlantic",
-   "category": "utsa-bb",
-   "title": "UTSA vs. Florida Atlantic",
-   "startDate": "2027-02-04",
-   "location": "Convocation Center, San Antonio",
-   "tag": "Home",
-   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
-   "startTime": "19:00"
-  },
-  {
    "title": "Canyon Lake wrestling at Regional Tournament",
    "startDate": "2027-02-04",
    "tag": "Away",
@@ -9265,6 +9237,16 @@
    ],
    "audience": "local",
    "id": "sch-canyon-lake-hs-2027-02-04-canyon-lake-wrestling-at-regional-tournament"
+  },
+  {
+   "id": "2027-02-04-utsa-bb-vs-florida-atlantic",
+   "category": "utsa-bb",
+   "title": "UTSA vs. Florida Atlantic",
+   "startDate": "2027-02-04",
+   "location": "Convocation Center, San Antonio",
+   "tag": "Home",
+   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
+   "startTime": "19:00"
   },
   {
    "id": "2027-02-04-spurs-vs-magic",
@@ -9986,6 +9968,21 @@
    "tv": "Space City Home Network"
   },
   {
+   "id": "2027-02-08-design-review-and-compliance-workshop",
+   "category": "hood",
+   "title": "Design Review and Compliance Workshop",
+   "startDate": "2027-02-08",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Planning a new fence, patio, pergola, or paint color? Join the Veramendi management team for a walkthrough of the Design Review process and the community’s design guidelines. We’ll cover which projects need approval, …",
+   "sourceURL": "https://lifeatveramendi.org/event/design-review-and-compliance-workshop-3/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "title": "Brauntex",
    "startDate": "2027-02-08",
    "startTime": "12:30",
@@ -9998,6 +9995,21 @@
    ],
    "audience": "local",
    "id": "sch-carl-schurz-es-2027-02-08-brauntex"
+  },
+  {
+   "id": "2027-02-09-design-review-and-compliance-workshop",
+   "category": "hood",
+   "title": "Design Review and Compliance Workshop",
+   "startDate": "2027-02-09",
+   "startTime": "17:00",
+   "endTime": "18:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Planning a new fence, patio, pergola, or paint color? Join the Veramendi management team for a walkthrough of the Design Review process and the community’s design guidelines. We’ll cover which projects need approval, …",
+   "sourceURL": "https://lifeatveramendi.org/event/design-review-and-compliance-workshop-15/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "title": "Canyon boys baseball at Medina Valley",
@@ -10967,6 +10979,174 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
+   "title": "Canyon boys baseball at Dripping Springs",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-baseball",
+   "location": "Dripping Springs",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "17:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-16-canyon-boys-baseball-at-dripping-springs"
+  },
+  {
+   "title": "Canyon Lake girls softball at Elgin",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-baseball",
+   "location": "Elgin",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
+   "startTime": "17:00",
+   "tags": [
+    "school:canyon-lake-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-lake-hs-2027-02-16-canyon-lake-girls-softball-at-elgin"
+  },
+  {
+   "title": "Canyon Lake boys baseball vs. Southwest",
+   "startDate": "2027-02-16",
+   "tag": "Home",
+   "category": "hs-baseball",
+   "location": "CLHS-Baseball Field",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:canyon-lake-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-lake-hs-2027-02-16-canyon-lake-boys-baseball-vs-southwest"
+  },
+  {
+   "title": "Canyon girls soccer at EAST CENTRAL HIGH SCHOOL Lady…",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "East Central High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-16-canyon-girls-soccer-at-east-central-high-school-lady"
+  },
+  {
+   "title": "Canyon girls softball at Seguin SB Lady Matadors",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-baseball",
+   "location": "Seguin High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-16-canyon-girls-softball-at-seguin-sb-lady-matadors"
+  },
+  {
+   "title": "Canyon boys soccer vs. EAST CENTRAL HIGH SCHOOL Hornets",
+   "startDate": "2027-02-16",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Cougar Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-16-canyon-boys-soccer-vs-east-central-high-school-hornets"
+  },
+  {
+   "title": "Davenport boys soccer at Bandera",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Bandera HS",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=6779&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:davenport-hs"
+   ],
+   "audience": "local",
+   "id": "sch-davenport-hs-2027-02-16-davenport-boys-soccer-at-bandera"
+  },
+  {
+   "title": "Canyon Lake boys soccer vs. Fredericksburg Soccer",
+   "startDate": "2027-02-16",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Hawk Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-lake-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-lake-hs-2027-02-16-canyon-lake-boys-soccer-vs-fredericksburg-soccer"
+  },
+  {
+   "title": "New Braunfels boys soccer at Lehman LHS Var Soccer",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Lehman LHS Var Soccer",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
+   "startTime": "19:15",
+   "tags": [
+    "school:new-braunfels-hs"
+   ],
+   "audience": "local",
+   "id": "sch-new-braunfels-hs-2027-02-16-new-braunfels-boys-soccer-at-lehman-lhs-var-socc"
+  },
+  {
+   "title": "New Braunfels girls soccer vs. Lehman LHS Var Soccer",
+   "startDate": "2027-02-16",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Unicorn Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
+   "startTime": "19:15",
+   "tags": [
+    "school:new-braunfels-hs"
+   ],
+   "audience": "local",
+   "id": "sch-new-braunfels-hs-2027-02-16-new-braunfels-girls-soccer-vs-lehman-lhs-var-soc"
+  },
+  {
+   "title": "Long Creek boys soccer vs. Veterans Memorial",
+   "startDate": "2027-02-16",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Dragon Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "19:15",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2027-02-16-long-creek-boys-soccer-vs-veterans-memorial"
+  },
+  {
+   "title": "Long Creek girls soccer at Veterans Memorial",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Veterans Memorial",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "19:15",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2027-02-16-long-creek-girls-soccer-at-veterans-memorial"
+  },
+  {
    "id": "2027-02-16-rockets-at-clippers",
    "category": "rockets",
    "title": "Rockets at Clippers",
@@ -10988,6 +11168,21 @@
    ],
    "audience": "local",
    "id": "sch-klein-road-es-2027-02-17-kre-spring-class-pictures"
+  },
+  {
+   "id": "2027-02-17-coffee-with-cohere",
+   "category": "hood",
+   "title": "Coffee with Cohere",
+   "startDate": "2027-02-17",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Join the Community Life team from 9 – 10 a.m. every third Wednesday of the month at the Welcome Center. Grab a cup of coffee or tea, meet your neighbors, and hear the latest Veramendi updates. Each month has a main fo…",
+   "sourceURL": "https://lifeatveramendi.org/event/coffee-with-cohere-2/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2027-02-17-mavs-at-magic",
@@ -11085,16 +11280,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-02-18-utsa-bb-at-tulane",
-   "category": "utsa-bb",
-   "title": "UTSA at Tulane",
-   "startDate": "2027-02-18",
-   "location": "New Orleans, La.",
-   "tag": "Away",
-   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
-   "startTime": "19:00"
-  },
-  {
    "id": "2027-02-18-txst-bb-vs-fresno-state",
    "category": "txst-bb",
    "title": "Bobcats vs. Fresno State",
@@ -11102,6 +11287,16 @@
    "location": "Strahan Arena, San Marcos",
    "tag": "Home",
    "sourceURL": "https://txst.com/sports/mens-basketball/schedule",
+   "startTime": "19:00"
+  },
+  {
+   "id": "2027-02-18-utsa-bb-at-tulane",
+   "category": "utsa-bb",
+   "title": "UTSA at Tulane",
+   "startDate": "2027-02-18",
+   "location": "New Orleans, La.",
+   "tag": "Away",
+   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
    "startTime": "19:00"
   },
   {
@@ -11306,6 +11501,21 @@
    "startTime": "14:00"
   },
   {
+   "id": "2027-02-22-vrmc-operations-101-workshop",
+   "category": "hood",
+   "title": "VRMC Operations 101 Workshop",
+   "startDate": "2027-02-22",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Winslet Provisions",
+   "description": "Whether you just moved in or want a refresher, this workshop covers the essentials of living at Veramendi. Learn about community resources, amenities and how to stay connected, and get your questions answered in person.",
+   "sourceURL": "https://lifeatveramendi.org/event/vrmc-operations-101-workshop/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "title": "1st Grade Music Program",
    "startDate": "2027-02-23",
    "location": "Carl Schurz Elementary",
@@ -11316,6 +11526,21 @@
    ],
    "audience": "local",
    "id": "sch-carl-schurz-es-2027-02-23-1st-grade-music-program"
+  },
+  {
+   "id": "2027-02-23-vrmc-operations-101-workshop",
+   "category": "hood",
+   "title": "VRMC Operations 101 Workshop",
+   "startDate": "2027-02-23",
+   "startTime": "17:00",
+   "endTime": "18:00",
+   "location": "Winslet Provisions",
+   "description": "Whether you just moved in or want a refresher, this workshop covers the essentials of living at Veramendi. Learn about community resources, amenities and how to stay connected, and get your questions answered in person.",
+   "sourceURL": "https://lifeatveramendi.org/event/vrmc-operations-101-workshop-12/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "title": "GT Invention Showcase",
@@ -11411,6 +11636,21 @@
    "tag": "Away",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-02-26-veramendi-game-night",
+   "category": "hood",
+   "title": "Veramendi Game Night",
+   "startDate": "2027-02-26",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "Veramendi",
+   "description": "Gather your family, friends, and neighbors for a fun night of board games and activities at the Welcome Center! Bring a favorite game to share or choose from the ones we have on hand. Come with a group or on your own,…",
+   "sourceURL": "https://lifeatveramendi.org/event/veramendi-game-night-2/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2027-02-26-spurs-vs-grizzlies-austin",
@@ -12037,6 +12277,21 @@
    "id": "sch-comal-isd-2027-03-08-spring-break"
   },
   {
+   "id": "2027-03-08-design-review-and-compliance-workshop",
+   "category": "hood",
+   "title": "Design Review and Compliance Workshop",
+   "startDate": "2027-03-08",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Planning a new fence, patio, pergola, or paint color? Join the Veramendi management team for a walkthrough of the Design Review process and the community’s design guidelines. We’ll cover which projects need approval, …",
+   "sourceURL": "https://lifeatveramendi.org/event/design-review-and-compliance-workshop-4/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "id": "2027-03-08-mavs-at-thunder",
    "category": "mavs",
    "title": "Mavericks at Thunder",
@@ -12057,6 +12312,21 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-03-09-design-review-and-compliance-workshop",
+   "category": "hood",
+   "title": "Design Review and Compliance Workshop",
+   "startDate": "2027-03-09",
+   "startTime": "17:00",
+   "endTime": "18:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Planning a new fence, patio, pergola, or paint color? Join the Veramendi management team for a walkthrough of the Design Review process and the community’s design guidelines. We’ll cover which projects need approval, …",
+   "sourceURL": "https://lifeatveramendi.org/event/design-review-and-compliance-workshop-16/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2027-03-09-spurs-vs-wizards",
@@ -12336,6 +12606,21 @@
    "id": "sch-comal-isd-2027-03-17-st-patrick-s-day"
   },
   {
+   "id": "2027-03-17-coffee-with-cohere",
+   "category": "hood",
+   "title": "Coffee with Cohere",
+   "startDate": "2027-03-17",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Join the Community Life team from 9 – 10 a.m. every third Wednesday of the month at the Welcome Center. Grab a cup of coffee or tea, meet your neighbors, and hear the latest Veramendi updates. Each month has a main fo…",
+   "sourceURL": "https://lifeatveramendi.org/event/coffee-with-cohere-3/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "id": "2027-03-17-mavs-at-thunder",
    "category": "mavs",
    "title": "Mavericks at Thunder",
@@ -12356,6 +12641,34 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "title": "KRE-Math/Science Night",
+   "startDate": "2027-03-18",
+   "startTime": "17:00",
+   "endTime": "18:30",
+   "location": "Klein Road Elementary",
+   "sourceURL": "https://nbisd.org/kre/",
+   "category": "school",
+   "tags": [
+    "school:klein-road-es"
+   ],
+   "audience": "local",
+   "id": "sch-klein-road-es-2027-03-18-kre-math-science-night"
+  },
+  {
+   "title": "Orchestra Concert",
+   "startDate": "2027-03-18",
+   "startTime": "17:30",
+   "endTime": "19:30",
+   "location": "Church Hill Middle School",
+   "sourceURL": "https://www.comalisd.org/apps/events/52806562/",
+   "category": "school",
+   "tags": [
+    "school:church-hill-ms"
+   ],
+   "audience": "local",
+   "id": "sch-church-hill-ms-2027-03-18-orchestra-concert"
   },
   {
    "id": "2027-03-18-live-landa-concert-in-the-park",
@@ -12391,17 +12704,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-19-mavs-at-spurs",
-   "category": "mavs",
-   "title": "Mavericks at Spurs",
-   "startDate": "2027-03-19",
-   "startTime": "19:00",
-   "location": "San Antonio",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
    "id": "2027-03-19-rockets-at-pelicans",
    "category": "rockets",
    "title": "Rockets at Pelicans",
@@ -12411,6 +12713,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-03-19-mavs-at-spurs",
+   "category": "mavs",
+   "title": "Mavericks at Spurs",
+   "startDate": "2027-03-19",
+   "startTime": "19:00",
+   "location": "San Antonio",
+   "tag": "Away",
+   "tv": "NBA TV",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
    "id": "2027-03-19-stoney-larue",
@@ -12499,6 +12812,21 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "id": "2027-03-22-vrmc-operations-101-workshop",
+   "category": "hood",
+   "title": "VRMC Operations 101 Workshop",
+   "startDate": "2027-03-22",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Winslet Provisions",
+   "description": "Whether you just moved in or want a refresher, this workshop covers the essentials of living at Veramendi. Learn about community resources, amenities and how to stay connected, and get your questions answered in person.",
+   "sourceURL": "https://lifeatveramendi.org/event/vrmc-operations-101-workshop-2/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "id": "2027-03-22-rockets-at-cavaliers",
    "category": "rockets",
    "title": "Rockets at Cavaliers",
@@ -12519,6 +12847,21 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-03-23-vrmc-operations-101-workshop",
+   "category": "hood",
+   "title": "VRMC Operations 101 Workshop",
+   "startDate": "2027-03-23",
+   "startTime": "17:00",
+   "endTime": "18:00",
+   "location": "Winslet Provisions",
+   "description": "Whether you just moved in or want a refresher, this workshop covers the essentials of living at Veramendi. Learn about community resources, amenities and how to stay connected, and get your questions answered in person.",
+   "sourceURL": "https://lifeatveramendi.org/event/vrmc-operations-101-workshop-13/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2027-03-24-spurs-at-celtics",
@@ -12604,6 +12947,21 @@
    "endTime": "21:00",
    "location": "NB Live Comedy Club inside Texas Ski Ranch, 6700 I-35 N",
    "sourceURL": "https://www.visitnbtx.com/events/dr-brady-smith-at-nb-live"
+  },
+  {
+   "id": "2027-03-26-veramendi-game-night",
+   "category": "hood",
+   "title": "Veramendi Game Night",
+   "startDate": "2027-03-26",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "Veramendi",
+   "description": "Gather your family, friends, and neighbors for a fun night of board games and activities at the Welcome Center! Bring a favorite game to share or choose from the ones we have on hand. Come with a group or on your own,…",
+   "sourceURL": "https://lifeatveramendi.org/event/veramendi-game-night-3/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2027-03-26-astros-vs-rangers",
@@ -13424,6 +13782,17 @@
    "tv": "DAZN"
   },
   {
+   "id": "2027-04-11-rockets-at-timberwolves",
+   "category": "rockets",
+   "title": "Rockets at Timberwolves",
+   "startDate": "2027-04-11",
+   "startTime": "19:30",
+   "location": "Minneapolis",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
+  },
+  {
    "id": "2027-04-11-mavs-vs-grizzlies",
    "category": "mavs",
    "title": "Mavericks vs. Grizzlies",
@@ -13435,15 +13804,34 @@
    "tv": "MavsTV+ or League Pass"
   },
   {
-   "id": "2027-04-11-rockets-at-timberwolves",
-   "category": "rockets",
-   "title": "Rockets at Timberwolves",
-   "startDate": "2027-04-11",
-   "startTime": "19:30",
-   "location": "Minneapolis",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
+   "id": "2027-04-12-design-review-and-compliance-workshop",
+   "category": "hood",
+   "title": "Design Review and Compliance Workshop",
+   "startDate": "2027-04-12",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Planning a new fence, patio, pergola, or paint color? Join the Veramendi management team for a walkthrough of the Design Review process and the community’s design guidelines. We’ll cover which projects need approval, …",
+   "sourceURL": "https://lifeatveramendi.org/event/design-review-and-compliance-workshop-5/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
+   "id": "2027-04-13-design-review-and-compliance-workshop",
+   "category": "hood",
+   "title": "Design Review and Compliance Workshop",
+   "startDate": "2027-04-13",
+   "startTime": "17:00",
+   "endTime": "18:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Planning a new fence, patio, pergola, or paint color? Join the Veramendi management team for a walkthrough of the Design Review process and the community’s design guidelines. We’ll cover which projects need approval, …",
+   "sourceURL": "https://lifeatveramendi.org/event/design-review-and-compliance-workshop-17/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2027-04-13-rangers-at-reds",
@@ -13672,6 +14060,21 @@
    "startTime": "20:38"
   },
   {
+   "id": "2027-04-21-coffee-with-cohere",
+   "category": "hood",
+   "title": "Coffee with Cohere",
+   "startDate": "2027-04-21",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "location": "Veramendi Welcome Center",
+   "description": "Join the Community Life team from 9 – 10 a.m. every third Wednesday of the month at the Welcome Center. Grab a cup of coffee or tea, meet your neighbors, and hear the latest Veramendi updates. Each month has a main fo…",
+   "sourceURL": "https://lifeatveramendi.org/event/coffee-with-cohere-4/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "id": "2027-04-21-rangers-vs-mariners",
    "category": "rangers",
    "title": "Rangers vs. Mariners",
@@ -13827,6 +14230,21 @@
    "startTime": "13:10"
   },
   {
+   "id": "2027-04-26-vrmc-operations-101-workshop",
+   "category": "hood",
+   "title": "VRMC Operations 101 Workshop",
+   "startDate": "2027-04-26",
+   "startTime": "10:00",
+   "endTime": "11:00",
+   "location": "Winslet Provisions",
+   "description": "Whether you just moved in or want a refresher, this workshop covers the essentials of living at Veramendi. Learn about community resources, amenities and how to stay connected, and get your questions answered in person.",
+   "sourceURL": "https://lifeatveramendi.org/event/vrmc-operations-101-workshop-3/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
+  },
+  {
    "id": "2027-04-26-rangers-at-nationals",
    "category": "rangers",
    "title": "Rangers at Nationals",
@@ -13845,6 +14263,21 @@
    "tag": "Home",
    "sourceURL": "https://www.mlb.com/astros/schedule",
    "startTime": "19:10"
+  },
+  {
+   "id": "2027-04-27-vrmc-operations-101-workshop",
+   "category": "hood",
+   "title": "VRMC Operations 101 Workshop",
+   "startDate": "2027-04-27",
+   "startTime": "17:00",
+   "endTime": "18:00",
+   "location": "Winslet Provisions",
+   "description": "Whether you just moved in or want a refresher, this workshop covers the essentials of living at Veramendi. Learn about community resources, amenities and how to stay connected, and get your questions answered in person.",
+   "sourceURL": "https://lifeatveramendi.org/event/vrmc-operations-101-workshop-14/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2027-04-27-rangers-at-nationals",
@@ -13906,6 +14339,21 @@
    "location": "Brauntex Theatre, 290 W San Antonio St",
    "description": "Celebrate the life, music, and eternal style of the Queen of Tejano music with Genessa & The Selena Experience. Fronted by powerhouse vocalist Genessa Escobar and backed by a dynamic live band, this high-energy produc…",
    "sourceURL": "https://brauntex.org/event/genessa-the-selena-experience/"
+  },
+  {
+   "id": "2027-04-30-veramendi-game-night",
+   "category": "hood",
+   "title": "Veramendi Game Night",
+   "startDate": "2027-04-30",
+   "startTime": "18:00",
+   "endTime": "20:00",
+   "location": "Veramendi",
+   "description": "Gather your family, friends, and neighbors for a fun night of board games and activities at the Welcome Center! Bring a favorite game to share or choose from the ones we have on hand. Come with a group or on your own,…",
+   "sourceURL": "https://lifeatveramendi.org/event/veramendi-game-night-4/",
+   "tags": [
+    "community:veramendi"
+   ],
+   "audience": "local"
   },
   {
    "id": "2027-04-30-astros-at-marlins",
@@ -14062,39 +14510,39 @@
  ],
  "notices": [
   {
-   "id": "nb-pet-78311",
+   "id": "nb-pet-44931",
    "kind": "pets",
-   "title": "Adoptable: Snowglobe, young adult Domestic Short Hair",
+   "title": "Adoptable: Bobbie, adult Domestic Short Hair",
    "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78311-snowglobe-nfc202612360/",
+   "url": "https://hsnba.org/listing/44931-bobbie-nicky-no-tail-hsc202012212/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-18",
-   "asOf": "2026-12-17",
+   "until": "2026-12-19",
+   "asOf": "2026-12-18",
    "collector": "civic"
   },
   {
-   "id": "nb-pet-78318",
+   "id": "nb-pet-44933",
    "kind": "pets",
-   "title": "Adoptable: Lottie, senior border collie",
-   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Willow, adult Domestic Short Hair",
+   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78318-lottie-hsd20261933/",
+   "url": "https://hsnba.org/listing/44933-willow-harry-half-tail-hsc202012213/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-18",
-   "asOf": "2026-12-17",
+   "until": "2026-12-19",
+   "asOf": "2026-12-18",
    "collector": "civic"
   },
   {
-   "id": "nb-pet-78329",
+   "id": "nb-pet-62621",
    "kind": "pets",
-   "title": "Adoptable: Buddy, young adult mastiff",
-   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Rudy, adult Domestic Short Hair",
+   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78329-buddy-nfd202612368/",
+   "url": "https://hsnba.org/listing/62621-rudy-dexter-hsc2024025/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-18",
-   "asOf": "2026-12-17",
+   "until": "2026-12-19",
+   "asOf": "2026-12-18",
    "collector": "civic"
   },
   {
@@ -14105,7 +14553,7 @@
    "level": "info",
    "url": "https://www.comalisd.org/apps/events/46144271/",
    "source": "Comal ISD",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "until": "2027-01-04",
    "tags": [
     "district:comal-isd"
@@ -14121,7 +14569,7 @@
    "level": "info",
    "url": "https://nbisd.org/wp-content/uploads/2026/03/26-27-School-Calendar-English-1-30-26-9-weeks.pdf",
    "source": "NBISD",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "until": "2027-01-04",
    "tags": [
     "district:nbisd"
@@ -14137,7 +14585,7 @@
    "level": "warn",
    "url": "https://www.nbutexas.com/current-drought-stage/",
    "source": "New Braunfels Utilities",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -14161,7 +14609,7 @@
    "level": "warn",
    "url": "https://www.newbraunfels.gov/313/Fire-Marshals-Office",
    "source": "New Braunfels Fire Marshal's Office",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "until": "2027-01-01",
    "collector": "utilities"
   }
