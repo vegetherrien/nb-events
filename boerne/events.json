@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "timeZone": "America/Chicago",
  "title": "Boerne Event Calendar",
  "city": {
@@ -1759,44 +1759,6 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/dobbs-annual-ugly-sweater-karaoke-2?instance_id=20261216200000"
   },
   {
-   "title": "Class Holiday Parties",
-   "startDate": "2026-12-17",
-   "location": "Cibolo Creek Elementary",
-   "sourceURL": "https://cces.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "school:cibolo-creek-es"
-   ],
-   "audience": "local",
-   "id": "sch-cibolo-creek-es-2026-12-17-class-holiday-parties"
-  },
-  {
-   "title": "Classroom Holiday Parties",
-   "startDate": "2026-12-17",
-   "location": "Viola Wilson Elementary",
-   "sourceURL": "https://vwes.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "school:viola-wilson-es"
-   ],
-   "audience": "local",
-   "id": "sch-viola-wilson-es-2026-12-17-classroom-holiday-parties"
-  },
-  {
-   "title": "5th Grade Business Fair",
-   "startDate": "2026-12-17",
-   "startTime": "08:00",
-   "endTime": "11:00",
-   "location": "Cibolo Creek Elementary",
-   "sourceURL": "https://cces.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "school:cibolo-creek-es"
-   ],
-   "audience": "local",
-   "id": "sch-cibolo-creek-es-2026-12-17-5th-grade-business-fair"
-  },
-  {
    "id": "2026-12-17-scenic-overlook-nature-hike-at-guadalupe-river-state-park",
    "category": "nature",
    "title": "Scenic Overlook Nature Hike at Guadalupe River State Park",
@@ -1839,59 +1801,6 @@
    "location": "Lost Oak Cellars @ 111 Rosewood Avenue, Boerne",
    "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/vb1-bella-pelle_VLwN.jpg' /></div><p>Bella Pelle brings a collection of fine Italian leather…",
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/bella-pelle-at-lost-oak-cellars?instance_id=20261217180000"
-  },
-  {
-   "title": "BMSS Choir Concert",
-   "startDate": "2026-12-17",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-17-bmss-choir-concert"
-  },
-  {
-   "id": "2026-12-17-mavs-at-76ers",
-   "category": "mavs",
-   "title": "Mavericks at 76ers",
-   "startDate": "2026-12-17",
-   "startTime": "18:00",
-   "location": "Philadelphia",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
-   "title": "Voss Advanced Bands Winter Concert",
-   "startDate": "2026-12-17",
-   "startTime": "18:15",
-   "endTime": "19:45",
-   "location": "All campuses",
-   "sourceURL": "https://www.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "district:boerne-isd"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-isd-2026-12-17-voss-advanced-bands-winter-concert"
-  },
-  {
-   "title": "Advanced Band Winter Concert",
-   "startDate": "2026-12-17",
-   "startTime": "18:30",
-   "endTime": "19:30",
-   "location": "Capt. Mark Tyler Voss Middle School",
-   "sourceURL": "https://vms.boerneisd.net/",
-   "category": "school",
-   "tags": [
-    "school:voss-ms"
-   ],
-   "audience": "local",
-   "id": "sch-voss-ms-2026-12-17-advanced-band-winter-concert"
   },
   {
    "title": "Early Release - Students & Staff",
@@ -2029,6 +1938,17 @@
    "location": "Singing Water Vineyards, 316 Mill Dam Rd",
    "description": "Christmas music and family traditions take center stage at Singing Water Vineyards on Friday, December 18, 2026, at 6 pm. The Eades Family will present a special 90-minute concert featuring Christmas carols and holida…",
    "sourceURL": "https://theboernelife.com/events/the-eades-family-christmas-concert-at-singing-water-vineyards/"
+  },
+  {
+   "id": "2026-12-18-smoky-justice-christmas-ugly-sweater-party",
+   "category": "holiday",
+   "title": "Smoky Justice Christmas & Ugly Sweater Party",
+   "startDate": "2026-12-18",
+   "startTime": "18:00",
+   "endTime": "23:59",
+   "location": "Smoky Justice Cigar Lounge @ 32840 Interstate 10, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Ugly%20Sweater%20Party_G6oQ.jpg' /></div><p>Break out those delightfully tacky Christmas swe…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-christmas-ugly-sweater-party?instance_id=20261218180000"
   },
   {
    "title": "Boerne boys basketball vs. Eagle Pass Winn",
@@ -2249,6 +2169,17 @@
    "tv": "MavsTV+ or League Pass"
   },
   {
+   "id": "2026-12-19-saxophone-jazz-at-twelve-to-twelve",
+   "category": "fest",
+   "title": "Saxophone Jazz at Twelve to Twelve",
+   "startDate": "2026-12-19",
+   "startTime": "20:30",
+   "endTime": "23:30",
+   "location": "Twelve to Twelve @ 1491 South Main Street, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Saxaphone%20Lounge_51vW.png' /></div><p>Settle in for a sophisticated evening of live jazz f…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/saxophone-jazz-at-twelve-to-twelve?instance_id=20261219203000"
+  },
+  {
    "id": "2026-12-20-the-best-jazz-brunch-in-texas-with-noah-peterson-at-dodging-",
    "category": "music",
    "title": "The Best Jazz Brunch in Texas with Noah Peterson at Dodging Duck Brewhaus",
@@ -2258,6 +2189,17 @@
    "location": "The Dodging Duck Brewhaus, 402 River Rd",
    "description": "The Best Jazz Brunch in Texas with Noah Peterson offers a lively Sunday gathering filled with music, food, and a relaxed Hill Country atmosphere. This weekly event takes place every Sunday from 12 pm to 3 pm at Dodgin…",
    "sourceURL": "https://theboernelife.com/events/the-best-jazz-brunch-in-texas-with-noah-peterson-at-dodging-duck-brewhaus-2/2026-12-20/"
+  },
+  {
+   "id": "2026-12-20-smoky-justice-exotic-car-show",
+   "category": "fest",
+   "title": "Smoky Justice Exotic Car Show",
+   "startDate": "2026-12-20",
+   "startTime": "12:00",
+   "endTime": "16:00",
+   "location": "Smoky Justice Cigar Lounge @ 32840 Interstate 10, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Exotic%20Car%20Show_ST8D.jpg' /></div><p>Get an up-close look at some incredible automotive …",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-exotic-car-show?instance_id=20261220120000"
   },
   {
    "id": "2026-12-20-texans-vs-jaguars",
@@ -2612,6 +2554,17 @@
    "sourceURL": "https://theboernelife.com/events/the-best-jazz-brunch-in-texas-with-noah-peterson-at-dodging-duck-brewhaus-2/2026-12-27/"
   },
   {
+   "id": "2026-12-27-smoky-justice-car-club-takeover",
+   "category": "fest",
+   "title": "Smoky Justice Car Club Takeover",
+   "startDate": "2026-12-27",
+   "startTime": "12:00",
+   "endTime": "16:00",
+   "location": "Smoky Justice Cigar Lounge @ 32840 Interstate 10, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Car%20Club%20Takeover_hHvV.jpg' /></div><p>Car clubs and automotive enthusiasts are invited …",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-car-club-takeover?instance_id=20261227120000"
+  },
+  {
    "id": "2026-12-27-rockets-vs-thunder",
    "category": "rockets",
    "title": "Rockets vs. Thunder",
@@ -2935,6 +2888,18 @@
    "sourceURL": "https://theboernelife.com/events/bond-blackjack-bubbly-at-tapatio-springs-hill-country-resort/"
   },
   {
+   "id": "2026-12-31-smoky-justice-new-year-s-eve-celebration",
+   "category": "holiday",
+   "title": "Smoky Justice New Year's Eve Celebration",
+   "startDate": "2026-12-31",
+   "startTime": "18:00",
+   "endTime": "23:59",
+   "location": "Smoky Justice Cigar Lounge @ 32840 Interstate 10, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/New%20Years%20Eve%20Mob%20Party_Chxe.jpg' /></div><p>Ring in 2027 with a little vintage glam…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-new-years-eve-celebration?instance_id=20261231180000",
+   "featured": true
+  },
+  {
    "id": "2026-12-31-new-years-eve",
    "category": "holiday",
    "title": "New Years Eve",
@@ -2955,6 +2920,16 @@
    "location": "Salvador Dobbs, 512 River Rd",
    "description": "Ring in 2027 with live music from Kat Dawn & Small Town Trouble and complimentary champagne at midnight. The party begins December 31 at 9 pm at Salvador DOBBS. Guests must be 21 or older. Find more about Kat Dawn on …",
    "sourceURL": "https://theboernelife.com/events/new-years-eve-party-with-kat-dawn-small-town-trouble-at-salvador-dobbs/"
+  },
+  {
+   "id": "2027-01-01-boerne-wine-trail",
+   "category": "fest",
+   "title": "Boerne Wine Trail",
+   "startDate": "2027-01-01",
+   "endDate": "2027-01-31",
+   "location": "Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/w_1bRH.jpg' /></div><p>Join the Boerne Wine Scene this January for the Boerne Wine Trail, a …",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/boerne-wine-trail-3?instance_id=20270101000000"
   },
   {
    "title": "Boerne girls soccer at Northside Isd Tournament",
@@ -3017,17 +2992,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-01-01-mavs-at-rockets",
-   "category": "mavs",
-   "title": "Mavericks at Rockets",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Houston",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "MavsTV+ or League Pass"
-  },
-  {
    "id": "2027-01-01-rockets-vs-mavericks",
    "category": "rockets",
    "title": "Rockets vs. Mavericks",
@@ -3037,6 +3001,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-01-01-mavs-at-rockets",
+   "category": "mavs",
+   "title": "Mavericks at Rockets",
+   "startDate": "2027-01-01",
+   "startTime": "19:30",
+   "location": "Houston",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
+   "tv": "MavsTV+ or League Pass"
   },
   {
    "title": "Boerne girls soccer at Northside Isd Tournament",
@@ -3050,6 +3025,17 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2027-01-02-boerne-girls-soccer-at-northside-isd-tournament"
+  },
+  {
+   "id": "2027-01-02-breakfast-in-arendelle-at-tapatio-springs",
+   "category": "fest",
+   "title": "Breakfast in Arendelle at Tapatio Springs",
+   "startDate": "2027-01-02",
+   "startTime": "08:00",
+   "endTime": "11:00",
+   "location": "Tapatio Springs Hill Country Resort @ 1 Resort Way, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Breakfast%20in%20Arendelle%202_FlWF.png' /></div><p><span style='color:#2d333f;font-family:B…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/breakfast-in-arendelle-at-tapatio-springs?instance_id=20270102080000"
   },
   {
    "id": "2027-01-02-jeremy-parsons-live-at-singing-water-vineyards",
@@ -3120,6 +3106,17 @@
    "tag": "Away",
    "tv": "NBA TV",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-01-03-smoky-justice-off-road-4x4-takeover",
+   "category": "fest",
+   "title": "Smoky Justice Off-Road & 4x4 Takeover",
+   "startDate": "2027-01-03",
+   "startTime": "12:00",
+   "endTime": "16:00",
+   "location": "Smoky Justice Cigar Lounge @ 32840 Interstate 10, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Off%20Road%204x4%20Show_1X81.jpg' /></div><p>Kick off the new year with a celebration of all…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-off-road-4x4-takeover?instance_id=20270103120000"
   },
   {
    "id": "2027-01-03-cowboys-vs-giants",
@@ -4794,6 +4791,17 @@
    "sourceURL": "https://theboernelife.com/events/bobby-joe-and-rock-solid-at-salvador-dobbs/"
   },
   {
+   "id": "2027-01-24-smoky-justice-old-school-vs-new-school-car-motorcycle-show",
+   "category": "fest",
+   "title": "Smoky Justice Old School vs. New School Car & Motorcycle Show",
+   "startDate": "2027-01-24",
+   "startTime": "12:00",
+   "endTime": "16:00",
+   "location": "Smoky Justice Cigar Lounge @ 32840 Interstate 10, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Old%20School%20New%20School%20Car%20and%20Motorcycle%20Show_alY7.jpg' /></div><p>Classic sty…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-old-school-vs-new-school-car-motorcycle-show?instance_id=20270124120000"
+  },
+  {
    "id": "2027-01-24-spurs-vs-trail-blazers",
    "category": "spurs",
    "title": "Spurs vs. Trail Blazers",
@@ -5317,6 +5325,17 @@
    "sourceURL": "https://theboernelife.com/events/matt-parker-live-at-salvador-dobbs-3/"
   },
   {
+   "id": "2027-01-31-smoky-justice-european-takeover",
+   "category": "fest",
+   "title": "Smoky Justice European Takeover",
+   "startDate": "2027-01-31",
+   "startTime": "12:00",
+   "endTime": "16:00",
+   "location": "Smoky Justice Cigar Lounge @ 32840 Interstate 10, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/European%20Car%20Show_OWd2.jpg' /></div><p>Discover the elegance, craftsmanship, and perform…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-european-takeover?instance_id=20270131120000"
+  },
+  {
    "id": "2027-01-31-andy-garcia-live-at-singing-water-vineyards",
    "category": "music",
    "title": "Andy Garcia Live at Singing Water Vineyards",
@@ -5338,17 +5357,6 @@
    "startTime": "13:00"
   },
   {
-   "id": "2027-01-31-mavs-vs-rockets",
-   "category": "mavs",
-   "title": "Mavericks vs. Rockets",
-   "startDate": "2027-01-31",
-   "startTime": "19:30",
-   "location": "American Airlines Center, Dallas",
-   "tag": "Home",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
    "id": "2027-01-31-rockets-at-mavericks",
    "category": "rockets",
    "title": "Rockets at Mavericks",
@@ -5358,6 +5366,17 @@
    "tag": "Away",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
+  },
+  {
+   "id": "2027-01-31-mavs-vs-rockets",
+   "category": "mavs",
+   "title": "Mavericks vs. Rockets",
+   "startDate": "2027-01-31",
+   "startTime": "19:30",
+   "location": "American Airlines Center, Dallas",
+   "tag": "Home",
+   "tv": "NBC",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
    "id": "2027-02-01-spurs-at-warriors",
@@ -5561,6 +5580,17 @@
    "id": "sch-voss-ms-2027-02-03-herff-and-cibolo-creek-rising-6th-grade-tours"
   },
   {
+   "id": "2027-02-03-wednesday-nature-walks",
+   "category": "fest",
+   "title": "Wednesday Nature Walks",
+   "startDate": "2027-02-03",
+   "startTime": "14:30",
+   "endTime": "15:00",
+   "location": "Cibolo Nature Center @ 140 City Park Road, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Woodland%20Trail_AOqd.png' /></div><p>Join the Nature Education team on most Wednesdays for …",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/wednesday-nature-walks?instance_id=20270203143000"
+  },
+  {
    "id": "2027-02-03-rockets-vs-jazz",
    "category": "rockets",
    "title": "Rockets vs. Jazz",
@@ -5643,6 +5673,15 @@
    "tag": "Away",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-02-05-family-night-hike",
+   "category": "fest",
+   "title": "Family Night Hike",
+   "startDate": "2027-02-05",
+   "location": "Cibolo Nature Center @ 140 City Park Road, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Family%20Night%20Hike_npfV.png' /></div><p>Join The Cibolo on the trails at sunset and disco…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/family-night-hike-13?instance_id=20270205000000"
   },
   {
    "title": "Boerne boys basketball at John Jay",
@@ -6403,6 +6442,17 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "id": "2027-02-13-valentine-s-candlelight-classics-at-tapatio-springs",
+   "category": "fest",
+   "title": "Valentine's Candlelight & Classics at Tapatio Springs",
+   "startDate": "2027-02-13",
+   "startTime": "18:00",
+   "endTime": "21:30",
+   "location": "Tapatio Springs Hill Country Resort @ 1 Resort Way, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Designer%2080_Vc2s.png' /></div><div style='font-family:'Segoe UI';line-height:20px;'> <p st…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/valentines-candlelight-classics-at-tapatio-springs?instance_id=20270213180000"
+  },
+  {
    "id": "2027-02-13-spurs-at-magic",
    "category": "spurs",
    "title": "Spurs at Magic",
@@ -6480,6 +6530,76 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
+   "title": "Boerne boys soccer at Harlandale",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "HARLANDALE HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-16-boerne-boys-soccer-at-harlandale"
+  },
+  {
+   "title": "Boerne girls soccer vs. Harlandale",
+   "startDate": "2027-02-16",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Boerne ISD Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-16-boerne-girls-soccer-vs-harlandale"
+  },
+  {
+   "title": "Champion boys soccer vs. John Jay",
+   "startDate": "2027-02-16",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Champion High School Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-16-champion-boys-soccer-vs-john-jay"
+  },
+  {
+   "title": "Boerne girls softball vs. Wimberley",
+   "startDate": "2027-02-16",
+   "tag": "Home",
+   "category": "hs-baseball",
+   "location": "Boerne High School Softball Field",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-16-boerne-girls-softball-vs-wimberley"
+  },
+  {
+   "title": "Champion girls soccer at John Jay",
+   "startDate": "2027-02-16",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "GUSTAFSON-NORTHSIDE STADIUM",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-16-champion-girls-soccer-at-john-jay"
+  },
+  {
    "id": "2027-02-16-rockets-at-clippers",
    "category": "rockets",
    "title": "Rockets at Clippers",
@@ -6553,6 +6673,15 @@
    "tag": "Away",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
+  },
+  {
+   "id": "2027-02-19-adult-night-hike",
+   "category": "fest",
+   "title": "Adult Night Hike",
+   "startDate": "2027-02-19",
+   "location": "Cibolo Nature Center @ 140 City Park Road, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Night%20Hike_t9VU.png' /></div><p>Join The Cibolo on the trails at sunset for a night hike! …",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/adult-night-hike-11?instance_id=20270219000000"
   },
   {
    "title": "Shining Stars Competition -Showmakers @ O'Connor High School",
@@ -7738,6 +7867,18 @@
    "tv": "Space City Home Network"
   },
   {
+   "title": "6th Grade Field Trip - Zoo (Second 1/2 Alpha)",
+   "startDate": "2027-03-18",
+   "location": "Boerne Middle School North",
+   "sourceURL": "https://bmsn.boerneisd.net/",
+   "category": "school",
+   "tags": [
+    "school:boerne-ms-north-ms"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-ms-north-ms-2027-03-18-6th-grade-field-trip-zoo-second-1-2-alpha"
+  },
+  {
    "id": "2027-03-18-spurs-vs-nets",
    "category": "spurs",
    "title": "Spurs vs. Nets",
@@ -7760,17 +7901,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-19-mavs-at-spurs",
-   "category": "mavs",
-   "title": "Mavericks at Spurs",
-   "startDate": "2027-03-19",
-   "startTime": "19:00",
-   "location": "San Antonio",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
    "id": "2027-03-19-rockets-at-pelicans",
    "category": "rockets",
    "title": "Rockets at Pelicans",
@@ -7780,6 +7910,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-03-19-mavs-at-spurs",
+   "category": "mavs",
+   "title": "Mavericks at Spurs",
+   "startDate": "2027-03-19",
+   "startTime": "19:00",
+   "location": "San Antonio",
+   "tag": "Away",
+   "tv": "NBA TV",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
    "id": "2027-03-20-music-in-the-cave-spring-equinox",
@@ -8680,17 +8821,6 @@
    "tv": "DAZN"
   },
   {
-   "id": "2027-04-11-mavs-vs-grizzlies",
-   "category": "mavs",
-   "title": "Mavericks vs. Grizzlies",
-   "startDate": "2027-04-11",
-   "startTime": "19:30",
-   "location": "American Airlines Center, Dallas",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "MavsTV+ or League Pass"
-  },
-  {
    "id": "2027-04-11-rockets-at-timberwolves",
    "category": "rockets",
    "title": "Rockets at Timberwolves",
@@ -8700,6 +8830,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-04-11-mavs-vs-grizzlies",
+   "category": "mavs",
+   "title": "Mavericks vs. Grizzlies",
+   "startDate": "2027-04-11",
+   "startTime": "19:30",
+   "location": "American Airlines Center, Dallas",
+   "tag": "Home",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
+   "tv": "MavsTV+ or League Pass"
   },
   {
    "id": "2027-04-13-rangers-at-reds",
@@ -9178,39 +9319,39 @@
  ],
  "notices": [
   {
-   "id": "boerne-pet-50359550",
+   "id": "boerne-pet-41290471",
    "kind": "pets",
-   "title": "Adoptable: Sylvester, 8-month-old Domestic Shorthair",
-   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Brownie, puppy american pit bull terrier",
+   "detail": "Male dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/50359550-boerne-texas-cat",
+   "url": "https://www.adoptapet.com/pet/41290471-boerne-texas-american-pit-bull-terrier-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-18",
-   "asOf": "2026-12-17",
+   "until": "2026-12-19",
+   "asOf": "2026-12-18",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-50359551",
+   "id": "boerne-pet-41357499",
    "kind": "pets",
-   "title": "Adoptable: Checkers, 8-month-old Domestic Shorthair",
-   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
-   "level": "info",
-   "url": "https://www.adoptapet.com/pet/50359551-boerne-texas-cat",
-   "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-18",
-   "asOf": "2026-12-17",
-   "collector": "civic"
-  },
-  {
-   "id": "boerne-pet-41138855",
-   "kind": "pets",
-   "title": "Adoptable: Zoe, adult terrier (unknown type, small)",
+   "title": "Adoptable: Matilda, young maltese",
    "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/41138855-boerne-texas-terrier-unknown-type-small-mix",
+   "url": "https://www.adoptapet.com/pet/41357499-boerne-texas-maltese-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-18",
-   "asOf": "2026-12-17",
+   "until": "2026-12-19",
+   "asOf": "2026-12-18",
+   "collector": "civic"
+  },
+  {
+   "id": "boerne-pet-41371359",
+   "kind": "pets",
+   "title": "Adoptable: Kane, kitten Siamese/Domestic Shorthair",
+   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "level": "info",
+   "url": "https://www.adoptapet.com/pet/41371359-boerne-texas-cat",
+   "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
+   "until": "2026-12-19",
+   "asOf": "2026-12-18",
    "collector": "civic"
   },
   {
@@ -9221,7 +9362,7 @@
    "level": "info",
    "url": "https://www.boerneisd.net/",
    "source": "Boerne ISD",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "until": "2026-12-18",
    "tags": [
     "district:boerne-isd"
@@ -9237,7 +9378,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/1947/Water-Restrictions",
    "source": "City of Boerne (Boerne Utilities)",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -9261,7 +9402,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/FAQ.aspx?QID=66",
    "source": "City of Boerne",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "until": "2027-01-01",
    "collector": "utilities"
   }
