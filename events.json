@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "timeZone": "America/Chicago",
  "title": "New Braunfels Event Calendar",
  "city": {
@@ -2958,62 +2958,6 @@
    "sourceURL": "https://www.visitnbtx.com/events/steve-simeone-at-nb-live"
   },
   {
-   "title": "Long Creek wrestling at MacArthur Tournament",
-   "startDate": "2026-12-19",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "MacArthur HS",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
-   "startTime": "08:00",
-   "tags": [
-    "school:long-creek-hs"
-   ],
-   "audience": "local",
-   "id": "sch-long-creek-hs-2026-12-19-long-creek-wrestling-at-macarthur-tournament"
-  },
-  {
-   "title": "Canyon wrestling at MacArthur Reindeer Classic",
-   "startDate": "2026-12-19",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "MacArthur High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
-   "startTime": "08:00",
-   "tags": [
-    "school:canyon-hs"
-   ],
-   "audience": "local",
-   "id": "sch-canyon-hs-2026-12-19-canyon-wrestling-at-macarthur-reindeer-classic"
-  },
-  {
-   "title": "Davenport boys wrestling at Rumble In The Jungle",
-   "startDate": "2026-12-19",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Rumble In The Jungle",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=6779&Mt=0",
-   "startTime": "08:00",
-   "tags": [
-    "school:davenport-hs"
-   ],
-   "audience": "local",
-   "id": "sch-davenport-hs-2026-12-19-davenport-boys-wrestling-at-rumble-in-the-jungle"
-  },
-  {
-   "title": "Canyon Lake wrestling at Reindeer Round Up",
-   "startDate": "2026-12-19",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "MacArthur High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
-   "startTime": "08:00",
-   "tags": [
-    "school:canyon-lake-hs"
-   ],
-   "audience": "local",
-   "id": "sch-canyon-lake-hs-2026-12-19-canyon-lake-wrestling-at-reindeer-round-up"
-  },
-  {
    "id": "2026-12-19-new-braunfels-farmers-market",
    "category": "market",
    "title": "New Braunfels Farmers Market",
@@ -3049,34 +2993,6 @@
    "sourceURL": "https://tockify.com/mckennamuseum/detail/2508/1797692400000"
   },
   {
-   "title": "New Braunfels wrestling at Varsity Boys Individual Tournament",
-   "startDate": "2026-12-19",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Vista Ridge HS",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
-   "startTime": "09:15",
-   "tags": [
-    "school:new-braunfels-hs"
-   ],
-   "audience": "local",
-   "id": "sch-new-braunfels-hs-2026-12-19-new-braunfels-wrestling-at-varsity-boys-individu"
-  },
-  {
-   "title": "New Braunfels wrestling at Varsity Girls Individual…",
-   "startDate": "2026-12-19",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Vista Ridge HS",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
-   "startTime": "09:15",
-   "tags": [
-    "school:new-braunfels-hs"
-   ],
-   "audience": "local",
-   "id": "sch-new-braunfels-hs-2026-12-19-new-braunfels-wrestling-at-varsity-girls-individ"
-  },
-  {
    "id": "gruene-2026-12-19-photos-with-cowboy-kringle",
    "category": "holiday",
    "title": "Photos with Cowboy Kringle",
@@ -3108,16 +3024,6 @@
    "endTime": "14:30",
    "location": "Krause's Cafe, 148 S Castell Ave",
    "sourceURL": "https://www.visitnbtx.com/events/tony-taylor-at-krauses-cafe"
-  },
-  {
-   "id": "2026-12-19-txst-bb-vs-texas-southern",
-   "category": "txst-bb",
-   "title": "Bobcats vs. Texas Southern",
-   "startDate": "2026-12-19",
-   "location": "Strahan Arena, San Marcos",
-   "tag": "Home",
-   "sourceURL": "https://txst.com/sports/mens-basketball/schedule",
-   "startTime": "13:30"
   },
   {
    "id": "2026-12-19-ballet-texas-presents-the-nutcracker",
@@ -3161,17 +3067,6 @@
    "location": "New Braunfels Civic and Convention Center - 375 S Castell Ave  New Braunfels TX 78130",
    "description": "SCBD is delighted to present Tchaikovsky's beloved Christmas ballet, \"The Nutcracker\", a holiday classic for the whole family! https://www.newbraunfels.gov/calendar.aspx?EID=12163",
    "sourceURL": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=42"
-  },
-  {
-   "id": "2026-12-19-mavs-vs-bulls",
-   "category": "mavs",
-   "title": "Mavericks vs. Bulls",
-   "startDate": "2026-12-19",
-   "startTime": "19:00",
-   "location": "American Airlines Center, Dallas",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "MavsTV+ or League Pass"
   },
   {
    "id": "2026-12-19-jon-wolfe-honky-tonk-holiday-show",
@@ -4160,17 +4055,6 @@
    "sourceURL": "https://www.visitnbtx.com/events/art-haus-in-downtown-nb"
   },
   {
-   "id": "2027-01-01-mavs-at-rockets",
-   "category": "mavs",
-   "title": "Mavericks at Rockets",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Houston",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "MavsTV+ or League Pass"
-  },
-  {
    "id": "2027-01-01-rockets-vs-mavericks",
    "category": "rockets",
    "title": "Rockets vs. Mavericks",
@@ -4180,6 +4064,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-01-01-mavs-at-rockets",
+   "category": "mavs",
+   "title": "Mavericks at Rockets",
+   "startDate": "2027-01-01",
+   "startTime": "19:30",
+   "location": "Houston",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
+   "tv": "MavsTV+ or League Pass"
   },
   {
    "id": "2027-01-01-red-iron-push",
@@ -8587,17 +8482,6 @@
    "startTime": "13:00"
   },
   {
-   "id": "2027-01-31-mavs-vs-rockets",
-   "category": "mavs",
-   "title": "Mavericks vs. Rockets",
-   "startDate": "2027-01-31",
-   "startTime": "19:30",
-   "location": "American Airlines Center, Dallas",
-   "tag": "Home",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
    "id": "2027-01-31-rockets-at-mavericks",
    "category": "rockets",
    "title": "Rockets at Mavericks",
@@ -8607,6 +8491,17 @@
    "tag": "Away",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
+  },
+  {
+   "id": "2027-01-31-mavs-vs-rockets",
+   "category": "mavs",
+   "title": "Mavericks vs. Rockets",
+   "startDate": "2027-01-31",
+   "startTime": "19:30",
+   "location": "American Airlines Center, Dallas",
+   "tag": "Home",
+   "tv": "NBC",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
    "id": "2027-02-01-spurs-at-warriors",
@@ -11012,6 +10907,19 @@
    "id": "sch-new-braunfels-ms-2027-02-18-nbms-choir-pre-uil-lchs"
   },
   {
+   "title": "Canyon Lake girls softball vs. Wurst Tournament",
+   "startDate": "2027-02-18",
+   "tag": "Home",
+   "category": "hs-baseball",
+   "location": "CLHS-Softball Field",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
+   "tags": [
+    "school:canyon-lake-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-lake-hs-2027-02-18-canyon-lake-girls-softball-vs-wurst-tournament"
+  },
+  {
    "title": "KRE-School Spelling Bee (3rd-5th Grades) Location TBD",
    "startDate": "2027-02-18",
    "startTime": "08:15",
@@ -12475,17 +12383,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-19-mavs-at-spurs",
-   "category": "mavs",
-   "title": "Mavericks at Spurs",
-   "startDate": "2027-03-19",
-   "startTime": "19:00",
-   "location": "San Antonio",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
    "id": "2027-03-19-rockets-at-pelicans",
    "category": "rockets",
    "title": "Rockets at Pelicans",
@@ -12495,6 +12392,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-03-19-mavs-at-spurs",
+   "category": "mavs",
+   "title": "Mavericks at Spurs",
+   "startDate": "2027-03-19",
+   "startTime": "19:00",
+   "location": "San Antonio",
+   "tag": "Away",
+   "tv": "NBA TV",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
    "id": "2027-03-19-stoney-larue",
@@ -13553,17 +13461,6 @@
    "tv": "DAZN"
   },
   {
-   "id": "2027-04-11-mavs-vs-grizzlies",
-   "category": "mavs",
-   "title": "Mavericks vs. Grizzlies",
-   "startDate": "2027-04-11",
-   "startTime": "19:30",
-   "location": "American Airlines Center, Dallas",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "MavsTV+ or League Pass"
-  },
-  {
    "id": "2027-04-11-rockets-at-timberwolves",
    "category": "rockets",
    "title": "Rockets at Timberwolves",
@@ -13573,6 +13470,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-04-11-mavs-vs-grizzlies",
+   "category": "mavs",
+   "title": "Mavericks vs. Grizzlies",
+   "startDate": "2027-04-11",
+   "startTime": "19:30",
+   "location": "American Airlines Center, Dallas",
+   "tag": "Home",
+   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
+   "tv": "MavsTV+ or League Pass"
   },
   {
    "id": "2027-04-12-design-review-and-compliance-workshop",
@@ -14281,39 +14189,39 @@
  ],
  "notices": [
   {
-   "id": "nb-pet-78303",
+   "id": "nb-pet-78387",
    "kind": "pets",
-   "title": "Adoptable: Fenagel, young adult terrier",
-   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Winter Spirit, young adult Domestic Short Hair",
+   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78303-fenagel-nfd202612358/",
+   "url": "https://hsnba.org/listing/78387-winter-spirit-diego-ccc20262243/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-20",
-   "asOf": "2026-12-19",
+   "until": "2026-12-21",
+   "asOf": "2026-12-20",
    "collector": "civic"
   },
   {
-   "id": "nb-pet-78318",
+   "id": "nb-pet-78388",
    "kind": "pets",
-   "title": "Adoptable: Lottie, senior border collie",
-   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Ghost of Christmas Yet To Come, Domestic Short…",
+   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78318-lottie-hsd20261933/",
+   "url": "https://hsnba.org/listing/78388-ghost-of-christmas-yet-to-come-rafael-ccc20262244/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-20",
-   "asOf": "2026-12-19",
+   "until": "2026-12-21",
+   "asOf": "2026-12-20",
    "collector": "civic"
   },
   {
-   "id": "nb-pet-78329",
+   "id": "nb-pet-78400",
    "kind": "pets",
-   "title": "Adoptable: Buddy, young adult mastiff",
-   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Beckham, young adult Domestic Short Hair",
+   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78329-buddy-nfd202612368/",
+   "url": "https://hsnba.org/listing/78400-beckham-ccc20262246/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-20",
-   "asOf": "2026-12-19",
+   "until": "2026-12-21",
+   "asOf": "2026-12-20",
    "collector": "civic"
   },
   {
@@ -14324,7 +14232,7 @@
    "level": "info",
    "url": "https://www.comalisd.org/apps/events/46144271/",
    "source": "Comal ISD",
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-20",
    "until": "2027-01-04",
    "tags": [
     "district:comal-isd"
@@ -14340,7 +14248,7 @@
    "level": "info",
    "url": "https://nbisd.org/wp-content/uploads/2026/03/26-27-School-Calendar-English-1-30-26-9-weeks.pdf",
    "source": "NBISD",
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-20",
    "until": "2027-01-04",
    "tags": [
     "district:nbisd"
@@ -14356,7 +14264,7 @@
    "level": "warn",
    "url": "https://www.nbutexas.com/current-drought-stage/",
    "source": "New Braunfels Utilities",
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-20",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -14380,7 +14288,7 @@
    "level": "warn",
    "url": "https://www.newbraunfels.gov/313/Fire-Marshals-Office",
    "source": "New Braunfels Fire Marshal's Office",
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-20",
    "until": "2027-01-01",
    "collector": "utilities"
   }
