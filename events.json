@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "timeZone": "America/Chicago",
  "title": "New Braunfels Event Calendar",
  "city": {
@@ -3102,17 +3102,6 @@
    "sourceURL": "https://www.visitnbtx.com/events/michelle-kay-at-krauses-cafe"
   },
   {
-   "id": "2026-12-20-texans-vs-jaguars",
-   "category": "texans",
-   "title": "Texans vs. Jaguars",
-   "startDate": "2026-12-20",
-   "location": "NRG Stadium, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.houstontexans.com/schedule/",
-   "startTime": "12:00",
-   "tv": "CBS"
-  },
-  {
    "id": "2026-12-20-ballet-texas-presents-the-nutcracker",
    "category": "holiday",
    "title": "Ballet Texas Presents the Nutcracker",
@@ -3124,17 +3113,6 @@
    "sourceURL": "https://brauntex.org/event/ballet-texas-presents-the-nutcracker-7/"
   },
   {
-   "id": "2026-12-20-rockets-at-raptors",
-   "category": "rockets",
-   "title": "Rockets at Raptors",
-   "startDate": "2026-12-20",
-   "startTime": "14:30",
-   "location": "Toronto",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2026-12-20-kade-isakson-at-krause-s-cafe",
    "category": "music",
    "title": "Kade Isakson at Krause's Cafe",
@@ -3143,17 +3121,6 @@
    "endTime": "18:00",
    "location": "Krause's Cafe, 148 S Castell Ave",
    "sourceURL": "https://www.visitnbtx.com/events/kade-isakson-at-krauses-cafe"
-  },
-  {
-   "id": "2026-12-20-cowboys-at-rams",
-   "category": "cowboys",
-   "title": "Cowboys at Rams",
-   "startDate": "2026-12-20",
-   "location": "SoFi Stadium, Inglewood, CA",
-   "tag": "Away",
-   "sourceURL": "https://www.dallascowboys.com/schedule/",
-   "startTime": "15:25",
-   "tv": "CBS"
   },
   {
    "id": "2026-12-20-nutcracker",
@@ -3175,17 +3142,6 @@
    "endTime": "19:30",
    "location": "NB Live, inside Texas Ski Ranch, 6700 I-35 N",
    "sourceURL": "https://www.visitnbtx.com/events/the-last-call-at-nb-live-pug-johnson"
-  },
-  {
-   "id": "2026-12-20-spurs-at-pelicans",
-   "category": "spurs",
-   "title": "Spurs at Pelicans",
-   "startDate": "2026-12-20",
-   "startTime": "18:00",
-   "location": "Smoothie King Center, New Orleans",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
   },
   {
    "id": "2026-12-20-kirk-family-christmas",
@@ -3334,6 +3290,20 @@
    "startTime": "12:00"
   },
   {
+   "title": "Long Creek boys basketball at Smithson Valley Rangers",
+   "startDate": "2026-12-22",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "Smithson Valley HS",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "13:00",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2026-12-22-long-creek-boys-basketball-at-smithson-valley-range"
+  },
+  {
    "title": "New Braunfels boys basketball vs. MacArthur",
    "startDate": "2026-12-22",
    "tag": "Home",
@@ -3346,20 +3316,6 @@
    ],
    "audience": "local",
    "id": "sch-new-braunfels-hs-2026-12-22-new-braunfels-boys-basketball-vs-macarthur"
-  },
-  {
-   "title": "Long Creek boys basketball at Smithson Valley Rangers",
-   "startDate": "2026-12-22",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Smithson Valley HS",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
-   "startTime": "18:45",
-   "tags": [
-    "school:long-creek-hs"
-   ],
-   "audience": "local",
-   "id": "sch-long-creek-hs-2026-12-22-long-creek-boys-basketball-at-smithson-valley-range"
   },
   {
    "id": "2026-12-22-two-ton-tuesday-holiday-show",
@@ -3783,6 +3739,20 @@
    "id": "sch-canyon-hs-2026-12-29-canyon-girls-basketball-vs-gonzales-lady-apaches"
   },
   {
+   "title": "Long Creek boys basketball at Buda Johnson",
+   "startDate": "2026-12-29",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "Open Date",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "13:30",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2026-12-29-long-creek-boys-basketball-at-buda-johnson"
+  },
+  {
    "title": "Canyon girls soccer vs. Harlan",
    "startDate": "2026-12-29",
    "tag": "Home",
@@ -3795,6 +3765,20 @@
    ],
    "audience": "local",
    "id": "sch-canyon-hs-2026-12-29-canyon-girls-soccer-vs-harlan"
+  },
+  {
+   "title": "Long Creek boys basketball at CHSA HomeSchool",
+   "startDate": "2026-12-29",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "Open Date",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "18:00",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2026-12-29-long-creek-boys-basketball-at-chsa-homeschool"
   },
   {
    "id": "2026-12-29-horns-bb-vs-east-texas-a-m",
@@ -3886,6 +3870,34 @@
    ],
    "audience": "local",
    "id": "sch-canyon-hs-2026-12-30-canyon-wrestling-at-reagan-dual-matches"
+  },
+  {
+   "title": "Long Creek boys basketball at Akins",
+   "startDate": "2026-12-30",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "Open Date",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "10:30",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2026-12-30-long-creek-boys-basketball-at-akins"
+  },
+  {
+   "title": "Long Creek boys basketball at Deer Park",
+   "startDate": "2026-12-30",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "Open Date",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "16:30",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2026-12-30-long-creek-boys-basketball-at-deer-park"
   },
   {
    "id": "2026-12-30-cody-canada-the-departed",
@@ -4055,17 +4067,6 @@
    "sourceURL": "https://www.visitnbtx.com/events/art-haus-in-downtown-nb"
   },
   {
-   "id": "2027-01-01-rockets-vs-mavericks",
-   "category": "rockets",
-   "title": "Rockets vs. Mavericks",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-01-01-mavs-at-rockets",
    "category": "mavs",
    "title": "Mavericks at Rockets",
@@ -4075,6 +4076,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-01-01-rockets-vs-mavericks",
+   "category": "rockets",
+   "title": "Rockets vs. Mavericks",
+   "startDate": "2027-01-01",
+   "startTime": "19:30",
+   "location": "Toyota Center, Houston",
+   "tag": "Home",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-01-01-red-iron-push",
@@ -8482,17 +8494,6 @@
    "startTime": "13:00"
   },
   {
-   "id": "2027-01-31-rockets-at-mavericks",
-   "category": "rockets",
-   "title": "Rockets at Mavericks",
-   "startDate": "2027-01-31",
-   "startTime": "19:30",
-   "location": "Dallas",
-   "tag": "Away",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
    "id": "2027-01-31-mavs-vs-rockets",
    "category": "mavs",
    "title": "Mavericks vs. Rockets",
@@ -8502,6 +8503,17 @@
    "tag": "Home",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-01-31-rockets-at-mavericks",
+   "category": "rockets",
+   "title": "Rockets at Mavericks",
+   "startDate": "2027-01-31",
+   "startTime": "19:30",
+   "location": "Dallas",
+   "tag": "Away",
+   "tv": "NBC",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
    "id": "2027-02-01-spurs-at-warriors",
@@ -11013,6 +11025,75 @@
    "id": "sch-seele-es-2027-02-19-spring-and-group-picture-day"
   },
   {
+   "title": "Canyon Lake girls softball vs. Wurst Tournament",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-baseball",
+   "location": "CLHS-Softball Field",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
+   "tags": [
+    "school:canyon-lake-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-lake-hs-2027-02-19-canyon-lake-girls-softball-vs-wurst-tournament"
+  },
+  {
+   "title": "New Braunfels tennis at Tournament",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Tournament",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
+   "startTime": "08:00",
+   "tags": [
+    "school:new-braunfels-hs"
+   ],
+   "audience": "local",
+   "id": "sch-new-braunfels-hs-2027-02-19-new-braunfels-tennis-at-tournament"
+  },
+  {
+   "title": "Canyon tennis spring at Spring Fling (Corpus)",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "HEB Tennis Center",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-19-canyon-tennis-spring-at-spring-fling-corpus"
+  },
+  {
+   "title": "Davenport tennis spring at Del Valle",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Del Valle HS",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=6779&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:davenport-hs"
+   ],
+   "audience": "local",
+   "id": "sch-davenport-hs-2027-02-19-davenport-tennis-spring-at-del-valle"
+  },
+  {
+   "title": "Long Creek swimming at State",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "State",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "09:00",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2027-02-19-long-creek-swimming-at-state"
+  },
+  {
    "id": "2027-02-19-troutfest-tx-2027",
    "category": "fest",
    "title": "Troutfest TX 2027",
@@ -11034,6 +11115,146 @@
    ],
    "audience": "local",
    "id": "sch-klein-road-es-2027-02-19-kre-friendship-dance-3rd-5th-grades"
+  },
+  {
+   "title": "Canyon boys baseball vs. SA Wolverines",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-baseball",
+   "location": "CHS-Baseball Field",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "18:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-19-canyon-boys-baseball-vs-sa-wolverines"
+  },
+  {
+   "title": "Canyon girls soccer vs. San Marcos Lady Rattlers",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Cougar Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-19-canyon-girls-soccer-vs-san-marcos-lady-rattlers"
+  },
+  {
+   "title": "Canyon boys soccer at San Marcos Rattlers",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "San Marcos High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-19-canyon-boys-soccer-at-san-marcos-rattlers"
+  },
+  {
+   "title": "Davenport boys soccer at Kerrville Tivy Antlers",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Kerrville Tivy Antlers",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=6779&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:davenport-hs"
+   ],
+   "audience": "local",
+   "id": "sch-davenport-hs-2027-02-19-davenport-boys-soccer-at-kerrville-tivy-antlers"
+  },
+  {
+   "title": "Canyon Lake boys soccer vs. Lago Vista",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Hawk Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-lake-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-lake-hs-2027-02-19-canyon-lake-boys-soccer-vs-lago-vista"
+  },
+  {
+   "title": "Canyon Lake boys baseball vs. Somerset SHS Bulldog",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-baseball",
+   "location": "CLHS-Baseball Field",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-lake-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-lake-hs-2027-02-19-canyon-lake-boys-baseball-vs-somerset-shs-bulldog"
+  },
+  {
+   "title": "New Braunfels girls soccer at Long Creek LC",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Long Creek LC",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
+   "startTime": "19:15",
+   "tags": [
+    "school:new-braunfels-hs"
+   ],
+   "audience": "local",
+   "id": "sch-new-braunfels-hs-2027-02-19-new-braunfels-girls-soccer-at-long-creek-lc"
+  },
+  {
+   "title": "New Braunfels boys soccer vs. Long Creek LC",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Unicorn Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
+   "startTime": "19:15",
+   "tags": [
+    "school:new-braunfels-hs"
+   ],
+   "audience": "local",
+   "id": "sch-new-braunfels-hs-2027-02-19-new-braunfels-boys-soccer-vs-long-creek-lc"
+  },
+  {
+   "title": "Long Creek boys soccer at New Braunfels",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "New Braunfels HS",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "19:15",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2027-02-19-long-creek-boys-soccer-at-new-braunfels"
+  },
+  {
+   "title": "Long Creek girls soccer vs. New Braunfels New",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Dragon Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "19:15",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2027-02-19-long-creek-girls-soccer-vs-new-braunfels-new"
   },
   {
    "id": "2027-02-19-the-ultimate-waylon-tribute",
@@ -12383,17 +12604,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-19-rockets-at-pelicans",
-   "category": "rockets",
-   "title": "Rockets at Pelicans",
-   "startDate": "2027-03-19",
-   "startTime": "19:00",
-   "location": "New Orleans",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-03-19-mavs-at-spurs",
    "category": "mavs",
    "title": "Mavericks at Spurs",
@@ -12403,6 +12613,17 @@
    "tag": "Away",
    "tv": "NBA TV",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-03-19-rockets-at-pelicans",
+   "category": "rockets",
+   "title": "Rockets at Pelicans",
+   "startDate": "2027-03-19",
+   "startTime": "19:00",
+   "location": "New Orleans",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-03-19-stoney-larue",
@@ -12467,6 +12688,18 @@
    "tag": "Away",
    "tv": "Apple TV",
    "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
+   "title": "World Down Syndrome Day",
+   "startDate": "2027-03-21",
+   "location": "All campuses",
+   "sourceURL": "https://www.comalisd.org/apps/events/46244678/",
+   "category": "school",
+   "tags": [
+    "district:comal-isd"
+   ],
+   "audience": "local",
+   "id": "sch-comal-isd-2027-03-21-world-down-syndrome-day"
   },
   {
    "id": "2027-03-21-spurs-at-76ers",
@@ -13461,17 +13694,6 @@
    "tv": "DAZN"
   },
   {
-   "id": "2027-04-11-rockets-at-timberwolves",
-   "category": "rockets",
-   "title": "Rockets at Timberwolves",
-   "startDate": "2027-04-11",
-   "startTime": "19:30",
-   "location": "Minneapolis",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-04-11-mavs-vs-grizzlies",
    "category": "mavs",
    "title": "Mavericks vs. Grizzlies",
@@ -13481,6 +13703,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-04-11-rockets-at-timberwolves",
+   "category": "rockets",
+   "title": "Rockets at Timberwolves",
+   "startDate": "2027-04-11",
+   "startTime": "19:30",
+   "location": "Minneapolis",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-04-12-design-review-and-compliance-workshop",
@@ -14189,39 +14422,39 @@
  ],
  "notices": [
   {
-   "id": "nb-pet-78387",
+   "id": "nb-pet-78405",
    "kind": "pets",
-   "title": "Adoptable: Winter Spirit, young adult Domestic Short Hair",
-   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Max, young adult terrier/yorkshire terrier yorkie",
+   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78387-winter-spirit-diego-ccc20262243/",
+   "url": "https://hsnba.org/listing/78405-max-nbd202612588/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-21",
-   "asOf": "2026-12-20",
+   "until": "2026-12-22",
+   "asOf": "2026-12-21",
    "collector": "civic"
   },
   {
-   "id": "nb-pet-78388",
+   "id": "nb-pet-78414",
    "kind": "pets",
-   "title": "Adoptable: Ghost of Christmas Yet To Come, Domestic Short…",
+   "title": "Adoptable: HiLo, young adult Siamese",
    "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78388-ghost-of-christmas-yet-to-come-rafael-ccc20262244/",
+   "url": "https://hsnba.org/listing/78414-hilo-ccc20262248/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-21",
-   "asOf": "2026-12-20",
+   "until": "2026-12-22",
+   "asOf": "2026-12-21",
    "collector": "civic"
   },
   {
-   "id": "nb-pet-78400",
+   "id": "nb-pet-78415",
    "kind": "pets",
-   "title": "Adoptable: Beckham, young adult Domestic Short Hair",
-   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Bags, adult terrier",
+   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78400-beckham-ccc20262246/",
+   "url": "https://hsnba.org/listing/78415-bags-ccd20262249/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-21",
-   "asOf": "2026-12-20",
+   "until": "2026-12-22",
+   "asOf": "2026-12-21",
    "collector": "civic"
   },
   {
@@ -14232,7 +14465,7 @@
    "level": "info",
    "url": "https://www.comalisd.org/apps/events/46144271/",
    "source": "Comal ISD",
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "until": "2027-01-04",
    "tags": [
     "district:comal-isd"
@@ -14248,7 +14481,7 @@
    "level": "info",
    "url": "https://nbisd.org/wp-content/uploads/2026/03/26-27-School-Calendar-English-1-30-26-9-weeks.pdf",
    "source": "NBISD",
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "until": "2027-01-04",
    "tags": [
     "district:nbisd"
@@ -14264,7 +14497,7 @@
    "level": "warn",
    "url": "https://www.nbutexas.com/current-drought-stage/",
    "source": "New Braunfels Utilities",
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -14288,7 +14521,7 @@
    "level": "warn",
    "url": "https://www.newbraunfels.gov/313/Fire-Marshals-Office",
    "source": "New Braunfels Fire Marshal's Office",
-   "asOf": "2026-12-20",
+   "asOf": "2026-12-21",
    "until": "2027-01-01",
    "collector": "utilities"
   }
