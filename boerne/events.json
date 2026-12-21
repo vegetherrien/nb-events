@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "timeZone": "America/Chicago",
  "title": "Boerne Event Calendar",
  "city": {
@@ -1969,17 +1969,6 @@
    "sourceURL": "https://theboernelife.com/events/live-music-saturday-nef-hernandez-at-lost-oak-cellars/"
   },
   {
-   "id": "2026-12-19-mavs-vs-bulls",
-   "category": "mavs",
-   "title": "Mavericks vs. Bulls",
-   "startDate": "2026-12-19",
-   "startTime": "19:00",
-   "location": "American Airlines Center, Dallas",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "MavsTV+ or League Pass"
-  },
-  {
    "id": "2026-12-19-saxophone-jazz-at-twelve-to-twelve",
    "category": "fest",
    "title": "Saxophone Jazz at Twelve to Twelve",
@@ -2013,17 +2002,6 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-exotic-car-show?instance_id=20261220120000"
   },
   {
-   "id": "2026-12-20-texans-vs-jaguars",
-   "category": "texans",
-   "title": "Texans vs. Jaguars",
-   "startDate": "2026-12-20",
-   "location": "NRG Stadium, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.houstontexans.com/schedule/",
-   "startTime": "12:00",
-   "tv": "CBS"
-  },
-  {
    "id": "2026-12-20-christmas-all-a-bloom-amaryllis-decorating-bar",
    "category": "holiday",
    "title": "Christmas All A Bloom – Amaryllis Decorating Bar",
@@ -2035,17 +2013,6 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/christmas-all-a-bloom-amaryllis-decorating-bar?instance_id=20261220140000"
   },
   {
-   "id": "2026-12-20-rockets-at-raptors",
-   "category": "rockets",
-   "title": "Rockets at Raptors",
-   "startDate": "2026-12-20",
-   "startTime": "14:30",
-   "location": "Toronto",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2026-12-20-complimentary-cookie-decorating-at-frosted-jack-christmas-ta",
    "category": "holiday",
    "title": "Complimentary Cookie Decorating at Frosted Jack Christmas Tavern",
@@ -2055,28 +2022,6 @@
    "location": "Frosted Jack @ 421 S. Main Street, Boerne",
    "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/cookie-decorating-square_ayuK.jpg' /></div><p>Add a little sweetness to the holiday season a…",
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/complimentary-cookie-decorating-at-frosted-jack-christmas-tavern?instance_id=20261220150000"
-  },
-  {
-   "id": "2026-12-20-cowboys-at-rams",
-   "category": "cowboys",
-   "title": "Cowboys at Rams",
-   "startDate": "2026-12-20",
-   "location": "SoFi Stadium, Inglewood, CA",
-   "tag": "Away",
-   "sourceURL": "https://www.dallascowboys.com/schedule/",
-   "startTime": "15:25",
-   "tv": "CBS"
-  },
-  {
-   "id": "2026-12-20-spurs-at-pelicans",
-   "category": "spurs",
-   "title": "Spurs at Pelicans",
-   "startDate": "2026-12-20",
-   "startTime": "18:00",
-   "location": "Smoothie King Center, New Orleans",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
   },
   {
    "title": "Boerne boys soccer at Memorial",
@@ -6522,6 +6467,60 @@
    "startTime": "20:00"
   },
   {
+   "title": "Boerne girls softball at Ingram Tournament",
+   "startDate": "2027-02-18",
+   "tag": "Away",
+   "category": "hs-baseball",
+   "location": "Ingram Tom Moore High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-18-boerne-girls-softball-at-ingram-tournament"
+  },
+  {
+   "title": "Champion swimming & diving at State Finals",
+   "startDate": "2027-02-18",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "TEXAS A&M COLLEGE STATION",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-18-champion-swimming-diving-at-state-finals"
+  },
+  {
+   "title": "Boerne track & field vs. Boerne Meet",
+   "startDate": "2027-02-18",
+   "tag": "Home",
+   "category": "hs-sports",
+   "location": "Boerne ISD Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "14:00",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-18-boerne-track-field-vs-boerne-meet"
+  },
+  {
+   "title": "Champion track & field at Greyhound Meet",
+   "startDate": "2027-02-18",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "BOERNE ISD STADIUM",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "14:00",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-18-champion-track-field-at-greyhound-meet"
+  },
+  {
    "id": "2027-02-18-spurs-at-timberwolves",
    "category": "spurs",
    "title": "Spurs at Timberwolves",
@@ -6563,6 +6562,58 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/adult-night-hike-11?instance_id=20270219000000"
   },
   {
+   "title": "Boerne tennis at Nisd Annemarie Invitational",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "ATC- Annemarie Tennis Center",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-19-boerne-tennis-at-nisd-annemarie-invitational"
+  },
+  {
+   "title": "Boerne girls softball at Ingram Tournament",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-baseball",
+   "location": "Ingram Tom Moore High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-19-boerne-girls-softball-at-ingram-tournament"
+  },
+  {
+   "title": "Boerne girls soccer vs. OPEN",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Boerne High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-19-boerne-girls-soccer-vs-open"
+  },
+  {
+   "title": "Champion tennis at Northside Isd Gold Tournament",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "NORTHSIDE ISD TENNIS CENTER",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-19-champion-tennis-at-northside-isd-gold-tournament"
+  },
+  {
    "title": "Shining Stars Competition -Showmakers @ O'Connor High School",
    "startDate": "2027-02-19",
    "endDate": "2027-02-20",
@@ -6602,6 +6653,34 @@
    ],
    "audience": "local",
    "id": "sch-boerne-ms-north-ms-2027-02-19-musical-public-performance"
+  },
+  {
+   "title": "Champion girls soccer at Harlandale",
+   "startDate": "2027-02-19",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "HARLANDALE MEMORIAL STADIUM",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-19-champion-girls-soccer-at-harlandale"
+  },
+  {
+   "title": "Champion boys soccer vs. Harlandale",
+   "startDate": "2027-02-19",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Champion High School Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-19-champion-boys-soccer-vs-harlandale"
   },
   {
    "title": "BMSN Spring Musical",
@@ -7856,6 +7935,30 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "title": "TECA Color Guard Contest @ NISD Sport Gym",
+   "startDate": "2027-03-20",
+   "location": "All campuses",
+   "sourceURL": "https://www.boerneisd.net/",
+   "category": "school",
+   "tags": [
+    "district:boerne-isd"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-isd-2027-03-20-teca-color-guard-contest-nisd-sport-gym"
+  },
+  {
+   "title": "District Academic UIL Competition",
+   "startDate": "2027-03-20",
+   "location": "Capt. Mark Tyler Voss Middle School",
+   "sourceURL": "https://vms.boerneisd.net/",
+   "category": "school",
+   "tags": [
+    "school:voss-ms"
+   ],
+   "audience": "local",
+   "id": "sch-voss-ms-2027-03-20-district-academic-uil-competition"
   },
   {
    "id": "2027-03-20-music-in-the-cave-spring-equinox",
@@ -9254,39 +9357,39 @@
  ],
  "notices": [
   {
-   "id": "boerne-pet-49559566",
+   "id": "boerne-pet-50107515",
    "kind": "pets",
-   "title": "Adoptable: Berkley, Cattle Dog/Shepherd (Unknown Type)",
-   "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Ivy, 7-year-old Domestic Shorthair",
+   "detail": "Female cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/49559566-boerne-texas-cattle-dog-shepherd-unknown-type-mix",
+   "url": "https://www.adoptapet.com/pet/50107515-boerne-texas-cat",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-20",
-   "asOf": "2026-12-19",
+   "until": "2026-12-22",
+   "asOf": "2026-12-21",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-49573622",
+   "id": "boerne-pet-50124431",
    "kind": "pets",
-   "title": "Adoptable: Khaleesi, 2-year-old german shepherd dog",
+   "title": "Adoptable: Roxy, 2-year-old german shepherd dog",
    "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/49573622-boerne-texas-german-shepherd-dog-mix",
+   "url": "https://www.adoptapet.com/pet/50124431-boerne-texas-german-shepherd-dog-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-20",
-   "asOf": "2026-12-19",
+   "until": "2026-12-22",
+   "asOf": "2026-12-21",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-49882980",
+   "id": "boerne-pet-50191568",
    "kind": "pets",
-   "title": "Adoptable: Zorro, 1-year-old chihuahua/mixed breed (medium)",
-   "detail": "Male dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Reisling, 2-year-old border collie",
+   "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/49882980-boerne-texas-chihuahua-mix",
+   "url": "https://www.adoptapet.com/pet/50191568-boerne-texas-border-collie",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-20",
-   "asOf": "2026-12-19",
+   "until": "2026-12-22",
+   "asOf": "2026-12-21",
    "collector": "civic"
   },
   {
@@ -9297,7 +9400,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/1947/Water-Restrictions",
    "source": "City of Boerne (Boerne Utilities)",
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-21",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -9321,7 +9424,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/FAQ.aspx?QID=66",
    "source": "City of Boerne",
-   "asOf": "2026-12-19",
+   "asOf": "2026-12-21",
    "until": "2027-01-01",
    "collector": "utilities"
   }
