@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -846,7 +846,7 @@
   },
   {
    "title": "Winter Break",
-   "startDate": "2026-12-21",
+   "startDate": "2026-12-22",
    "location": "All campuses",
    "sourceURL": "https://guyerhs.dentonisd.org/",
    "category": "school",
@@ -854,29 +854,7 @@
     "district:denton-isd"
    ],
    "audience": "local",
-   "id": "sch-denton-isd-2026-12-21-winter-break"
-  },
-  {
-   "id": "2026-12-21-horns-bb-vs-prairie-view-a-m",
-   "category": "horns-bb",
-   "title": "Texas vs. Prairie View A&M",
-   "startDate": "2026-12-21",
-   "location": "Moody Center, Austin",
-   "tag": "Home",
-   "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
-   "startTime": "19:00",
-   "tv": "SEC Network+"
-  },
-  {
-   "id": "2026-12-21-spurs-vs-bucks",
-   "category": "spurs",
-   "title": "Spurs vs. Bucks",
-   "startDate": "2026-12-21",
-   "startTime": "19:00",
-   "location": "Frost Bank Center, San Antonio",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
+   "id": "sch-denton-isd-2026-12-22-winter-break"
   },
   {
    "title": "Lake Dallas girls basketball vs. Krum",
@@ -1424,6 +1402,15 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-01-02-start-2027-with-intention-vision-boards-wheel-of-life",
+   "category": "arts",
+   "title": "Start 2027 With Intention: Vision Boards & Wheel of Life",
+   "startDate": "2027-01-02",
+   "location": "Crafted Connection, 207 W Hickory St, Suite 110, Denton, Texas 76201, 207 W. Hickory St. S",
+   "description": "Start the new year with a hands-on vision board workshop in downtown Denton. Use the Wheel of Life to reflect on what’s working and what you’d like to give more attention to. Then create a vision board and choose one …",
+   "sourceURL": "https://www.discoverdenton.com/event/start-2027-with-intention%3a-vision-boards-%26-wheel-of-life/12650/"
   },
   {
    "title": "Winter Break",
@@ -5447,6 +5434,18 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "title": "Beginning of 4th 9 Weeks",
+   "startDate": "2027-03-22",
+   "location": "Corinth Elementary",
+   "sourceURL": "https://ce.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:corinth-es"
+   ],
+   "audience": "local",
+   "id": "sch-corinth-es-2027-03-22-beginning-of-4th-9-weeks"
+  },
+  {
    "id": "2027-03-22-rockets-at-cavaliers",
    "category": "rockets",
    "title": "Rockets at Cavaliers",
@@ -6397,7 +6396,7 @@
    "location": "T-Mobile Park, Seattle",
    "tag": "Away",
    "sourceURL": "https://www.mlb.com/astros/schedule",
-   "startTime": "15:10"
+   "startTime": "18:20"
   },
   {
    "id": "2027-04-18-dynamo-at-los-angeles-football-club",
@@ -6714,7 +6713,7 @@
    "url": "https://www.corinthtx.gov/CivicAlerts.aspx?aid=28",
    "source": "City of Corinth",
    "until": "2026-12-24",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "collector": "civic"
   },
   {
@@ -6726,7 +6725,7 @@
    "url": "http://conditions.drivetexas.org/current/",
    "source": "TxDOT DriveTexas",
    "until": "2026-12-23",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "collector": "civic"
   },
   {
@@ -6738,19 +6737,19 @@
    "url": "http://conditions.drivetexas.org/current/",
    "source": "TxDOT DriveTexas",
    "until": "2026-12-23",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "collector": "civic"
   },
   {
-   "id": "corinth-school-denton-isd-planned-2026-12-21",
+   "id": "corinth-school-denton-isd-planned-2026-12-22",
    "kind": "school",
-   "title": "No school Dec 21 (Denton ISD)",
-   "detail": "Denton ISD calendar: no school Dec 21. (Winter Break)",
+   "title": "No school Dec 22 (Denton ISD)",
+   "detail": "Denton ISD calendar: no school Dec 22. (Winter Break)",
    "level": "info",
    "url": "https://guyerhs.dentonisd.org/",
    "source": "Denton ISD",
-   "asOf": "2026-12-21",
-   "until": "2026-12-21",
+   "asOf": "2026-12-22",
+   "until": "2026-12-22",
    "tags": [
     "district:denton-isd"
    ],
@@ -6758,14 +6757,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-corinth-es-planned-2026-12-21",
+   "id": "corinth-school-corinth-es-planned-2026-12-22",
    "kind": "school",
-   "title": "No school Dec 21 to 25 (Corinth ES)",
-   "detail": "Corinth ES calendar: no school Dec 21 to 25. (Winter Break)",
+   "title": "No school Dec 22 to 25 (Corinth ES)",
+   "detail": "Corinth ES calendar: no school Dec 22 to 25. (Winter Break)",
    "level": "info",
    "url": "https://ce.ldisd.net/",
    "source": "Corinth ES campus calendar",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2026-12-25",
    "tags": [
     "school:corinth-es"
@@ -6774,14 +6773,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-es-planned-2026-12-21",
+   "id": "corinth-school-lake-dallas-es-planned-2026-12-22",
    "kind": "school",
-   "title": "No school Dec 21 to Jan 4 (Lake Dallas ES)",
-   "detail": "Lake Dallas ES calendar: no school Dec 21 to Jan 4. (LDE Student Holiday/No School)",
+   "title": "No school Dec 22 to Jan 4 (Lake Dallas ES)",
+   "detail": "Lake Dallas ES calendar: no school Dec 22 to Jan 4. (LDE Student Holiday/No School)",
    "level": "info",
    "url": "https://lde.ldisd.net/",
    "source": "Lake Dallas ES campus calendar",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-es"
@@ -6790,14 +6789,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-hs-planned-2026-12-21",
+   "id": "corinth-school-lake-dallas-hs-planned-2026-12-22",
    "kind": "school",
-   "title": "No school Dec 21 to Jan 1 (Lake Dallas HS)",
-   "detail": "Lake Dallas HS calendar: no school Dec 21 to Jan 1. (District Closed - Winter Break)",
+   "title": "No school Dec 22 to Jan 1 (Lake Dallas HS)",
+   "detail": "Lake Dallas HS calendar: no school Dec 22 to Jan 1. (District Closed - Winter Break)",
    "level": "info",
    "url": "https://ldhs.ldisd.net/",
    "source": "Lake Dallas HS campus calendar",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2027-01-01",
    "tags": [
     "school:lake-dallas-hs"
@@ -6806,14 +6805,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-ms-planned-2026-12-21",
+   "id": "corinth-school-lake-dallas-ms-planned-2026-12-22",
    "kind": "school",
-   "title": "No school Dec 21 to Jan 4 (Lake Dallas MS)",
-   "detail": "Lake Dallas MS calendar: no school Dec 21 to Jan 4. (Winter Break)",
+   "title": "No school Dec 22 to Jan 4 (Lake Dallas MS)",
+   "detail": "Lake Dallas MS calendar: no school Dec 22 to Jan 4. (Winter Break)",
    "level": "info",
    "url": "https://ldms.ldisd.net/",
    "source": "Lake Dallas MS campus calendar",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-ms"
@@ -6829,7 +6828,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "collector": "utilities"
   },
   {
@@ -6840,7 +6839,7 @@
    "level": "warn",
    "url": "https://www.corinthtx.gov/3233/Fireworks",
    "source": "City of Corinth",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2027-01-01",
    "collector": "utilities"
   }
