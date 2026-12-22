@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "timeZone": "America/Chicago",
  "title": "Boerne Event Calendar",
  "city": {
@@ -2022,56 +2022,6 @@
    "location": "Frosted Jack @ 421 S. Main Street, Boerne",
    "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/cookie-decorating-square_ayuK.jpg' /></div><p>Add a little sweetness to the holiday season a…",
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/complimentary-cookie-decorating-at-frosted-jack-christmas-tavern?instance_id=20261220150000"
-  },
-  {
-   "title": "Boerne boys soccer at Memorial",
-   "startDate": "2026-12-21",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "VETERANS STADIUM",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "12:00",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-21-boerne-boys-soccer-at-memorial"
-  },
-  {
-   "title": "Champion boys basketball vs. Harlan",
-   "startDate": "2026-12-21",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Champion High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "startTime": "12:00",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2026-12-21-champion-boys-basketball-vs-harlan"
-  },
-  {
-   "id": "2026-12-21-horns-bb-vs-prairie-view-a-m",
-   "category": "horns-bb",
-   "title": "Texas vs. Prairie View A&M",
-   "startDate": "2026-12-21",
-   "location": "Moody Center, Austin",
-   "tag": "Home",
-   "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
-   "startTime": "19:00",
-   "tv": "SEC Network+"
-  },
-  {
-   "id": "2026-12-21-spurs-vs-bucks",
-   "category": "spurs",
-   "title": "Spurs vs. Bucks",
-   "startDate": "2026-12-21",
-   "startTime": "19:00",
-   "location": "Frost Bank Center, San Antonio",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
   },
   {
    "id": "2026-12-22-winter-art-day-holiday-stocking",
@@ -6683,6 +6633,45 @@
    "id": "sch-champion-hs-2027-02-19-champion-boys-soccer-vs-harlandale"
   },
   {
+   "title": "Boerne girls softball at Ingram Tournament",
+   "startDate": "2027-02-20",
+   "tag": "Away",
+   "category": "hs-baseball",
+   "location": "Ingram Tom Moore High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-20-boerne-girls-softball-at-ingram-tournament"
+  },
+  {
+   "title": "Boerne tennis at Nisd Annemarie Invitational",
+   "startDate": "2027-02-20",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "ATC- Annemarie Tennis Center",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-20-boerne-tennis-at-nisd-annemarie-invitational"
+  },
+  {
+   "title": "Champion tennis at Northside Isd Gold Tournament",
+   "startDate": "2027-02-20",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "NORTHSIDE ISD TENNIS CENTER",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-20-champion-tennis-at-northside-isd-gold-tournament"
+  },
+  {
    "title": "BMSN Spring Musical",
    "startDate": "2027-02-20",
    "startTime": "14:00",
@@ -9031,7 +9020,7 @@
    "location": "T-Mobile Park, Seattle",
    "tag": "Away",
    "sourceURL": "https://www.mlb.com/astros/schedule",
-   "startTime": "15:10"
+   "startTime": "18:20"
   },
   {
    "id": "2027-04-18-dynamo-at-los-angeles-football-club",
@@ -9364,8 +9353,8 @@
    "level": "info",
    "url": "https://www.adoptapet.com/pet/50107515-boerne-texas-cat",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-22",
-   "asOf": "2026-12-21",
+   "until": "2026-12-23",
+   "asOf": "2026-12-22",
    "collector": "civic"
   },
   {
@@ -9376,21 +9365,33 @@
    "level": "info",
    "url": "https://www.adoptapet.com/pet/50124431-boerne-texas-german-shepherd-dog-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-22",
-   "asOf": "2026-12-21",
+   "until": "2026-12-23",
+   "asOf": "2026-12-22",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-50191568",
+   "id": "boerne-pet-50233259",
    "kind": "pets",
-   "title": "Adoptable: Reisling, 2-year-old border collie",
-   "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Harvey, 10-year-old chihuahua",
+   "detail": "Male dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/50191568-boerne-texas-border-collie",
+   "url": "https://www.adoptapet.com/pet/50233259-boerne-texas-chihuahua-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-22",
-   "asOf": "2026-12-21",
+   "until": "2026-12-23",
+   "asOf": "2026-12-22",
    "collector": "civic"
+  },
+  {
+   "id": "boerne-trash-news-holiday-trash-and-recycling-schedule-for-boerne-wm",
+   "kind": "trash",
+   "title": "Holiday trash and recycling schedule for Boerne WM customers",
+   "detail": "Collections will be delayed by one day for Thanksgiving, Christmas, and New Year’s Day.",
+   "level": "info",
+   "url": "https://myboernenews.com/holiday-trash-and-recycling-schedule-for-boerne-wm-customers-2/",
+   "source": "City of Boerne",
+   "asOf": "2026-12-22",
+   "until": "2027-01-04",
+   "collector": "schools_trash"
   },
   {
    "id": "boerne-water-stage",
@@ -9400,7 +9401,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/1947/Water-Restrictions",
    "source": "City of Boerne (Boerne Utilities)",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -9424,7 +9425,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/FAQ.aspx?QID=66",
    "source": "City of Boerne",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2027-01-01",
    "collector": "utilities"
   }
@@ -9476,14 +9477,6 @@
    "address": "161 S Main St",
    "since": "2026-10-21",
    "source": "Texas Comptroller sales-tax permits and Texas Alcoholic Beverage Commission",
-   "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
-  },
-  {
-   "name": "Le Steak",
-   "kind": "restaurant",
-   "address": "119 Staffel St",
-   "since": "2026-09-24",
-   "source": "Texas Comptroller sales-tax permits",
    "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
   },
   {
