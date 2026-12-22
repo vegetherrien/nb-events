@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "timeZone": "America/Chicago",
  "title": "New Braunfels Event Calendar",
  "city": {
@@ -3168,32 +3168,6 @@
    "audience": "local"
   },
   {
-   "title": "Winter Break",
-   "startDate": "2026-12-21",
-   "location": "All campuses",
-   "sourceURL": "https://www.comalisd.org/apps/events/46144271/",
-   "category": "school",
-   "tags": [
-    "district:comal-isd"
-   ],
-   "audience": "local",
-   "id": "sch-comal-isd-2026-12-21-winter-break"
-  },
-  {
-   "title": "Canyon Lake boys basketball vs. Gonzales Apaches",
-   "startDate": "2026-12-21",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Canyon Lake Main Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
-   "startTime": "12:30",
-   "tags": [
-    "school:canyon-lake-hs"
-   ],
-   "audience": "local",
-   "id": "sch-canyon-lake-hs-2026-12-21-canyon-lake-boys-basketball-vs-gonzales-apaches"
-  },
-  {
    "id": "2026-12-21-ryan-ross-band",
    "category": "music",
    "title": "Ryan Ross Band",
@@ -3202,28 +3176,6 @@
    "endTime": "21:00",
    "location": "Gruene Hall, 1281 Gruene Rd",
    "sourceURL": "https://gruenehall.com/event/ryan-ross-band-5/"
-  },
-  {
-   "id": "2026-12-21-horns-bb-vs-prairie-view-a-m",
-   "category": "horns-bb",
-   "title": "Texas vs. Prairie View A&M",
-   "startDate": "2026-12-21",
-   "location": "Moody Center, Austin",
-   "tag": "Home",
-   "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
-   "startTime": "19:00",
-   "tv": "SEC Network+"
-  },
-  {
-   "id": "2026-12-21-spurs-vs-bucks",
-   "category": "spurs",
-   "title": "Spurs vs. Bucks",
-   "startDate": "2026-12-21",
-   "startTime": "19:00",
-   "location": "Frost Bank Center, San Antonio",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
   },
   {
    "title": "Winter Break",
@@ -11278,6 +11230,47 @@
    "sourceURL": "https://gruenehall.com/event/the-commodores/"
   },
   {
+   "title": "Canyon Lake girls softball vs. Wurst Tournament",
+   "startDate": "2027-02-20",
+   "tag": "Home",
+   "category": "hs-baseball",
+   "location": "CLHS-Softball Field",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=656&Mt=0",
+   "tags": [
+    "school:canyon-lake-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-lake-hs-2027-02-20-canyon-lake-girls-softball-vs-wurst-tournament"
+  },
+  {
+   "title": "New Braunfels tennis at Tournament",
+   "startDate": "2027-02-20",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Tournament",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
+   "startTime": "08:00",
+   "tags": [
+    "school:new-braunfels-hs"
+   ],
+   "audience": "local",
+   "id": "sch-new-braunfels-hs-2027-02-20-new-braunfels-tennis-at-tournament"
+  },
+  {
+   "title": "Canyon tennis spring at Spring Fling",
+   "startDate": "2027-02-20",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "HEB Tennis Center",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-20-canyon-tennis-spring-at-spring-fling"
+  },
+  {
    "id": "2027-02-20-new-braunfels-farmers-market",
    "category": "market",
    "title": "New Braunfels Farmers Market",
@@ -11300,6 +11293,20 @@
    "location": "First Protestant Church, 296 S Seguin Ave",
    "description": "Join us every Saturday for a vibrant gathering of local community members. Our market is dedicated to supporting local artisans with a passionate heart.",
    "sourceURL": "https://firstprotestant.com/event/castell-st-market/2027-02-20/"
+  },
+  {
+   "title": "Long Creek swimming at State",
+   "startDate": "2027-02-20",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "State",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "09:00",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2027-02-20-long-creek-swimming-at-state"
   },
   {
    "category": "market",
@@ -12724,6 +12731,18 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "title": "Career Day",
+   "startDate": "2027-03-22",
+   "location": "Carl Schurz Elementary",
+   "sourceURL": "https://nbisd.org/cse/",
+   "category": "school",
+   "tags": [
+    "school:carl-schurz-es"
+   ],
+   "audience": "local",
+   "id": "sch-carl-schurz-es-2027-03-22-career-day"
+  },
+  {
    "id": "2027-03-22-vrmc-operations-101-workshop",
    "category": "hood",
    "title": "VRMC Operations 101 Workshop",
@@ -13918,7 +13937,7 @@
    "location": "T-Mobile Park, Seattle",
    "tag": "Away",
    "sourceURL": "https://www.mlb.com/astros/schedule",
-   "startTime": "15:10"
+   "startTime": "18:20"
   },
   {
    "id": "2027-04-18-dynamo-at-los-angeles-football-club",
@@ -14422,50 +14441,50 @@
  ],
  "notices": [
   {
-   "id": "nb-pet-78405",
+   "id": "nb-pet-78417",
    "kind": "pets",
-   "title": "Adoptable: Max, young adult terrier/yorkshire terrier yorkie",
-   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
-   "level": "info",
-   "url": "https://hsnba.org/listing/78405-max-nbd202612588/",
-   "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-22",
-   "asOf": "2026-12-21",
-   "collector": "civic"
-  },
-  {
-   "id": "nb-pet-78414",
-   "kind": "pets",
-   "title": "Adoptable: HiLo, young adult Siamese",
+   "title": "Adoptable: Demy, young adult Domestic Short Hair",
    "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78414-hilo-ccc20262248/",
+   "url": "https://hsnba.org/listing/78417-demy-nfc202612391/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-22",
-   "asOf": "2026-12-21",
+   "until": "2026-12-23",
+   "asOf": "2026-12-22",
    "collector": "civic"
   },
   {
-   "id": "nb-pet-78415",
+   "id": "nb-pet-78418",
    "kind": "pets",
-   "title": "Adoptable: Bags, adult terrier",
+   "title": "Adoptable: Remy, young adult Domestic Short Hair",
+   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "level": "info",
+   "url": "https://hsnba.org/listing/78418-remy-nfc202612392/",
+   "source": "Humane Society of the New Braunfels Area",
+   "until": "2026-12-23",
+   "asOf": "2026-12-22",
+   "collector": "civic"
+  },
+  {
+   "id": "nb-pet-78424",
+   "kind": "pets",
+   "title": "Adoptable: Lucy, adult border collie/heeler",
    "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78415-bags-ccd20262249/",
+   "url": "https://hsnba.org/listing/78424-lucy-ccd20262250/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-22",
-   "asOf": "2026-12-21",
+   "until": "2026-12-23",
+   "asOf": "2026-12-22",
    "collector": "civic"
   },
   {
-   "id": "new-braunfels-school-comal-isd-planned-2026-12-21",
+   "id": "new-braunfels-school-comal-isd-planned-2026-12-22",
    "kind": "school",
-   "title": "No school Dec 21 to Jan 4 (Comal ISD)",
-   "detail": "Comal ISD calendar: no school Dec 21 to Jan 4. (Winter Break; Winter Break - Christmas; Student Holiday)",
+   "title": "No school Dec 22 to Jan 4 (Comal ISD)",
+   "detail": "Comal ISD calendar: no school Dec 22 to Jan 4. (Winter Break; Winter Break - Christmas; Student Holiday)",
    "level": "info",
-   "url": "https://www.comalisd.org/apps/events/46144271/",
+   "url": "https://www.comalisd.org/apps/events/46144755/",
    "source": "Comal ISD",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2027-01-04",
    "tags": [
     "district:comal-isd"
@@ -14474,14 +14493,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "new-braunfels-school-nbisd-planned-2026-12-21",
+   "id": "new-braunfels-school-nbisd-planned-2026-12-22",
    "kind": "school",
-   "title": "No school Dec 21 to Jan 4 (NBISD)",
-   "detail": "NBISD calendar: no school Dec 21 to Jan 4. (Holiday Break (no school); Student Holiday / Staff Work Day)",
+   "title": "No school Dec 22 to Jan 4 (NBISD)",
+   "detail": "NBISD calendar: no school Dec 22 to Jan 4. (Holiday Break (no school); Student Holiday / Staff Work Day)",
    "level": "info",
    "url": "https://nbisd.org/wp-content/uploads/2026/03/26-27-School-Calendar-English-1-30-26-9-weeks.pdf",
    "source": "NBISD",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2027-01-04",
    "tags": [
     "district:nbisd"
@@ -14497,7 +14516,7 @@
    "level": "warn",
    "url": "https://www.nbutexas.com/current-drought-stage/",
    "source": "New Braunfels Utilities",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -14521,7 +14540,7 @@
    "level": "warn",
    "url": "https://www.newbraunfels.gov/313/Fire-Marshals-Office",
    "source": "New Braunfels Fire Marshal's Office",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-22",
    "until": "2027-01-01",
    "collector": "utilities"
   }
