@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -846,7 +846,7 @@
   },
   {
    "title": "Winter Break",
-   "startDate": "2026-12-22",
+   "startDate": "2026-12-23",
    "location": "All campuses",
    "sourceURL": "https://guyerhs.dentonisd.org/",
    "category": "school",
@@ -854,84 +854,7 @@
     "district:denton-isd"
    ],
    "audience": "local",
-   "id": "sch-denton-isd-2026-12-22-winter-break"
-  },
-  {
-   "title": "Lake Dallas girls basketball vs. Krum",
-   "startDate": "2026-12-22",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "LDHS Competition Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "12:15",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-22-lake-dallas-girls-basketball-vs-krum"
-  },
-  {
-   "id": "2026-12-22-meangreen-bb-vs-university-of-the-southwest-n-m",
-   "category": "meangreen-bb",
-   "title": "Mean Green vs. University of the Southwest",
-   "startDate": "2026-12-22",
-   "location": "UNT Coliseum (The Super Pit), Denton",
-   "tag": "Home",
-   "sourceURL": "https://meangreensports.com/sports/mens-basketball/schedule",
-   "startTime": "13:00"
-  },
-  {
-   "title": "Guyer girls basketball vs. Little Elm Lady Lobos",
-   "startDate": "2026-12-22",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Guyer Main Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
-   "startTime": "13:15",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-22-guyer-girls-basketball-vs-little-elm-lady-lobos"
-  },
-  {
-   "title": "Lake Dallas boys basketball vs. Krum",
-   "startDate": "2026-12-22",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "LDHS Competition Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "13:30",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-22-lake-dallas-boys-basketball-vs-krum"
-  },
-  {
-   "title": "Guyer boys basketball vs. Little Elm Lobos",
-   "startDate": "2026-12-22",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Guyer Main Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
-   "startTime": "14:30",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-22-guyer-boys-basketball-vs-little-elm-lobos"
-  },
-  {
-   "id": "2026-12-22-mavs-at-warriors",
-   "category": "mavs",
-   "title": "Mavericks at Warriors",
-   "startDate": "2026-12-22",
-   "startTime": "21:30",
-   "location": "San Francisco",
-   "tag": "Away",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+   "id": "sch-denton-isd-2026-12-23-winter-break"
   },
   {
    "id": "2026-12-23-spurs-at-nets",
@@ -5468,6 +5391,60 @@
    "tv": "KFAA 29 or MavsTV+"
   },
   {
+   "title": "Track @ Aubrey",
+   "startDate": "2027-03-23",
+   "location": "Lake Dallas Middle School",
+   "sourceURL": "https://ldms.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-ms"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-ms-2027-03-23-track-aubrey"
+  },
+  {
+   "title": "Shady Shores Elementary School's PTA Hosting Muffins with Moms & Special Guests",
+   "startDate": "2027-03-23",
+   "startTime": "07:30",
+   "endTime": "08:15",
+   "location": "Shady Shores Elementary",
+   "sourceURL": "https://sse.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:shady-shores-es"
+   ],
+   "audience": "local",
+   "id": "sch-shady-shores-es-2027-03-23-shady-shores-elementary-school-s-pta-hosting-muff"
+  },
+  {
+   "title": "LDHS Marching Madness",
+   "startDate": "2027-03-23",
+   "startTime": "17:00",
+   "endTime": "19:00",
+   "location": "Lake Dallas High School",
+   "sourceURL": "https://ldhs.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-03-23-ldhs-marching-madness"
+  },
+  {
+   "title": "Band MArching Madness (8th Gr. )@ LDHS",
+   "startDate": "2027-03-23",
+   "startTime": "17:00",
+   "endTime": "19:00",
+   "location": "Lake Dallas Middle School",
+   "sourceURL": "https://ldms.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-ms"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-ms-2027-03-23-band-marching-madness-8th-gr-ldhs"
+  },
+  {
    "id": "2027-03-24-spurs-at-celtics",
    "category": "spurs",
    "title": "Spurs at Celtics",
@@ -6713,7 +6690,7 @@
    "url": "https://www.corinthtx.gov/CivicAlerts.aspx?aid=28",
    "source": "City of Corinth",
    "until": "2026-12-24",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "collector": "civic"
   },
   {
@@ -6725,7 +6702,7 @@
    "url": "http://conditions.drivetexas.org/current/",
    "source": "TxDOT DriveTexas",
    "until": "2026-12-23",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "collector": "civic"
   },
   {
@@ -6737,19 +6714,19 @@
    "url": "http://conditions.drivetexas.org/current/",
    "source": "TxDOT DriveTexas",
    "until": "2026-12-23",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "collector": "civic"
   },
   {
-   "id": "corinth-school-denton-isd-planned-2026-12-22",
+   "id": "corinth-school-denton-isd-planned-2026-12-23",
    "kind": "school",
-   "title": "No school Dec 22 (Denton ISD)",
-   "detail": "Denton ISD calendar: no school Dec 22. (Winter Break)",
+   "title": "No school Dec 23 (Denton ISD)",
+   "detail": "Denton ISD calendar: no school Dec 23. (Winter Break)",
    "level": "info",
    "url": "https://guyerhs.dentonisd.org/",
    "source": "Denton ISD",
-   "asOf": "2026-12-22",
-   "until": "2026-12-22",
+   "asOf": "2026-12-23",
+   "until": "2026-12-23",
    "tags": [
     "district:denton-isd"
    ],
@@ -6757,14 +6734,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-corinth-es-planned-2026-12-22",
+   "id": "corinth-school-corinth-es-planned-2026-12-23",
    "kind": "school",
-   "title": "No school Dec 22 to 25 (Corinth ES)",
-   "detail": "Corinth ES calendar: no school Dec 22 to 25. (Winter Break)",
+   "title": "No school Dec 23 to 25 (Corinth ES)",
+   "detail": "Corinth ES calendar: no school Dec 23 to 25. (Winter Break)",
    "level": "info",
    "url": "https://ce.ldisd.net/",
    "source": "Corinth ES campus calendar",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "until": "2026-12-25",
    "tags": [
     "school:corinth-es"
@@ -6773,14 +6750,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-es-planned-2026-12-22",
+   "id": "corinth-school-lake-dallas-es-planned-2026-12-23",
    "kind": "school",
-   "title": "No school Dec 22 to Jan 4 (Lake Dallas ES)",
-   "detail": "Lake Dallas ES calendar: no school Dec 22 to Jan 4. (LDE Student Holiday/No School)",
+   "title": "No school Dec 23 to Jan 4 (Lake Dallas ES)",
+   "detail": "Lake Dallas ES calendar: no school Dec 23 to Jan 4. (LDE Student Holiday/No School)",
    "level": "info",
    "url": "https://lde.ldisd.net/",
    "source": "Lake Dallas ES campus calendar",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-es"
@@ -6789,14 +6766,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-hs-planned-2026-12-22",
+   "id": "corinth-school-lake-dallas-hs-planned-2026-12-23",
    "kind": "school",
-   "title": "No school Dec 22 to Jan 1 (Lake Dallas HS)",
-   "detail": "Lake Dallas HS calendar: no school Dec 22 to Jan 1. (District Closed - Winter Break)",
+   "title": "No school Dec 23 to Jan 1 (Lake Dallas HS)",
+   "detail": "Lake Dallas HS calendar: no school Dec 23 to Jan 1. (District Closed - Winter Break)",
    "level": "info",
    "url": "https://ldhs.ldisd.net/",
    "source": "Lake Dallas HS campus calendar",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "until": "2027-01-01",
    "tags": [
     "school:lake-dallas-hs"
@@ -6805,14 +6782,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-ms-planned-2026-12-22",
+   "id": "corinth-school-lake-dallas-ms-planned-2026-12-23",
    "kind": "school",
-   "title": "No school Dec 22 to Jan 4 (Lake Dallas MS)",
-   "detail": "Lake Dallas MS calendar: no school Dec 22 to Jan 4. (Winter Break)",
+   "title": "No school Dec 23 to Jan 4 (Lake Dallas MS)",
+   "detail": "Lake Dallas MS calendar: no school Dec 23 to Jan 4. (Winter Break)",
    "level": "info",
    "url": "https://ldms.ldisd.net/",
    "source": "Lake Dallas MS campus calendar",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-ms"
@@ -6828,7 +6805,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "collector": "utilities"
   },
   {
@@ -6839,7 +6816,7 @@
    "level": "warn",
    "url": "https://www.corinthtx.gov/3233/Fireworks",
    "source": "City of Corinth",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "until": "2027-01-01",
    "collector": "utilities"
   }
