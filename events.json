@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "timeZone": "America/Chicago",
  "title": "New Braunfels Event Calendar",
  "city": {
@@ -3178,98 +3178,6 @@
    "sourceURL": "https://gruenehall.com/event/ryan-ross-band-5/"
   },
   {
-   "title": "Winter Break",
-   "startDate": "2026-12-22",
-   "location": "All campuses",
-   "sourceURL": "https://www.comalisd.org/apps/events/46144755/",
-   "category": "school",
-   "tags": [
-    "district:comal-isd"
-   ],
-   "audience": "local",
-   "id": "sch-comal-isd-2026-12-22-winter-break"
-  },
-  {
-   "title": "Canyon girls soccer vs. *Cougarette Alumni",
-   "startDate": "2026-12-22",
-   "tag": "Home",
-   "category": "hs-soccer",
-   "location": "Cougar Stadium",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
-   "startTime": "11:00",
-   "tags": [
-    "school:canyon-hs"
-   ],
-   "audience": "local",
-   "id": "sch-canyon-hs-2026-12-22-canyon-girls-soccer-vs-cougarette-alumni"
-  },
-  {
-   "title": "Long Creek girls basketball vs. Smithson Valley Rangers",
-   "startDate": "2026-12-22",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Long Creek High School",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
-   "startTime": "11:30",
-   "tags": [
-    "school:long-creek-hs"
-   ],
-   "audience": "local",
-   "id": "sch-long-creek-hs-2026-12-22-long-creek-girls-basketball-vs-smithson-valley-rang"
-  },
-  {
-   "title": "New Braunfels girls basketball at MacArthuur",
-   "startDate": "2026-12-22",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "MacArthuur",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
-   "startTime": "12:00",
-   "tags": [
-    "school:new-braunfels-hs"
-   ],
-   "audience": "local",
-   "id": "sch-new-braunfels-hs-2026-12-22-new-braunfels-girls-basketball-at-macarthuur"
-  },
-  {
-   "id": "2026-12-22-utsa-bb-vs-huston-tillotson",
-   "category": "utsa-bb",
-   "title": "UTSA vs. Huston-Tillotson",
-   "startDate": "2026-12-22",
-   "location": "Convocation Center, San Antonio",
-   "tag": "Home",
-   "sourceURL": "https://goutsa.com/sports/mens-basketball/schedule",
-   "startTime": "12:00"
-  },
-  {
-   "title": "Long Creek boys basketball at Smithson Valley Rangers",
-   "startDate": "2026-12-22",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Smithson Valley HS",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
-   "startTime": "13:00",
-   "tags": [
-    "school:long-creek-hs"
-   ],
-   "audience": "local",
-   "id": "sch-long-creek-hs-2026-12-22-long-creek-boys-basketball-at-smithson-valley-range"
-  },
-  {
-   "title": "New Braunfels boys basketball vs. MacArthur",
-   "startDate": "2026-12-22",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "NBHS Competition Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
-   "startTime": "13:30",
-   "tags": [
-    "school:new-braunfels-hs"
-   ],
-   "audience": "local",
-   "id": "sch-new-braunfels-hs-2026-12-22-new-braunfels-boys-basketball-vs-macarthur"
-  },
-  {
    "id": "2026-12-22-two-ton-tuesday-holiday-show",
    "category": "holiday",
    "title": "Two Ton Tuesday Holiday Show",
@@ -3278,17 +3186,6 @@
    "endTime": "23:00",
    "location": "Gruene Hall, 1281 Gruene Rd",
    "sourceURL": "https://gruenehall.com/event/two-ton-tuesday-holiday-show-6/"
-  },
-  {
-   "id": "2026-12-22-mavs-at-warriors",
-   "category": "mavs",
-   "title": "Mavericks at Warriors",
-   "startDate": "2026-12-22",
-   "startTime": "21:30",
-   "location": "San Francisco",
-   "tag": "Away",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
    "title": "Winter Break",
@@ -4019,6 +3916,16 @@
    "sourceURL": "https://www.visitnbtx.com/events/art-haus-in-downtown-nb"
   },
   {
+   "id": "2027-01-01-x-factory-at-krause-s-cafe",
+   "category": "music",
+   "title": "X Factory at Krause's Cafe",
+   "startDate": "2027-01-01",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/x-factory-at-krauses-cafe"
+  },
+  {
    "id": "2027-01-01-mavs-at-rockets",
    "category": "mavs",
    "title": "Mavericks at Rockets",
@@ -4183,6 +4090,16 @@
    "sourceURL": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=42"
   },
   {
+   "id": "2027-01-02-bucksnort-boogie-boys-at-krause-s-cafe",
+   "category": "music",
+   "title": "Bucksnort Boogie Boys at Krause's Cafe",
+   "startDate": "2027-01-02",
+   "startTime": "11:30",
+   "endTime": "14:30",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/bucksnort-boogie-boys-at-krauses-cafe-2"
+  },
+  {
    "title": "Canyon girls basketball at San Marcos Lady Rattlers",
    "startDate": "2027-01-02",
    "tag": "Away",
@@ -4245,6 +4162,16 @@
    "startTime": "17:00"
   },
   {
+   "id": "2027-01-02-replay-at-krause-s-cafe",
+   "category": "music",
+   "title": "Replay at Krause's Cafe",
+   "startDate": "2027-01-02",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/replay-at-krauses-cafe"
+  },
+  {
    "id": "2027-01-02-mavs-at-hawks",
    "category": "mavs",
    "title": "Mavericks at Hawks",
@@ -4276,6 +4203,16 @@
    "sourceURL": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=42"
   },
   {
+   "id": "2027-01-03-george-marsh-at-krause-s-cafe",
+   "category": "music",
+   "title": "George Marsh at Krause's Cafe",
+   "startDate": "2027-01-03",
+   "startTime": "11:00",
+   "endTime": "14:00",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/george-marsh-at-krauses-cafe"
+  },
+  {
    "id": "2027-01-03-cowboys-vs-giants",
    "category": "cowboys",
    "title": "Cowboys vs. Giants",
@@ -4285,6 +4222,16 @@
    "sourceURL": "https://www.dallascowboys.com/schedule/",
    "startTime": "12:00",
    "tv": "FOX"
+  },
+  {
+   "id": "2027-01-03-phil-luna-at-krause-s-cafe",
+   "category": "music",
+   "title": "Phil Luna at Krause's Cafe",
+   "startDate": "2027-01-03",
+   "startTime": "15:00",
+   "endTime": "18:00",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/phil-luna-at-krauses-cafe"
   },
   {
    "id": "2027-01-03-spurs-at-timberwolves",
@@ -4574,6 +4521,16 @@
    "startTime": "20:00"
   },
   {
+   "id": "2027-01-06-off-the-grid-at-krause-s-cafe",
+   "category": "music",
+   "title": "Off The Grid at Krause's Cafe",
+   "startDate": "2027-01-06",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/off-the-grid-at-krauses-cafe-2"
+  },
+  {
    "id": "2027-01-06-the-georges",
    "category": "music",
    "title": "The Georges",
@@ -4673,6 +4630,16 @@
    "id": "sch-canyon-hs-2027-01-07-canyon-boys-soccer-at-connally"
   },
   {
+   "id": "2027-01-07-westbound-hearts",
+   "category": "music",
+   "title": "Westbound Hearts",
+   "startDate": "2027-01-07",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Gruene Hall, 1281 Gruene Rd",
+   "sourceURL": "https://gruenehall.com/event/westbound-hearts/"
+  },
+  {
    "id": "2027-01-07-utsa-bb-vs-tulsa",
    "category": "utsa-bb",
    "title": "UTSA vs. Tulsa",
@@ -4728,19 +4695,6 @@
    "id": "2027-01-08-huser-brothers"
   },
   {
-   "title": "New Braunfels boys soccer at Byron Nelson Tournament Day 2",
-   "startDate": "2027-01-08",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Byron Nelson Tournament Day 2",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
-   "tags": [
-    "school:new-braunfels-hs"
-   ],
-   "audience": "local",
-   "id": "sch-new-braunfels-hs-2027-01-08-new-braunfels-boys-soccer-at-byron-nelson-tourna"
-  },
-  {
    "title": "New Braunfels girls soccer at Governor's Cup",
    "startDate": "2027-01-08",
    "tag": "Away",
@@ -4765,6 +4719,19 @@
    ],
    "audience": "local",
    "id": "sch-new-braunfels-hs-2027-01-08-new-braunfels-swimming-at-neisd-winter-invite"
+  },
+  {
+   "title": "New Braunfels boys soccer at Byron Nelson Tournament Day 2",
+   "startDate": "2027-01-08",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Byron Nelson Tournament Day 2",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
+   "tags": [
+    "school:new-braunfels-hs"
+   ],
+   "audience": "local",
+   "id": "sch-new-braunfels-hs-2027-01-08-new-braunfels-boys-soccer-at-byron-nelson-tourna"
   },
   {
    "title": "Canyon wrestling at Berry Center Houston CY Fair",
@@ -4917,6 +4884,16 @@
     "community:veramendi"
    ],
    "audience": "local"
+  },
+  {
+   "id": "2027-01-08-elevate-at-krause-s-cafe",
+   "category": "music",
+   "title": "Elevate at Krause's Cafe",
+   "startDate": "2027-01-08",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/elevate-at-krauses-cafe"
   },
   {
    "title": "Davenport girls basketball at Kerrville Tivy Antlers",
@@ -5190,6 +5167,16 @@
    "tv": "ESPNU"
   },
   {
+   "id": "2027-01-09-monte-good-at-krause-s-cafe",
+   "category": "music",
+   "title": "Monte Good at Krause's Cafe",
+   "startDate": "2027-01-09",
+   "startTime": "11:30",
+   "endTime": "14:30",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/monte-good-at-krauses-cafe-2"
+  },
+  {
    "id": "2027-01-09-rockets-at-nets",
    "category": "rockets",
    "title": "Rockets at Nets",
@@ -5229,6 +5216,16 @@
    "id": "sch-new-braunfels-hs-2027-01-09-new-braunfels-wrestling-at-varsity-girls-individ"
   },
   {
+   "id": "2027-01-09-mach-5-at-krause-s-cafe",
+   "category": "music",
+   "title": "Mach 5 at Krause's Cafe",
+   "startDate": "2027-01-09",
+   "startTime": "18:30",
+   "endTime": "21:00",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/mach-5-at-krauses-cafe"
+  },
+  {
    "title": "Sweet Southern Soiree ~ Annual Daddy Daughter Dance",
    "startDate": "2027-01-09",
    "startTime": "19:00",
@@ -5254,6 +5251,16 @@
    "id": "2027-01-10-time-travel-half-marathon"
   },
   {
+   "id": "2027-01-10-bill-caisse-at-krause-s-cafe",
+   "category": "music",
+   "title": "Bill Caisse at Krause's Cafe",
+   "startDate": "2027-01-10",
+   "startTime": "11:00",
+   "endTime": "14:00",
+   "location": "Krause's Cafe, 148 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/bill-caisse-at-krauses-cafe"
+  },
+  {
    "title": "Davenport boys soccer at EP Winn",
    "startDate": "2027-01-10",
    "tag": "Away",
@@ -5276,6 +5283,16 @@
    "tag": "Home",
    "sourceURL": "https://txst.com/sports/mens-basketball/schedule",
    "startTime": "12:00"
+  },
+  {
+   "id": "2027-01-10-january-plant-swap",
+   "category": "market",
+   "title": "January Plant Swap",
+   "startDate": "2027-01-10",
+   "startTime": "13:00",
+   "endTime": "16:00",
+   "location": "Duesy’s Tavern, 1190 Gruene Rd",
+   "sourceURL": "https://www.visitnbtx.com/events/january-plant-swap"
   },
   {
    "id": "2027-01-10-utsa-bb-at-east-carolina",
@@ -5673,20 +5690,6 @@
    "id": "sch-new-braunfels-hs-2027-01-14-new-braunfels-boys-soccer-at-copa-halcon-day-1"
   },
   {
-   "title": "Davenport girls swimming & diving at SAISD Invite",
-   "startDate": "2027-01-14",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "SAISD Invite",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=6779&Mt=0",
-   "startTime": "08:00",
-   "tags": [
-    "school:davenport-hs"
-   ],
-   "audience": "local",
-   "id": "sch-davenport-hs-2027-01-14-davenport-girls-swimming-diving-at-saisd-invite"
-  },
-  {
    "title": "Davenport boys swimming & diving at SAISD Invite",
    "startDate": "2027-01-14",
    "tag": "Away",
@@ -5699,6 +5702,20 @@
    ],
    "audience": "local",
    "id": "sch-davenport-hs-2027-01-14-davenport-boys-swimming-diving-at-saisd-invite"
+  },
+  {
+   "title": "Davenport girls swimming & diving at SAISD Invite",
+   "startDate": "2027-01-14",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "SAISD Invite",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=6779&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:davenport-hs"
+   ],
+   "audience": "local",
+   "id": "sch-davenport-hs-2027-01-14-davenport-girls-swimming-diving-at-saisd-invite"
   },
   {
    "title": "Canyon girls soccer at Liberal Arts and Science Academy…",
@@ -5752,6 +5769,16 @@
    ],
    "audience": "local",
    "id": "sch-walnut-springs-es-2027-01-14-family-art-night"
+  },
+  {
+   "id": "2027-01-14-alan-hendrickson-band",
+   "category": "music",
+   "title": "Alan Hendrickson Band",
+   "startDate": "2027-01-14",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Gruene Hall, 1281 Gruene Rd",
+   "sourceURL": "https://gruenehall.com/event/alan-hendrickson-band-2/"
   },
   {
    "id": "2027-01-14-txst-bb-vs-oregon-state",
@@ -6537,20 +6564,6 @@
    "id": "sch-long-creek-hs-2027-01-19-long-creek-girls-basketball-vs-new-braunfels-new"
   },
   {
-   "title": "Long Creek girls soccer at Davenport",
-   "startDate": "2027-01-19",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Davenport HS",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
-   "startTime": "19:00",
-   "tags": [
-    "school:long-creek-hs"
-   ],
-   "audience": "local",
-   "id": "sch-long-creek-hs-2027-01-19-long-creek-girls-soccer-at-davenport"
-  },
-  {
    "title": "Long Creek boys soccer at Samuel Clemens Buffaloes",
    "startDate": "2027-01-19",
    "tag": "Away",
@@ -6563,6 +6576,20 @@
    ],
    "audience": "local",
    "id": "sch-long-creek-hs-2027-01-19-long-creek-boys-soccer-at-samuel-clemens-buffaloes"
+  },
+  {
+   "title": "Long Creek girls soccer at Davenport",
+   "startDate": "2027-01-19",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Davenport HS",
+   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
+   "startTime": "19:00",
+   "tags": [
+    "school:long-creek-hs"
+   ],
+   "audience": "local",
+   "id": "sch-long-creek-hs-2027-01-19-long-creek-girls-soccer-at-davenport"
   },
   {
    "title": "Canyon girls basketball at Judson",
@@ -7395,6 +7422,16 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
+  },
+  {
+   "id": "2027-01-24-the-last-call-at-nb-live-pug-johnson",
+   "category": "arts",
+   "title": "The Last Call at NB Live - Pug Johnson",
+   "startDate": "2027-01-24",
+   "startTime": "18:00",
+   "endTime": "22:00",
+   "location": "NB Live Comedy Club inside Texas Ski Ranch, 6700 I-35 N",
+   "sourceURL": "https://www.visitnbtx.com/events/the-last-call-at-nb-live-pug-johnson-2"
   },
   {
    "id": "2027-01-25-operations-101-workshop",
@@ -8468,6 +8505,16 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
+   "id": "2027-02-01-bret-graham",
+   "category": "music",
+   "title": "Bret Graham",
+   "startDate": "2027-02-01",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Gruene Hall, 1281 Gruene Rd",
+   "sourceURL": "https://gruenehall.com/event/bret-graham-160/"
+  },
+  {
    "id": "2027-02-01-spurs-at-warriors",
    "category": "spurs",
    "title": "Spurs at Warriors",
@@ -8501,6 +8548,16 @@
    ],
    "audience": "local",
    "id": "sch-comal-isd-2027-02-02-groundhog-day"
+  },
+  {
+   "id": "2027-02-02-chris-ruest",
+   "category": "music",
+   "title": "Chris Ruest",
+   "startDate": "2027-02-02",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Gruene Hall, 1281 Gruene Rd",
+   "sourceURL": "https://gruenehall.com/event/chris-ruest-16/"
   },
   {
    "title": "Davenport girls basketball vs. Wimberley Lady Texans",
@@ -8629,20 +8686,6 @@
    "id": "sch-canyon-hs-2027-02-02-canyon-girls-soccer-vs-wagner-thunderbirds"
   },
   {
-   "title": "Canyon boys soccer at Wagner Thunderbirds",
-   "startDate": "2027-02-02",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Wagner HS",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
-   "startTime": "19:00",
-   "tags": [
-    "school:canyon-hs"
-   ],
-   "audience": "local",
-   "id": "sch-canyon-hs-2027-02-02-canyon-boys-soccer-at-wagner-thunderbirds"
-  },
-  {
    "title": "Canyon girls softball at Smithson Valley Rangers",
    "startDate": "2027-02-02",
    "tag": "Away",
@@ -8655,6 +8698,20 @@
    ],
    "audience": "local",
    "id": "sch-canyon-hs-2027-02-02-canyon-girls-softball-at-smithson-valley-rangers"
+  },
+  {
+   "title": "Canyon boys soccer at Wagner Thunderbirds",
+   "startDate": "2027-02-02",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Wagner HS",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-02-canyon-boys-soccer-at-wagner-thunderbirds"
   },
   {
    "title": "Davenport boys soccer vs. Marble Falls",
@@ -8789,6 +8846,16 @@
    "id": "sch-comal-isd-2027-02-03-women-in-sports-day"
   },
   {
+   "id": "2027-02-03-the-georges",
+   "category": "music",
+   "title": "The Georges",
+   "startDate": "2027-02-03",
+   "startTime": "19:00",
+   "endTime": "22:00",
+   "location": "Gruene Hall, 1281 Gruene Rd",
+   "sourceURL": "https://gruenehall.com/event/the-georges-116/"
+  },
+  {
    "id": "2027-02-03-rockets-vs-jazz",
    "category": "rockets",
    "title": "Rockets vs. Jazz",
@@ -8812,6 +8879,26 @@
    ],
    "audience": "local",
    "id": "sch-walnut-springs-es-2027-02-04-glow-bingo-family-night"
+  },
+  {
+   "id": "2027-02-04-dusty-moats",
+   "category": "music",
+   "title": "Dusty Moats",
+   "startDate": "2027-02-04",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "Gruene Hall, 1281 Gruene Rd",
+   "sourceURL": "https://gruenehall.com/event/dusty-moats-5/"
+  },
+  {
+   "id": "2027-02-04-taste-of-the-town",
+   "category": "fest",
+   "title": "Taste of the Town",
+   "startDate": "2027-02-04",
+   "startTime": "18:00",
+   "endTime": "21:00",
+   "location": "New Braunfels Civic/Convention Center, 375 S Castell Ave",
+   "sourceURL": "https://www.visitnbtx.com/events/taste-of-the-town-2"
   },
   {
    "title": "2nd & 3rd Grade Music Program",
@@ -9142,6 +9229,16 @@
    ],
    "audience": "local",
    "id": "sch-long-creek-hs-2027-02-05-long-creek-girls-basketball-vs-lehman-lhs-var-baske"
+  },
+  {
+   "id": "2027-02-05-sophienburg-presents-b-rger-ball",
+   "category": "fest",
+   "title": "Sophienburg Presents: Bürger Ball",
+   "startDate": "2027-02-05",
+   "startTime": "19:00",
+   "endTime": "22:00",
+   "location": "New Braunfels",
+   "sourceURL": "https://www.visitnbtx.com/events/sophienburg-presents-bürger-ball"
   },
   {
    "title": "Canyon girls basketball vs. Pieper Warriors",
@@ -9558,6 +9655,16 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-02-07-the-junior-gordan-band",
+   "category": "music",
+   "title": "The Junior Gordan Band",
+   "startDate": "2027-02-07",
+   "startTime": "18:30",
+   "endTime": "21:30",
+   "location": "Gruene Hall, 1281 Gruene Rd",
+   "sourceURL": "https://gruenehall.com/event/the-junior-gordan-band/"
   },
   {
    "id": "2027-02-07-rockets-at-kings",
@@ -10062,20 +10169,6 @@
    "id": "sch-canyon-hs-2027-02-12-canyon-tennis-spring-at-saisd-2"
   },
   {
-   "title": "Davenport girls swimming & diving at 4A State Meet",
-   "startDate": "2027-02-12",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Josh Davis Natatorium",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=6779&Mt=0",
-   "startTime": "08:00",
-   "tags": [
-    "school:davenport-hs"
-   ],
-   "audience": "local",
-   "id": "sch-davenport-hs-2027-02-12-davenport-girls-swimming-diving-at-4a-state-meet"
-  },
-  {
    "title": "Davenport boys swimming & diving at 4A State Meet",
    "startDate": "2027-02-12",
    "tag": "Away",
@@ -10088,6 +10181,20 @@
    ],
    "audience": "local",
    "id": "sch-davenport-hs-2027-02-12-davenport-boys-swimming-diving-at-4a-state-meet"
+  },
+  {
+   "title": "Davenport girls swimming & diving at 4A State Meet",
+   "startDate": "2027-02-12",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Josh Davis Natatorium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=6779&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:davenport-hs"
+   ],
+   "audience": "local",
+   "id": "sch-davenport-hs-2027-02-12-davenport-girls-swimming-diving-at-4a-state-meet"
   },
   {
    "title": "Davenport boys wrestling at UIL State Tournament",
@@ -12795,6 +12902,20 @@
    "audience": "local"
   },
   {
+   "title": "KG Music Performance & Fine Arts Night",
+   "startDate": "2027-03-23",
+   "startTime": "17:15",
+   "endTime": "18:30",
+   "location": "Legend Point Elementary",
+   "sourceURL": "https://nbisd.org/lpe/",
+   "category": "school",
+   "tags": [
+    "school:legend-point-es"
+   ],
+   "audience": "local",
+   "id": "sch-legend-point-es-2027-03-23-kg-music-performance-fine-arts-night"
+  },
+  {
    "id": "2027-03-24-spurs-at-celtics",
    "category": "spurs",
    "title": "Spurs at Celtics",
@@ -14441,50 +14562,50 @@
  ],
  "notices": [
   {
-   "id": "nb-pet-78417",
+   "id": "nb-pet-78425",
    "kind": "pets",
-   "title": "Adoptable: Demy, young adult Domestic Short Hair",
-   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
-   "level": "info",
-   "url": "https://hsnba.org/listing/78417-demy-nfc202612391/",
-   "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-23",
-   "asOf": "2026-12-22",
-   "collector": "civic"
-  },
-  {
-   "id": "nb-pet-78418",
-   "kind": "pets",
-   "title": "Adoptable: Remy, young adult Domestic Short Hair",
-   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
-   "level": "info",
-   "url": "https://hsnba.org/listing/78418-remy-nfc202612392/",
-   "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-23",
-   "asOf": "2026-12-22",
-   "collector": "civic"
-  },
-  {
-   "id": "nb-pet-78424",
-   "kind": "pets",
-   "title": "Adoptable: Lucy, adult border collie/heeler",
+   "title": "Adoptable: Percy, young adult anatolian shepherd",
    "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://hsnba.org/listing/78424-lucy-ccd20262250/",
+   "url": "https://hsnba.org/listing/78425-percy-ccd20262251/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-23",
-   "asOf": "2026-12-22",
+   "until": "2026-12-24",
+   "asOf": "2026-12-23",
    "collector": "civic"
   },
   {
-   "id": "new-braunfels-school-comal-isd-planned-2026-12-22",
-   "kind": "school",
-   "title": "No school Dec 22 to Jan 4 (Comal ISD)",
-   "detail": "Comal ISD calendar: no school Dec 22 to Jan 4. (Winter Break; Winter Break - Christmas; Student Holiday)",
+   "id": "nb-pet-78426",
+   "kind": "pets",
+   "title": "Adoptable: SASHA, young adult siberian husky",
+   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.comalisd.org/apps/events/46144755/",
+   "url": "https://hsnba.org/listing/78426-sasha-nbd202612589/",
+   "source": "Humane Society of the New Braunfels Area",
+   "until": "2026-12-24",
+   "asOf": "2026-12-23",
+   "collector": "civic"
+  },
+  {
+   "id": "nb-pet-78429",
+   "kind": "pets",
+   "title": "Adoptable: Ozzy, young adult Domestic Short Hair",
+   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "level": "info",
+   "url": "https://hsnba.org/listing/78429-ozzy-ccc20262253/",
+   "source": "Humane Society of the New Braunfels Area",
+   "until": "2026-12-24",
+   "asOf": "2026-12-23",
+   "collector": "civic"
+  },
+  {
+   "id": "new-braunfels-school-comal-isd-planned-2026-12-23",
+   "kind": "school",
+   "title": "No school Dec 23 to Jan 4 (Comal ISD)",
+   "detail": "Comal ISD calendar: no school Dec 23 to Jan 4. (Winter Break; Winter Break - Christmas; Student Holiday)",
+   "level": "info",
+   "url": "https://www.comalisd.org/apps/events/46144760/",
    "source": "Comal ISD",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "until": "2027-01-04",
    "tags": [
     "district:comal-isd"
@@ -14493,19 +14614,31 @@
    "collector": "schools_trash"
   },
   {
-   "id": "new-braunfels-school-nbisd-planned-2026-12-22",
+   "id": "new-braunfels-school-nbisd-planned-2026-12-23",
    "kind": "school",
-   "title": "No school Dec 22 to Jan 4 (NBISD)",
-   "detail": "NBISD calendar: no school Dec 22 to Jan 4. (Holiday Break (no school); Student Holiday / Staff Work Day)",
+   "title": "No school Dec 23 to Jan 4 (NBISD)",
+   "detail": "NBISD calendar: no school Dec 23 to Jan 4. (Holiday Break (no school); Student Holiday / Staff Work Day)",
    "level": "info",
    "url": "https://nbisd.org/wp-content/uploads/2026/03/26-27-School-Calendar-English-1-30-26-9-weeks.pdf",
    "source": "NBISD",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "until": "2027-01-04",
    "tags": [
     "district:nbisd"
    ],
    "audience": "local",
+   "collector": "schools_trash"
+  },
+  {
+   "id": "new-braunfels-trash-news-holiday-collection-schedule",
+   "kind": "trash",
+   "title": "Holiday Collection Schedule",
+   "detail": "View holiday garbage and recycling collection schedules, including service adjustments and important pickup reminders.",
+   "level": "info",
+   "url": "https://newbraunfels.gov/holidaytrash",
+   "source": "City of New Braunfels",
+   "asOf": "2026-12-23",
+   "until": "2027-01-05",
    "collector": "schools_trash"
   },
   {
@@ -14516,7 +14649,7 @@
    "level": "warn",
    "url": "https://www.nbutexas.com/current-drought-stage/",
    "source": "New Braunfels Utilities",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -14540,7 +14673,7 @@
    "level": "warn",
    "url": "https://www.newbraunfels.gov/313/Fire-Marshals-Office",
    "source": "New Braunfels Fire Marshal's Office",
-   "asOf": "2026-12-22",
+   "asOf": "2026-12-23",
    "until": "2027-01-01",
    "collector": "utilities"
   }
@@ -14614,7 +14747,7 @@
    "kind": "bar",
    "address": "1254 Gruene Rd",
    "since": "2026-12-01",
-   "source": "Texas Comptroller sales-tax permits",
+   "source": "Texas Comptroller sales-tax permits and Texas Alcoholic Beverage Commission",
    "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
   },
   {
