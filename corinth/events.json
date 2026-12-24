@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -845,51 +845,6 @@
    "id": "sch-lake-dallas-es-2026-12-21-lde-student-holiday-no-school"
   },
   {
-   "title": "Winter Break",
-   "startDate": "2026-12-23",
-   "location": "All campuses",
-   "sourceURL": "https://guyerhs.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "district:denton-isd"
-   ],
-   "audience": "local",
-   "id": "sch-denton-isd-2026-12-23-winter-break"
-  },
-  {
-   "id": "2026-12-23-spurs-at-nets",
-   "category": "spurs",
-   "title": "Spurs at Nets",
-   "startDate": "2026-12-23",
-   "startTime": "18:30",
-   "location": "Barclays Center, Brooklyn",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
-  },
-  {
-   "id": "2026-12-23-rockets-at-76ers",
-   "category": "rockets",
-   "title": "Rockets at 76ers",
-   "startDate": "2026-12-23",
-   "startTime": "18:30",
-   "location": "Philadelphia",
-   "tag": "Away",
-   "tv": "Prime Video",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
-   "id": "2026-12-23-mavs-at-kings",
-   "category": "mavs",
-   "title": "Mavericks at Kings",
-   "startDate": "2026-12-23",
-   "startTime": "21:00",
-   "location": "Sacramento",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "KFAA 29 or MavsTV+"
-  },
-  {
    "id": "2026-12-24-christmas-eve-3-course-dinner",
    "category": "holiday",
    "title": "Christmas Eve 3-Course Dinner",
@@ -897,6 +852,18 @@
    "location": "Hannah's Off the Square, 111 W Mulberry, Denton",
    "description": "Celebrate Christmas Eve with an elegant three-course prix fixe dining experience, thoughtfully prepared by Chef Anton and his culinary team. Enjoy your choice of one selection from each course First Course | Appetizer…",
    "sourceURL": "https://www.discoverdenton.com/event/christmas-eve-3-course-dinner/12646/"
+  },
+  {
+   "title": "Winter Break",
+   "startDate": "2026-12-24",
+   "location": "All campuses",
+   "sourceURL": "https://guyerhs.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "district:denton-isd"
+   ],
+   "audience": "local",
+   "id": "sch-denton-isd-2026-12-24-winter-break"
   },
   {
    "id": "2026-12-24-texans-at-eagles",
@@ -1383,7 +1350,8 @@
    "location": "Moody Center, Austin",
    "tag": "Home",
    "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
-   "startTime": "17:00"
+   "startTime": "17:00",
+   "tv": "ESPN"
   },
   {
    "id": "2027-01-02-mavs-at-hawks",
@@ -4428,6 +4396,34 @@
    "id": "sch-lake-dallas-hs-2027-02-22-ldhs-marching-madness"
   },
   {
+   "title": "Lake Dallas boys soccer vs. Aubrey",
+   "startDate": "2027-02-22",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "LDHS Falcon Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "18:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-22-lake-dallas-boys-soccer-vs-aubrey"
+  },
+  {
+   "title": "Lake Dallas girls soccer at Aubrey",
+   "startDate": "2027-02-22",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Aubrey High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "18:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-22-lake-dallas-girls-soccer-at-aubrey"
+  },
+  {
    "title": "Track @- Krum",
    "startDate": "2027-02-23",
    "location": "Lake Dallas Middle School",
@@ -5443,6 +5439,34 @@
    ],
    "audience": "local",
    "id": "sch-lake-dallas-ms-2027-03-23-band-marching-madness-8th-gr-ldhs"
+  },
+  {
+   "title": "LDE PTA Muffins with Moms & Special Guests",
+   "startDate": "2027-03-24",
+   "startTime": "07:30",
+   "endTime": "08:00",
+   "location": "Lake Dallas Elementary",
+   "sourceURL": "https://lde.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-es"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-es-2027-03-24-lde-pta-muffins-with-moms-special-guests"
+  },
+  {
+   "title": "LDE Kindergarten Field Trip",
+   "startDate": "2027-03-24",
+   "startTime": "09:00",
+   "endTime": "14:00",
+   "location": "Lake Dallas Elementary",
+   "sourceURL": "https://lde.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-es"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-es-2027-03-24-lde-kindergarten-field-trip"
   },
   {
    "id": "2027-03-24-spurs-at-celtics",
@@ -6690,43 +6714,19 @@
    "url": "https://www.corinthtx.gov/CivicAlerts.aspx?aid=28",
    "source": "City of Corinth",
    "until": "2026-12-24",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "collector": "civic"
   },
   {
-   "id": "corinth-road-txdot-ih0035e-northbound-2026-12-01",
-   "kind": "road",
-   "title": "I-35E: alternating lanes closed",
-   "detail": "Northbound, 1298.88 Feet East of I-35 on I-35E to 0 Feet North of I-35 on I-35E, through Wed Dec 23. Alternating lanes closed. Daytime closure only. Alternating lane closures on frontage road for misc construction…",
-   "level": "info",
-   "url": "http://conditions.drivetexas.org/current/",
-   "source": "TxDOT DriveTexas",
-   "until": "2026-12-23",
-   "asOf": "2026-12-23",
-   "collector": "civic"
-  },
-  {
-   "id": "corinth-road-txdot-ih0035e-southbound-2026-12-01",
-   "kind": "road",
-   "title": "I-35E: alternating lanes closed",
-   "detail": "Southbound, 0.781 Miles East of I-35 on I-35E to 1209.12 Feet East of I-35 on I-35E, through Wed Dec 23. Alternating lanes closed. Daytime closure only. Various lane closures southbound frontage road for various…",
-   "level": "info",
-   "url": "http://conditions.drivetexas.org/current/",
-   "source": "TxDOT DriveTexas",
-   "until": "2026-12-23",
-   "asOf": "2026-12-23",
-   "collector": "civic"
-  },
-  {
-   "id": "corinth-school-denton-isd-planned-2026-12-23",
+   "id": "corinth-school-denton-isd-planned-2026-12-24",
    "kind": "school",
-   "title": "No school Dec 23 (Denton ISD)",
-   "detail": "Denton ISD calendar: no school Dec 23. (Winter Break)",
+   "title": "No school Dec 24 (Denton ISD)",
+   "detail": "Denton ISD calendar: no school Dec 24. (Winter Break)",
    "level": "info",
    "url": "https://guyerhs.dentonisd.org/",
    "source": "Denton ISD",
-   "asOf": "2026-12-23",
-   "until": "2026-12-23",
+   "asOf": "2026-12-24",
+   "until": "2026-12-24",
    "tags": [
     "district:denton-isd"
    ],
@@ -6734,14 +6734,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-corinth-es-planned-2026-12-23",
+   "id": "corinth-school-corinth-es-planned-2026-12-24",
    "kind": "school",
-   "title": "No school Dec 23 to 25 (Corinth ES)",
-   "detail": "Corinth ES calendar: no school Dec 23 to 25. (Winter Break)",
+   "title": "No school Dec 24 to 25 (Corinth ES)",
+   "detail": "Corinth ES calendar: no school Dec 24 to 25. (Winter Break)",
    "level": "info",
    "url": "https://ce.ldisd.net/",
    "source": "Corinth ES campus calendar",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "until": "2026-12-25",
    "tags": [
     "school:corinth-es"
@@ -6750,14 +6750,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-es-planned-2026-12-23",
+   "id": "corinth-school-lake-dallas-es-planned-2026-12-24",
    "kind": "school",
-   "title": "No school Dec 23 to Jan 4 (Lake Dallas ES)",
-   "detail": "Lake Dallas ES calendar: no school Dec 23 to Jan 4. (LDE Student Holiday/No School)",
+   "title": "No school Dec 24 to Jan 4 (Lake Dallas ES)",
+   "detail": "Lake Dallas ES calendar: no school Dec 24 to Jan 4. (LDE Student Holiday/No School)",
    "level": "info",
    "url": "https://lde.ldisd.net/",
    "source": "Lake Dallas ES campus calendar",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-es"
@@ -6766,14 +6766,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-hs-planned-2026-12-23",
+   "id": "corinth-school-lake-dallas-hs-planned-2026-12-24",
    "kind": "school",
-   "title": "No school Dec 23 to Jan 1 (Lake Dallas HS)",
-   "detail": "Lake Dallas HS calendar: no school Dec 23 to Jan 1. (District Closed - Winter Break)",
+   "title": "No school Dec 24 to Jan 1 (Lake Dallas HS)",
+   "detail": "Lake Dallas HS calendar: no school Dec 24 to Jan 1. (District Closed - Winter Break)",
    "level": "info",
    "url": "https://ldhs.ldisd.net/",
    "source": "Lake Dallas HS campus calendar",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "until": "2027-01-01",
    "tags": [
     "school:lake-dallas-hs"
@@ -6782,14 +6782,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-ms-planned-2026-12-23",
+   "id": "corinth-school-lake-dallas-ms-planned-2026-12-24",
    "kind": "school",
-   "title": "No school Dec 23 to Jan 4 (Lake Dallas MS)",
-   "detail": "Lake Dallas MS calendar: no school Dec 23 to Jan 4. (Winter Break)",
+   "title": "No school Dec 24 to Jan 4 (Lake Dallas MS)",
+   "detail": "Lake Dallas MS calendar: no school Dec 24 to Jan 4. (Winter Break)",
    "level": "info",
    "url": "https://ldms.ldisd.net/",
    "source": "Lake Dallas MS campus calendar",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-ms"
@@ -6805,7 +6805,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "collector": "utilities"
   },
   {
@@ -6816,7 +6816,7 @@
    "level": "warn",
    "url": "https://www.corinthtx.gov/3233/Fireworks",
    "source": "City of Corinth",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "until": "2027-01-01",
    "collector": "utilities"
   }
