@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -793,58 +793,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/a-christmas-carol%3a-a-staged-reading/12619/"
   },
   {
-   "title": "District Closed - Winter Break",
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-25",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-21-district-closed-winter-break"
-  },
-  {
-   "title": "Winter Break",
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-26",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2026-12-21-winter-break"
-  },
-  {
-   "title": "Winter Break",
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-25",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2026-12-21-winter-break"
-  },
-  {
-   "title": "LDE Student Holiday/No School",
-   "startDate": "2026-12-21",
-   "endDate": "2026-12-25",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2026-12-21-lde-student-holiday-no-school"
-  },
-  {
    "id": "2026-12-24-christmas-eve-3-course-dinner",
    "category": "holiday",
    "title": "Christmas Eve 3-Course Dinner",
@@ -855,7 +803,7 @@
   },
   {
    "title": "Winter Break",
-   "startDate": "2026-12-24",
+   "startDate": "2026-12-25",
    "location": "All campuses",
    "sourceURL": "https://guyerhs.dentonisd.org/",
    "category": "school",
@@ -863,18 +811,7 @@
     "district:denton-isd"
    ],
    "audience": "local",
-   "id": "sch-denton-isd-2026-12-24-winter-break"
-  },
-  {
-   "id": "2026-12-24-texans-at-eagles",
-   "category": "texans",
-   "title": "Texans at Eagles",
-   "startDate": "2026-12-24",
-   "location": "Lincoln Financial Field, Philadelphia",
-   "tag": "Away",
-   "sourceURL": "https://www.houstontexans.com/schedule/",
-   "startTime": "19:15",
-   "tv": "Prime Video"
+   "id": "sch-denton-isd-2026-12-25-winter-break"
   },
   {
    "id": "2026-12-25-spurs-at-knicks",
@@ -886,18 +823,6 @@
    "tag": "Away",
    "tv": "ABC",
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
-  },
-  {
-   "title": "Winter Break",
-   "startDate": "2026-12-26",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2026-12-26-winter-break"
   },
   {
    "id": "2026-12-26-mavs-vs-suns",
@@ -942,45 +867,6 @@
    "sourceURL": "https://www.dallascowboys.com/schedule/",
    "startTime": "19:20",
    "tv": "NBC"
-  },
-  {
-   "title": "District Closed - Winter Break",
-   "startDate": "2026-12-28",
-   "endDate": "2027-01-01",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-28-district-closed-winter-break"
-  },
-  {
-   "title": "Winter Break",
-   "startDate": "2026-12-28",
-   "endDate": "2027-01-02",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2026-12-28-winter-break"
-  },
-  {
-   "title": "LDE Student Holiday/No School",
-   "startDate": "2026-12-28",
-   "endDate": "2027-01-01",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2026-12-28-lde-student-holiday-no-school"
   },
   {
    "title": "Guyer girls basketball at Sandra Meadows Classic",
@@ -1303,18 +1189,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/start-2027-with-intention%3a-vision-boards-%26-wheel-of-life/12650/"
   },
   {
-   "title": "Winter Break",
-   "startDate": "2027-01-02",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-01-02-winter-break"
-  },
-  {
    "title": "Lake Dallas girls basketball at Ponder",
    "startDate": "2027-01-02",
    "tag": "Away",
@@ -1398,30 +1272,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Winter Break",
-   "startDate": "2027-01-04",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-01-04-winter-break"
-  },
-  {
-   "title": "LDE Student Holiday/No School",
-   "startDate": "2027-01-04",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-01-04-lde-student-holiday-no-school"
-  },
-  {
    "id": "2027-01-04-mavs-at-pelicans",
    "category": "mavs",
    "title": "Mavericks at Pelicans",
@@ -1442,18 +1292,6 @@
    "sourceURL": "https://www.houstontexans.com/schedule/",
    "startTime": "19:15",
    "tv": "ESPN"
-  },
-  {
-   "title": "Beginning of 3rd 9 Weeks",
-   "startDate": "2027-01-05",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-01-05-beginning-of-3rd-9-weeks"
   },
   {
    "title": "Guyer girls basketball at Hebron",
@@ -1630,20 +1468,6 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
    "tv": "Space City Home Network"
-  },
-  {
-   "title": "LDE Parent Cafe",
-   "startDate": "2027-01-08",
-   "startTime": "09:00",
-   "endTime": "10:00",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-01-08-lde-parent-cafe"
   },
   {
    "title": "Lake Dallas boys soccer at New Braunfels New",
@@ -2021,20 +1845,6 @@
    "id": "sch-lake-dallas-hs-2027-01-14-lake-dallas-boys-soccer-at-conrad-conrad-chargers"
   },
   {
-   "title": "Band Region Clinic and Concert (HOLD)",
-   "startDate": "2027-01-14",
-   "startTime": "12:30",
-   "endTime": "18:00",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-01-14-band-region-clinic-and-concert-hold"
-  },
-  {
    "title": "Guyer girls soccer at Kingwood Park Kingwood Park",
    "startDate": "2027-01-14",
    "tag": "Away",
@@ -2271,30 +2081,6 @@
    "startTime": "15:00"
   },
   {
-   "title": "District Closed - Holiday",
-   "startDate": "2027-01-18",
-   "location": "All campuses",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "district:lake-dallas-isd"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-isd-2027-01-18-district-closed-holiday"
-  },
-  {
-   "title": "LDE Student Holiday/No School",
-   "startDate": "2027-01-18",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-01-18-lde-student-holiday-no-school"
-  },
-  {
    "title": "Lake Dallas girls soccer at Bonham",
    "startDate": "2027-01-18",
    "tag": "Away",
@@ -2343,19 +2129,6 @@
    ],
    "audience": "local",
    "id": "sch-lake-dallas-hs-2027-01-18-lake-dallas-boys-soccer-at-bonham-warrior-soccer"
-  },
-  {
-   "title": "Boosterthon",
-   "startDate": "2027-01-19",
-   "endDate": "2027-01-23",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-01-19-boosterthon"
   },
   {
    "title": "Guyer girls basketball vs. Braswell",
@@ -2505,34 +2278,6 @@
    "id": "sch-lake-dallas-hs-2027-01-21-lake-dallas-boys-soccer-vs-sanger-indians"
   },
   {
-   "title": "LDE 2nd Grade Dance Expo & Open House",
-   "startDate": "2027-01-21",
-   "startTime": "18:30",
-   "endTime": "19:30",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-01-21-lde-2nd-grade-dance-expo-open-house"
-  },
-  {
-   "title": "NTCA Winterguard Contest (Host)",
-   "startDate": "2027-01-22",
-   "startTime": "15:30",
-   "endTime": "23:55",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-01-22-ntca-winterguard-contest-host"
-  },
-  {
    "title": "Guyer girls basketball vs. Lewisville LHS",
    "startDate": "2027-01-22",
    "tag": "Home",
@@ -2668,18 +2413,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/beginning-hand-lettering/12566/"
   },
   {
-   "title": "Boosterthon",
-   "startDate": "2027-01-23",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-01-23-boosterthon"
-  },
-  {
    "id": "2027-01-23-meangreen-bb-at-memphis",
    "category": "meangreen-bb",
    "title": "Mean Green at Memphis",
@@ -2733,47 +2466,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Boosterthon",
-   "startDate": "2027-01-25",
-   "endDate": "2027-01-27",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-01-25-boosterthon"
-  },
-  {
-   "title": "LDHS Marching Madness",
-   "startDate": "2027-01-25",
-   "startTime": "17:00",
-   "endTime": "19:00",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-01-25-ldhs-marching-madness"
-  },
-  {
-   "title": "LDHS - Nutriton Guest Speaker",
-   "startDate": "2027-01-25",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-01-25-ldhs-nutriton-guest-speaker"
-  },
-  {
    "title": "Lake Dallas boys soccer at Aubrey",
    "startDate": "2027-01-25",
    "tag": "Away",
@@ -2811,18 +2503,6 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "KFAA 29 or MavsTV+"
-  },
-  {
-   "title": "100th Day of Learning Celebrations",
-   "startDate": "2027-01-26",
-   "location": "Shady Shores Elementary",
-   "sourceURL": "https://sse.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:shady-shores-es"
-   ],
-   "audience": "local",
-   "id": "sch-shady-shores-es-2027-01-26-100th-day-of-learning-celebrations"
   },
   {
    "title": "Guyer girls basketball at Little Elm Lady Lobos",
@@ -2940,18 +2620,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/quilt-your-own-mug-rug/12620/"
   },
   {
-   "title": "Boosterthon Indoor Glow Run Day",
-   "startDate": "2027-01-27",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-01-27-boosterthon-indoor-glow-run-day"
-  },
-  {
    "id": "2027-01-27-mavs-at-raptors",
    "category": "mavs",
    "title": "Mavericks at Raptors",
@@ -3041,34 +2709,6 @@
    "tag": "Away",
    "sourceURL": "https://meangreensports.com/sports/mens-basketball/schedule",
    "startTime": "19:00"
-  },
-  {
-   "title": "LDE Leadership Assembly",
-   "startDate": "2027-01-29",
-   "startTime": "08:00",
-   "endTime": "08:30",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-01-29-lde-leadership-assembly"
-  },
-  {
-   "title": "Leadership Assembly",
-   "startDate": "2027-01-29",
-   "startTime": "14:45",
-   "endTime": "15:10",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-01-29-leadership-assembly"
   },
   {
    "title": "Guyer girls basketball vs. Hebron",
@@ -3250,32 +2890,6 @@
    "tv": "DAZN"
   },
   {
-   "title": "LDMS: RLA STAAR Interim",
-   "startDate": "2027-02-02",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-02-02-ldms-rla-staar-interim"
-  },
-  {
-   "title": "Choir Pre UIL Concer & Eval.",
-   "startDate": "2027-02-02",
-   "startTime": "17:00",
-   "endTime": "19:00",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-02-02-choir-pre-uil-concer-eval"
-  },
-  {
    "title": "Guyer girls basketball at Marcus Marcus",
    "startDate": "2027-02-02",
    "tag": "Away",
@@ -3403,20 +3017,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
-   "title": "LDMS Thespian Troupe: Wintery Mixer",
-   "startDate": "2027-02-04",
-   "startTime": "16:10",
-   "endTime": "17:15",
-   "location": "LDMS Theatre Room",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-02-04-ldms-thespian-troupe-wintery-mixer"
-  },
-  {
    "title": "Lake Dallas boys soccer at Farmersville Farmers",
    "startDate": "2027-02-04",
    "tag": "Away",
@@ -3465,20 +3065,6 @@
    "tag": "Away",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
-   "title": "LDE Parent Cafe",
-   "startDate": "2027-02-05",
-   "startTime": "09:00",
-   "endTime": "10:00",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-02-05-lde-parent-cafe"
   },
   {
    "title": "Guyer girls basketball vs. Flower Mound Flower",
@@ -3594,48 +3180,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/my-little-valentine-family-dance/12623/"
   },
   {
-   "title": "Band UIL Solo & Ensemble (Hold for Approval)",
-   "startDate": "2027-02-06",
-   "startTime": "08:00",
-   "endTime": "16:00",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-02-06-band-uil-solo-ensemble-hold-for-approval"
-  },
-  {
-   "title": "Falcon Family Day (Registration Event)",
-   "startDate": "2027-02-06",
-   "startTime": "08:00",
-   "endTime": "12:00",
-   "location": "Lake Dallas High School & LDHS CTE Building",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-02-06-falcon-family-day-registration-event"
-  },
-  {
-   "title": "Falcon Family Day (Registration Event)",
-   "startDate": "2027-02-06",
-   "startTime": "08:00",
-   "endTime": "12:00",
-   "location": "Lake Dallas High School & LDHS CTE Building",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-02-06-falcon-family-day-registration-event"
-  },
-  {
    "id": "2027-02-06-horns-bb-at-florida",
    "category": "horns-bb",
    "title": "Texas at Florida",
@@ -3747,32 +3291,6 @@
    "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-boys-soccer-at-ponder"
   },
   {
-   "title": "LDMS: Math STAAR Interim",
-   "startDate": "2027-02-09",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-02-09-ldms-math-staar-interim"
-  },
-  {
-   "title": "2nd Grade Open House/Dance",
-   "startDate": "2027-02-09",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-02-09-2nd-grade-open-house-dance"
-  },
-  {
    "id": "2027-02-09-horns-bb-vs-alabama",
    "category": "horns-bb",
    "title": "Texas vs. Alabama",
@@ -3796,20 +3314,6 @@
    ],
    "audience": "local",
    "id": "sch-lake-dallas-hs-2027-02-09-lake-dallas-boys-basketball-vs-aubrey"
-  },
-  {
-   "title": "LDISD Percussion Concert",
-   "startDate": "2027-02-09",
-   "startTime": "18:30",
-   "endTime": "19:30",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-02-09-ldisd-percussion-concert"
   },
   {
    "title": "Guyer boys basketball vs. Wakeland",
@@ -3896,34 +3400,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/galentines-2027-ruby-nights-%26-disco-lights/12594/"
   },
   {
-   "title": "LDMS In the Spotlight: Theatre Showcase & Theatrical Design Gallery Walk",
-   "startDate": "2027-02-11",
-   "startTime": "18:00",
-   "endTime": "19:30",
-   "location": "Lake Dallas Middle School, Cafeteria (300) - 325 E. Hundley Drive, Lake Dallas",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-02-11-ldms-in-the-spotlight-theatre-showcase-theatrical-"
-  },
-  {
-   "title": "LDE 1st Grade FLIGHT Demo & Open House",
-   "startDate": "2027-02-11",
-   "startTime": "18:30",
-   "endTime": "19:30",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-02-11-lde-1st-grade-flight-demo-open-house"
-  },
-  {
    "id": "2027-02-11-meangreen-bb-at-uab",
    "category": "meangreen-bb",
    "title": "Mean Green at UAB",
@@ -3965,18 +3441,6 @@
    "tag": "Away",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
-  },
-  {
-   "title": "Shady Shores Elementary School's Valentine Party Day",
-   "startDate": "2027-02-12",
-   "location": "Shady Shores Elementary",
-   "sourceURL": "https://sse.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:shady-shores-es"
-   ],
-   "audience": "local",
-   "id": "sch-shady-shores-es-2027-02-12-shady-shores-elementary-school-s-valentine-party-"
   },
   {
    "title": "Guyer boys basketball at Braswell",
@@ -4097,54 +3561,6 @@
    "tag": "Home",
    "tv": "NBA TV",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
-   "title": "No School (226 Work Day)",
-   "startDate": "2027-02-15",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-02-15-no-school-226-work-day"
-  },
-  {
-   "title": "School Closed",
-   "startDate": "2027-02-15",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-02-15-school-closed"
-  },
-  {
-   "title": "No School",
-   "startDate": "2027-02-15",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-02-15-no-school"
-  },
-  {
-   "title": "LDE Student Holiday/No School",
-   "startDate": "2027-02-15",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-02-15-lde-student-holiday-no-school"
   },
   {
    "id": "2027-02-15-mavs-vs-76ers",
@@ -4382,20 +3798,6 @@
    "startTime": "13:00"
   },
   {
-   "title": "LDHS Marching Madness",
-   "startDate": "2027-02-22",
-   "startTime": "17:00",
-   "endTime": "19:00",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-02-22-ldhs-marching-madness"
-  },
-  {
    "title": "Lake Dallas boys soccer vs. Aubrey",
    "startDate": "2027-02-22",
    "tag": "Home",
@@ -4424,30 +3826,32 @@
    "id": "sch-lake-dallas-hs-2027-02-22-lake-dallas-girls-soccer-at-aubrey"
   },
   {
-   "title": "Track @- Krum",
+   "title": "Guyer girls soccer at Braswell",
    "startDate": "2027-02-23",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Braswell HS",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "19:00",
    "tags": [
-    "school:lake-dallas-ms"
+    "school:guyer-hs"
    ],
    "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-02-23-track-krum"
+   "id": "sch-guyer-hs-2027-02-23-guyer-girls-soccer-at-braswell"
   },
   {
-   "title": "Band Chamber Concert",
+   "title": "Guyer boys soccer vs. Braswell",
    "startDate": "2027-02-23",
-   "startTime": "18:30",
-   "endTime": "19:30",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Guyer High (Football/Track)",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "19:30",
    "tags": [
-    "school:lake-dallas-hs"
+    "school:guyer-hs"
    ],
    "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-02-23-band-chamber-concert"
+   "id": "sch-guyer-hs-2027-02-23-guyer-boys-soccer-vs-braswell"
   },
   {
    "id": "2027-02-24-horns-bb-at-mississippi-state",
@@ -4470,20 +3874,6 @@
    "startTime": "18:00"
   },
   {
-   "title": "LDE PTA Apex Fun Run",
-   "startDate": "2027-02-25",
-   "startTime": "08:00",
-   "endTime": "15:30",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-02-25-lde-pta-apex-fun-run"
-  },
-  {
    "id": "2027-02-25-mavs-at-warriors",
    "category": "mavs",
    "title": "Mavericks at Warriors",
@@ -4493,20 +3883,6 @@
    "tag": "Away",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
-   "title": "LDE Leadership Assembly",
-   "startDate": "2027-02-26",
-   "startTime": "08:00",
-   "endTime": "08:30",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-02-26-lde-leadership-assembly"
   },
   {
    "id": "2027-02-26-spurs-vs-grizzlies-austin",
@@ -4629,32 +4005,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Track @ Sanger",
-   "startDate": "2027-03-02",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-03-02-track-sanger"
-  },
-  {
-   "title": "Multi Cultural Night",
-   "startDate": "2027-03-02",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-03-02-multi-cultural-night"
-  },
-  {
    "id": "2027-03-02-horns-bb-vs-missouri",
    "category": "horns-bb",
    "title": "Texas vs. Missouri",
@@ -4684,19 +4034,6 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "KFAA 29 or MavsTV+"
-  },
-  {
-   "title": "Band UIL Concert & Sightreading Eval. @ Krum",
-   "startDate": "2027-03-03",
-   "endDate": "2027-03-04",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-03-03-band-uil-concert-sightreading-eval-krum"
   },
   {
    "id": "2027-03-03-austinfc-vs-colorado-rapids",
@@ -4764,20 +4101,6 @@
    "featured": true
   },
   {
-   "title": "LDHS Choir Pre-UIL Concert",
-   "startDate": "2027-03-04",
-   "startTime": "19:00",
-   "endTime": "20:00",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-03-04-ldhs-choir-pre-uil-concert"
-  },
-  {
    "id": "2027-03-04-mavs-vs-knicks",
    "category": "mavs",
    "title": "Mavericks vs. Knicks",
@@ -4787,46 +4110,6 @@
    "tag": "Home",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
-  },
-  {
-   "title": "Spring Prepaid Pictures (tentative)",
-   "startDate": "2027-03-05",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-03-05-spring-prepaid-pictures-tentative"
-  },
-  {
-   "title": "LDE Parent Cafe",
-   "startDate": "2027-03-05",
-   "startTime": "09:00",
-   "endTime": "10:00",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-03-05-lde-parent-cafe"
-  },
-  {
-   "title": "Leadership Assembly (Habit 6)",
-   "startDate": "2027-03-05",
-   "startTime": "14:45",
-   "endTime": "15:10",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-03-05-leadership-assembly-habit-6"
   },
   {
    "id": "2027-03-05-spurs-at-rockets",
@@ -4849,20 +4132,6 @@
    "tag": "Home",
    "tv": "ESPN",
    "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
-   "title": "LDMS PTA's Spring Dance",
-   "startDate": "2027-03-06",
-   "startTime": "18:00",
-   "endTime": "21:00",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-03-06-ldms-pta-s-spring-dance"
   },
   {
    "id": "2027-03-06-horns-bb-at-texas-a-m",
@@ -4972,32 +4241,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Track @ Home",
-   "startDate": "2027-03-09",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-03-09-track-home"
-  },
-  {
-   "title": "1st Grade Open House/Athletic Expo",
-   "startDate": "2027-03-09",
-   "startTime": "18:00",
-   "endTime": "19:00",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-03-09-1st-grade-open-house-athletic-expo"
-  },
-  {
    "id": "2027-03-09-spurs-vs-wizards",
    "category": "spurs",
    "title": "Spurs vs. Wizards",
@@ -5031,20 +4274,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "LDE 3rd Grade STEM Showcase & Open House",
-   "startDate": "2027-03-11",
-   "startTime": "18:30",
-   "endTime": "19:30",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-03-11-lde-3rd-grade-stem-showcase-open-house"
-  },
-  {
    "id": "2027-03-11-spurs-vs-76ers",
    "category": "spurs",
    "title": "Spurs vs. 76ers",
@@ -5054,20 +4283,6 @@
    "tag": "Home",
    "tv": "Prime Video",
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
-  },
-  {
-   "title": "LDHS Band Pre UIL Concert",
-   "startDate": "2027-03-11",
-   "startTime": "19:00",
-   "endTime": "20:00",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-03-11-ldhs-band-pre-uil-concert"
   },
   {
    "id": "2027-03-11-mavs-vs-wizards",
@@ -5157,45 +4372,6 @@
    "tag": "Away",
    "tv": "ABC",
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
-  },
-  {
-   "title": "District Closed - Spring Break",
-   "startDate": "2027-03-15",
-   "endDate": "2027-03-19",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-03-15-district-closed-spring-break"
-  },
-  {
-   "title": "Spring Break",
-   "startDate": "2027-03-15",
-   "endDate": "2027-03-19",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-03-15-spring-break"
-  },
-  {
-   "title": "LDE Student Holiday/No School",
-   "startDate": "2027-03-15",
-   "endDate": "2027-03-19",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-03-15-lde-student-holiday-no-school"
   },
   {
    "id": "2027-03-15-mavs-vs-hawks",
@@ -5353,18 +4529,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
-   "title": "Beginning of 4th 9 Weeks",
-   "startDate": "2027-03-22",
-   "location": "Corinth Elementary",
-   "sourceURL": "https://ce.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "id": "sch-corinth-es-2027-03-22-beginning-of-4th-9-weeks"
-  },
-  {
    "id": "2027-03-22-rockets-at-cavaliers",
    "category": "rockets",
    "title": "Rockets at Cavaliers",
@@ -5385,88 +4549,6 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "KFAA 29 or MavsTV+"
-  },
-  {
-   "title": "Track @ Aubrey",
-   "startDate": "2027-03-23",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-03-23-track-aubrey"
-  },
-  {
-   "title": "Shady Shores Elementary School's PTA Hosting Muffins with Moms & Special Guests",
-   "startDate": "2027-03-23",
-   "startTime": "07:30",
-   "endTime": "08:15",
-   "location": "Shady Shores Elementary",
-   "sourceURL": "https://sse.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:shady-shores-es"
-   ],
-   "audience": "local",
-   "id": "sch-shady-shores-es-2027-03-23-shady-shores-elementary-school-s-pta-hosting-muff"
-  },
-  {
-   "title": "LDHS Marching Madness",
-   "startDate": "2027-03-23",
-   "startTime": "17:00",
-   "endTime": "19:00",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-03-23-ldhs-marching-madness"
-  },
-  {
-   "title": "Band MArching Madness (8th Gr. )@ LDHS",
-   "startDate": "2027-03-23",
-   "startTime": "17:00",
-   "endTime": "19:00",
-   "location": "Lake Dallas Middle School",
-   "sourceURL": "https://ldms.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-ms"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-ms-2027-03-23-band-marching-madness-8th-gr-ldhs"
-  },
-  {
-   "title": "LDE PTA Muffins with Moms & Special Guests",
-   "startDate": "2027-03-24",
-   "startTime": "07:30",
-   "endTime": "08:00",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-03-24-lde-pta-muffins-with-moms-special-guests"
-  },
-  {
-   "title": "LDE Kindergarten Field Trip",
-   "startDate": "2027-03-24",
-   "startTime": "09:00",
-   "endTime": "14:00",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2027-03-24-lde-kindergarten-field-trip"
   },
   {
    "id": "2027-03-24-spurs-at-celtics",
@@ -6706,93 +5788,29 @@
  ],
  "notices": [
   {
-   "id": "corinth-road-corinth-2026-holiday-closures-2026-12-24",
+   "id": "corinth-road-corinth-2026-holiday-closures-2026-12-25",
    "kind": "road",
-   "title": "Street closure Thu Dec 24: CORINTH 2026 HOLIDAY CLOSURES",
-   "detail": "Thu Dec 24: Holiday Closure City offices will be closed on Thursday, December 24, and Friday, December 25, 2026, for the Christmas Holiday.",
+   "title": "Street closure Fri Dec 25: CORINTH 2026 HOLIDAY CLOSURES",
+   "detail": "Fri Dec 25: Holiday Closure City offices will be closed on Thursday, December 24, and Friday, December 25, 2026, for the Christmas Holiday.",
    "level": "info",
    "url": "https://www.corinthtx.gov/CivicAlerts.aspx?aid=28",
    "source": "City of Corinth",
-   "until": "2026-12-24",
-   "asOf": "2026-12-24",
+   "until": "2026-12-25",
+   "asOf": "2026-12-25",
    "collector": "civic"
   },
   {
-   "id": "corinth-school-denton-isd-planned-2026-12-24",
+   "id": "corinth-school-denton-isd-planned-2026-12-25",
    "kind": "school",
-   "title": "No school Dec 24 (Denton ISD)",
-   "detail": "Denton ISD calendar: no school Dec 24. (Winter Break)",
+   "title": "No school Dec 25 (Denton ISD)",
+   "detail": "Denton ISD calendar: no school Dec 25. (Winter Break)",
    "level": "info",
    "url": "https://guyerhs.dentonisd.org/",
    "source": "Denton ISD",
-   "asOf": "2026-12-24",
-   "until": "2026-12-24",
-   "tags": [
-    "district:denton-isd"
-   ],
-   "audience": "local",
-   "collector": "schools_trash"
-  },
-  {
-   "id": "corinth-school-corinth-es-planned-2026-12-24",
-   "kind": "school",
-   "title": "No school Dec 24 to 25 (Corinth ES)",
-   "detail": "Corinth ES calendar: no school Dec 24 to 25. (Winter Break)",
-   "level": "info",
-   "url": "https://ce.ldisd.net/",
-   "source": "Corinth ES campus calendar",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-25",
    "until": "2026-12-25",
    "tags": [
-    "school:corinth-es"
-   ],
-   "audience": "local",
-   "collector": "schools_trash"
-  },
-  {
-   "id": "corinth-school-lake-dallas-es-planned-2026-12-24",
-   "kind": "school",
-   "title": "No school Dec 24 to Jan 4 (Lake Dallas ES)",
-   "detail": "Lake Dallas ES calendar: no school Dec 24 to Jan 4. (LDE Student Holiday/No School)",
-   "level": "info",
-   "url": "https://lde.ldisd.net/",
-   "source": "Lake Dallas ES campus calendar",
-   "asOf": "2026-12-24",
-   "until": "2027-01-04",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "collector": "schools_trash"
-  },
-  {
-   "id": "corinth-school-lake-dallas-hs-planned-2026-12-24",
-   "kind": "school",
-   "title": "No school Dec 24 to Jan 1 (Lake Dallas HS)",
-   "detail": "Lake Dallas HS calendar: no school Dec 24 to Jan 1. (District Closed - Winter Break)",
-   "level": "info",
-   "url": "https://ldhs.ldisd.net/",
-   "source": "Lake Dallas HS campus calendar",
-   "asOf": "2026-12-24",
-   "until": "2027-01-01",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "collector": "schools_trash"
-  },
-  {
-   "id": "corinth-school-lake-dallas-ms-planned-2026-12-24",
-   "kind": "school",
-   "title": "No school Dec 24 to Jan 4 (Lake Dallas MS)",
-   "detail": "Lake Dallas MS calendar: no school Dec 24 to Jan 4. (Winter Break)",
-   "level": "info",
-   "url": "https://ldms.ldisd.net/",
-   "source": "Lake Dallas MS campus calendar",
-   "asOf": "2026-12-24",
-   "until": "2027-01-04",
-   "tags": [
-    "school:lake-dallas-ms"
+    "district:denton-isd"
    ],
    "audience": "local",
    "collector": "schools_trash"
@@ -6805,7 +5823,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-25",
    "collector": "utilities"
   },
   {
@@ -6816,7 +5834,7 @@
    "level": "warn",
    "url": "https://www.corinthtx.gov/3233/Fireworks",
    "source": "City of Corinth",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-25",
    "until": "2027-01-01",
    "collector": "utilities"
   }
