@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -802,51 +802,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/christmas-eve-3-course-dinner/12646/"
   },
   {
-   "title": "Winter Break",
-   "startDate": "2026-12-27",
-   "location": "All campuses",
-   "sourceURL": "https://guyerhs.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "district:denton-isd"
-   ],
-   "audience": "local",
-   "id": "sch-denton-isd-2026-12-27-winter-break"
-  },
-  {
-   "id": "2026-12-27-rockets-vs-thunder",
-   "category": "rockets",
-   "title": "Rockets vs. Thunder",
-   "startDate": "2026-12-27",
-   "startTime": "14:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
-   "id": "2026-12-27-spurs-vs-hawks",
-   "category": "spurs",
-   "title": "Spurs vs. Hawks",
-   "startDate": "2026-12-27",
-   "startTime": "18:00",
-   "location": "Frost Bank Center, San Antonio",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
-  },
-  {
-   "id": "2026-12-27-cowboys-vs-jaguars",
-   "category": "cowboys",
-   "title": "Cowboys vs. Jaguars",
-   "startDate": "2026-12-27",
-   "location": "AT&T Stadium, Arlington",
-   "tag": "Home",
-   "sourceURL": "https://www.dallascowboys.com/schedule/",
-   "startTime": "19:20",
-   "tv": "NBC"
-  },
-  {
    "title": "District Closed - Winter Break",
    "startDate": "2026-12-28",
    "endDate": "2027-01-01",
@@ -884,6 +839,18 @@
    ],
    "audience": "local",
    "id": "sch-lake-dallas-es-2026-12-28-lde-student-holiday-no-school"
+  },
+  {
+   "title": "Winter Break",
+   "startDate": "2026-12-28",
+   "location": "All campuses",
+   "sourceURL": "https://guyerhs.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "district:denton-isd"
+   ],
+   "audience": "local",
+   "id": "sch-denton-isd-2026-12-28-winter-break"
   },
   {
    "title": "Guyer girls basketball at Sandra Meadows Classic",
@@ -1175,17 +1142,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-01-01-rockets-vs-mavericks",
-   "category": "rockets",
-   "title": "Rockets vs. Mavericks",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-01-01-mavs-at-rockets",
    "category": "mavs",
    "title": "Mavericks at Rockets",
@@ -1195,6 +1151,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "KFAA 29 or MavsTV+"
+  },
+  {
+   "id": "2027-01-01-rockets-vs-mavericks",
+   "category": "rockets",
+   "title": "Rockets vs. Mavericks",
+   "startDate": "2027-01-01",
+   "startTime": "19:30",
+   "location": "Toyota Center, Houston",
+   "tag": "Home",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-01-02-start-2027-with-intention-vision-boards-wheel-of-life",
@@ -1909,6 +1876,20 @@
    "location": "The DIME Store, 118 E. McKinney St., Denton",
    "description": "Join us as we learn to work with a sewing machine! We'll walk through the ins and outs of setting up your sewing machine and sewing basic seams. As we learn, we’ll create three stitch samples together. Students will l…",
    "sourceURL": "https://www.discoverdenton.com/event/crash-course-in-sewing-1-0/12610/"
+  },
+  {
+   "title": "McDonald's Spirit Night",
+   "startDate": "2027-01-13",
+   "startTime": "16:00",
+   "endTime": "19:00",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2027-01-13-mcdonald-s-spirit-night"
   },
   {
    "id": "2027-01-13-rockets-at-thunder",
@@ -2879,6 +2860,18 @@
    "id": "sch-corinth-es-2027-01-27-boosterthon-indoor-glow-run-day"
   },
   {
+   "title": "100th Day of School",
+   "startDate": "2027-01-27",
+   "location": "Nelson Elementary",
+   "sourceURL": "https://nelsones.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:nelson-es"
+   ],
+   "audience": "local",
+   "id": "sch-nelson-es-2027-01-27-100th-day-of-school"
+  },
+  {
    "id": "2027-01-27-mavs-at-raptors",
    "category": "mavs",
    "title": "Mavericks at Raptors",
@@ -3116,17 +3109,6 @@
    "startTime": "15:00"
   },
   {
-   "id": "2027-01-31-rockets-at-mavericks",
-   "category": "rockets",
-   "title": "Rockets at Mavericks",
-   "startDate": "2027-01-31",
-   "startTime": "19:30",
-   "location": "Dallas",
-   "tag": "Away",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
    "id": "2027-01-31-mavs-vs-rockets",
    "category": "mavs",
    "title": "Mavericks vs. Rockets",
@@ -3136,6 +3118,17 @@
    "tag": "Home",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-01-31-rockets-at-mavericks",
+   "category": "rockets",
+   "title": "Rockets at Mavericks",
+   "startDate": "2027-01-31",
+   "startTime": "19:30",
+   "location": "Dallas",
+   "tag": "Away",
+   "tv": "NBC",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
    "title": "Lake Dallas girls soccer vs. Pilot Point",
@@ -3618,20 +3611,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Lake Dallas girls golf at 47th Annual Buffet",
-   "startDate": "2027-02-08",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Oakmont Country Club",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "08:00",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-girls-golf-at-47th-annual-buffet"
-  },
-  {
    "title": "Lake Dallas boys golf at Ryan 47th Bi-Annual",
    "startDate": "2027-02-08",
    "tag": "Away",
@@ -3644,6 +3623,20 @@
    ],
    "audience": "local",
    "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-boys-golf-at-ryan-47th-bi-annual"
+  },
+  {
+   "title": "Lake Dallas girls golf at 47th Annual Buffet",
+   "startDate": "2027-02-08",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Oakmont Country Club",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-girls-golf-at-47th-annual-buffet"
   },
   {
    "title": "Lake Dallas girls soccer at Ponder",
@@ -4074,6 +4067,18 @@
    "id": "sch-lake-dallas-es-2027-02-15-lde-student-holiday-no-school"
   },
   {
+   "title": "District Holiday - No Classes",
+   "startDate": "2027-02-15",
+   "location": "All campuses",
+   "sourceURL": "https://guyerhs.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "district:denton-isd"
+   ],
+   "audience": "local",
+   "id": "sch-denton-isd-2027-02-15-district-holiday-no-classes"
+  },
+  {
    "id": "2027-02-15-mavs-vs-76ers",
    "category": "mavs",
    "title": "Mavericks vs. 76ers",
@@ -4478,6 +4483,20 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "title": "Lake Dallas boys golf at Dwain Bean Invitational",
+   "startDate": "2027-02-26",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Robson Ranch",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-26-lake-dallas-boys-golf-at-dwain-bean-invitational"
+  },
+  {
    "title": "LDE Leadership Assembly",
    "startDate": "2027-02-26",
    "startTime": "08:00",
@@ -4492,6 +4511,20 @@
    "id": "sch-lake-dallas-es-2027-02-26-lde-leadership-assembly"
   },
   {
+   "title": "Guyer girls soccer at Lewisville LHS",
+   "startDate": "2027-02-26",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Lewisville High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2027-02-26-guyer-girls-soccer-at-lewisville-lhs"
+  },
+  {
    "id": "2027-02-26-spurs-vs-grizzlies-austin",
    "category": "spurs",
    "title": "Spurs vs. Grizzlies (Austin)",
@@ -4501,6 +4534,20 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
    "tv": "DAZN"
+  },
+  {
+   "title": "Guyer boys soccer vs. Lewisville LHS",
+   "startDate": "2027-02-26",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Guyer High (Football/Track)",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "19:30",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2027-02-26-guyer-boys-soccer-vs-lewisville-lhs"
   },
   {
    "id": "2027-02-26-rockets-vs-hornets",
@@ -5258,17 +5305,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-19-rockets-at-pelicans",
-   "category": "rockets",
-   "title": "Rockets at Pelicans",
-   "startDate": "2027-03-19",
-   "startTime": "19:00",
-   "location": "New Orleans",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-03-19-mavs-at-spurs",
    "category": "mavs",
    "title": "Mavericks at Spurs",
@@ -5278,6 +5314,17 @@
    "tag": "Away",
    "tv": "NBA TV",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-03-19-rockets-at-pelicans",
+   "category": "rockets",
+   "title": "Rockets at Pelicans",
+   "startDate": "2027-03-19",
+   "startTime": "19:00",
+   "location": "New Orleans",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-03-20-egg-streme-easter-hunt",
@@ -6311,17 +6358,6 @@
    "tv": "DAZN"
   },
   {
-   "id": "2027-04-11-rockets-at-timberwolves",
-   "category": "rockets",
-   "title": "Rockets at Timberwolves",
-   "startDate": "2027-04-11",
-   "startTime": "19:30",
-   "location": "Minneapolis",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-04-11-mavs-vs-grizzlies",
    "category": "mavs",
    "title": "Mavericks vs. Grizzlies",
@@ -6331,6 +6367,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "KFAA 29 or MavsTV+"
+  },
+  {
+   "id": "2027-04-11-rockets-at-timberwolves",
+   "category": "rockets",
+   "title": "Rockets at Timberwolves",
+   "startDate": "2027-04-11",
+   "startTime": "19:30",
+   "location": "Minneapolis",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-04-13-rangers-at-reds",
@@ -6789,8 +6836,24 @@
    "url": "https://www.corinthtx.gov/CivicAlerts.aspx?aid=28",
    "source": "City of Corinth",
    "until": "2027-01-01",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "collector": "civic"
+  },
+  {
+   "id": "corinth-school-denton-isd-planned-2026-12-28",
+   "kind": "school",
+   "title": "No school Dec 28 (Denton ISD)",
+   "detail": "Denton ISD calendar: no school Dec 28. (Winter Break)",
+   "level": "info",
+   "url": "https://guyerhs.dentonisd.org/",
+   "source": "Denton ISD",
+   "asOf": "2026-12-28",
+   "until": "2026-12-28",
+   "tags": [
+    "district:denton-isd"
+   ],
+   "audience": "local",
+   "collector": "schools_trash"
   },
   {
    "id": "corinth-school-lake-dallas-es-planned-2026-12-28",
@@ -6800,7 +6863,7 @@
    "level": "info",
    "url": "https://lde.ldisd.net/",
    "source": "Lake Dallas ES campus calendar",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-es"
@@ -6816,7 +6879,7 @@
    "level": "info",
    "url": "https://ldhs.ldisd.net/",
    "source": "Lake Dallas HS campus calendar",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-01-01",
    "tags": [
     "school:lake-dallas-hs"
@@ -6832,7 +6895,7 @@
    "level": "info",
    "url": "https://ldms.ldisd.net/",
    "source": "Lake Dallas MS campus calendar",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-ms"
@@ -6848,7 +6911,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "collector": "utilities"
   },
   {
@@ -6859,7 +6922,7 @@
    "level": "warn",
    "url": "https://www.corinthtx.gov/3233/Fireworks",
    "source": "City of Corinth",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-01-01",
    "collector": "utilities"
   }
