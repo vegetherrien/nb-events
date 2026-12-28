@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "timeZone": "America/Chicago",
  "title": "Boerne Event Calendar",
  "city": {
@@ -2167,40 +2167,6 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-car-club-takeover?instance_id=20261227120000"
   },
   {
-   "id": "2026-12-27-rockets-vs-thunder",
-   "category": "rockets",
-   "title": "Rockets vs. Thunder",
-   "startDate": "2026-12-27",
-   "startTime": "14:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
-   "id": "2026-12-27-spurs-vs-hawks",
-   "category": "spurs",
-   "title": "Spurs vs. Hawks",
-   "startDate": "2026-12-27",
-   "startTime": "18:00",
-   "location": "Frost Bank Center, San Antonio",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/",
-   "tv": "DAZN"
-  },
-  {
-   "id": "2026-12-27-cowboys-vs-jaguars",
-   "category": "cowboys",
-   "title": "Cowboys vs. Jaguars",
-   "startDate": "2026-12-27",
-   "location": "AT&T Stadium, Arlington",
-   "tag": "Home",
-   "sourceURL": "https://www.dallascowboys.com/schedule/",
-   "startTime": "19:20",
-   "tv": "NBC",
-   "description": "Sunday Night Football."
-  },
-  {
    "title": "Boerne boys soccer at Alamo Heights Bruce Fink…",
    "startDate": "2026-12-28",
    "tag": "Away",
@@ -2264,6 +2230,17 @@
    ],
    "audience": "local",
    "id": "sch-champion-hs-2026-12-28-champion-boys-basketball-vs-boerne-isd-holiday-tourna"
+  },
+  {
+   "id": "2026-12-28-holiday-open-gym-at-the-little-gym-of-boerne",
+   "category": "holiday",
+   "title": "Holiday Open Gym at The Little Gym of Boerne",
+   "startDate": "2026-12-28",
+   "startTime": "09:30",
+   "endTime": "12:30",
+   "location": "The Little Gym of Boerne, 1433 S Main St",
+   "description": "Keep the holiday fun going with extra opportunities for little ones to jump, climb, play, and burn off some seasonal energy at The Little Gym of Boerne. Holiday Open Gym sessions are scheduled for December 28, 29, and…",
+   "sourceURL": "https://theboernelife.com/events/holiday-open-gym-at-the-little-gym-of-boerne/2026-12-28/"
   },
   {
    "id": "2026-12-28-winter-break-social-club-no-sew-blankets",
@@ -2594,17 +2571,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-01-01-rockets-vs-mavericks",
-   "category": "rockets",
-   "title": "Rockets vs. Mavericks",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-01-01-mavs-at-rockets",
    "category": "mavs",
    "title": "Mavericks at Rockets",
@@ -2614,6 +2580,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-01-01-rockets-vs-mavericks",
+   "category": "rockets",
+   "title": "Rockets vs. Mavericks",
+   "startDate": "2027-01-01",
+   "startTime": "19:30",
+   "location": "Toyota Center, Houston",
+   "tag": "Home",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "title": "Boerne girls soccer at Northside Isd Tournament",
@@ -4993,17 +4970,6 @@
    "startTime": "13:00"
   },
   {
-   "id": "2027-01-31-rockets-at-mavericks",
-   "category": "rockets",
-   "title": "Rockets at Mavericks",
-   "startDate": "2027-01-31",
-   "startTime": "19:30",
-   "location": "Dallas",
-   "tag": "Away",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
    "id": "2027-01-31-mavs-vs-rockets",
    "category": "mavs",
    "title": "Mavericks vs. Rockets",
@@ -5013,6 +4979,17 @@
    "tag": "Home",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-01-31-rockets-at-mavericks",
+   "category": "rockets",
+   "title": "Rockets at Mavericks",
+   "startDate": "2027-01-31",
+   "startTime": "19:30",
+   "location": "Dallas",
+   "tag": "Away",
+   "tv": "NBC",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
    "id": "2027-02-01-spurs-at-warriors",
@@ -6850,6 +6827,58 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "title": "Boerne girls softball at Dripping Springs Tournament",
+   "startDate": "2027-02-26",
+   "tag": "Away",
+   "category": "hs-baseball",
+   "location": "Dripping Springs High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-26-boerne-girls-softball-at-dripping-springs-tournament"
+  },
+  {
+   "title": "Boerne tennis at Neisd Invitational",
+   "startDate": "2027-02-26",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "BLOSSOM ATHLETIC COMPLEX",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-26-boerne-tennis-at-neisd-invitational"
+  },
+  {
+   "title": "Champion tennis at North East Isd Invitational",
+   "startDate": "2027-02-26",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "BLOSSOM ATHLETIC COMPLEX",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-26-champion-tennis-at-north-east-isd-invitational"
+  },
+  {
+   "title": "Champion golf at State Preview",
+   "startDate": "2027-02-26",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "LEGACY HILLS GOLF CLUB",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-26-champion-golf-at-state-preview"
+  },
+  {
    "title": "PTO Luncheon",
    "startDate": "2027-02-26",
    "location": "Boerne Middle School North",
@@ -6898,6 +6927,62 @@
    ],
    "audience": "local",
    "id": "sch-voss-ms-2027-02-26-choir-pre-uil-concert"
+  },
+  {
+   "title": "Boerne boys soccer at Mccollum",
+   "startDate": "2027-02-26",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "MCCOLLUM HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-26-boerne-boys-soccer-at-mccollum"
+  },
+  {
+   "title": "Boerne girls soccer vs. Mccollum",
+   "startDate": "2027-02-26",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Boerne ISD Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-26-boerne-girls-soccer-vs-mccollum"
+  },
+  {
+   "title": "Champion boys soccer at South San",
+   "startDate": "2027-02-26",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "SOUTH SAN HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-26-champion-boys-soccer-at-south-san"
+  },
+  {
+   "title": "Champion girls soccer vs. South San",
+   "startDate": "2027-02-26",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Champion High School Stadium",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-26-champion-girls-soccer-vs-south-san"
   },
   {
    "id": "2027-02-26-spurs-vs-grizzlies-austin",
@@ -7872,17 +7957,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-19-rockets-at-pelicans",
-   "category": "rockets",
-   "title": "Rockets at Pelicans",
-   "startDate": "2027-03-19",
-   "startTime": "19:00",
-   "location": "New Orleans",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-03-19-mavs-at-spurs",
    "category": "mavs",
    "title": "Mavericks at Spurs",
@@ -7892,6 +7966,17 @@
    "tag": "Away",
    "tv": "NBA TV",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-03-19-rockets-at-pelicans",
+   "category": "rockets",
+   "title": "Rockets at Pelicans",
+   "startDate": "2027-03-19",
+   "startTime": "19:00",
+   "location": "New Orleans",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "title": "TECA Color Guard Contest @ NISD Sport Gym",
@@ -8843,17 +8928,6 @@
    "tv": "DAZN"
   },
   {
-   "id": "2027-04-11-rockets-at-timberwolves",
-   "category": "rockets",
-   "title": "Rockets at Timberwolves",
-   "startDate": "2027-04-11",
-   "startTime": "19:30",
-   "location": "Minneapolis",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-04-11-mavs-vs-grizzlies",
    "category": "mavs",
    "title": "Mavericks vs. Grizzlies",
@@ -8863,6 +8937,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-04-11-rockets-at-timberwolves",
+   "category": "rockets",
+   "title": "Rockets at Timberwolves",
+   "startDate": "2027-04-11",
+   "startTime": "19:30",
+   "location": "Minneapolis",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-04-13-rangers-at-reds",
@@ -9341,6 +9426,18 @@
  ],
  "notices": [
   {
+   "id": "boerne-pet-50010419",
+   "kind": "pets",
+   "title": "Adoptable: Beetlejuice, Domestic Longhair/Havana Brown",
+   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "level": "info",
+   "url": "https://www.adoptapet.com/pet/50010419-boerne-texas-cat",
+   "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
+   "until": "2026-12-29",
+   "asOf": "2026-12-28",
+   "collector": "civic"
+  },
+  {
    "id": "boerne-pet-50029171",
    "kind": "pets",
    "title": "Adoptable: Russet, 5-month-old Domestic Shorthair",
@@ -9348,32 +9445,20 @@
    "level": "info",
    "url": "https://www.adoptapet.com/pet/50029171-boerne-texas-cat",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-28",
-   "asOf": "2026-12-27",
+   "until": "2026-12-29",
+   "asOf": "2026-12-28",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-50029850",
+   "id": "boerne-pet-50081266",
    "kind": "pets",
-   "title": "Adoptable: Cobbler, Terrier (Unknown Type, Medium)/Mixed…",
-   "detail": "Male dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Jewel, 5-month-old Domestic Shorthair",
+   "detail": "Female cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/50029850-boerne-texas-terrier-unknown-type-medium-mix",
+   "url": "https://www.adoptapet.com/pet/50081266-boerne-texas-cat",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-28",
-   "asOf": "2026-12-27",
-   "collector": "civic"
-  },
-  {
-   "id": "boerne-pet-50052657",
-   "kind": "pets",
-   "title": "Adoptable: Cookie, Chihuahua/Terrier (Unknown Type, Medium)",
-   "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
-   "level": "info",
-   "url": "https://www.adoptapet.com/pet/50052657-boerne-texas-chihuahua-mix",
-   "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-28",
-   "asOf": "2026-12-27",
+   "until": "2026-12-29",
+   "asOf": "2026-12-28",
    "collector": "civic"
   },
   {
@@ -9384,7 +9469,7 @@
    "level": "info",
    "url": "https://myboernenews.com/holiday-trash-and-recycling-schedule-for-boerne-wm-customers-2/",
    "source": "City of Boerne",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-01-04",
    "collector": "schools_trash"
   },
@@ -9396,7 +9481,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/1947/Water-Restrictions",
    "source": "City of Boerne (Boerne Utilities)",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -9420,7 +9505,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/FAQ.aspx?QID=66",
    "source": "City of Boerne",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-01-01",
    "collector": "utilities"
   }
