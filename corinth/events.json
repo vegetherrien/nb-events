@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -841,73 +841,6 @@
    "id": "sch-lake-dallas-es-2026-12-28-lde-student-holiday-no-school"
   },
   {
-   "title": "Winter Break",
-   "startDate": "2026-12-28",
-   "location": "All campuses",
-   "sourceURL": "https://guyerhs.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "district:denton-isd"
-   ],
-   "audience": "local",
-   "id": "sch-denton-isd-2026-12-28-winter-break"
-  },
-  {
-   "title": "Guyer girls basketball at Sandra Meadows Classic",
-   "startDate": "2026-12-28",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Sandra Meadows Classic",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-28-guyer-girls-basketball-at-sandra-meadows-classic"
-  },
-  {
-   "title": "Lake Dallas girls basketball at Frenship FHS",
-   "startDate": "2026-12-28",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Canyon High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "01:30",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-28-lake-dallas-girls-basketball-at-frenship-fhs"
-  },
-  {
-   "title": "Lake Dallas girls basketball at Frenship Memorial",
-   "startDate": "2026-12-28",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Canyon High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "18:00",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-28-lake-dallas-girls-basketball-at-frenship-memorial"
-  },
-  {
-   "title": "Guyer boys basketball at Prestonwood Christian…",
-   "startDate": "2026-12-28",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Chisholm Trail HS",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
-   "startTime": "22:00",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-28-guyer-boys-basketball-at-prestonwood-christian"
-  },
-  {
    "id": "2026-12-29-cash-only-tonys-denton",
    "category": "music",
    "title": "Cash Only Tonys - Denton",
@@ -915,6 +848,18 @@
    "location": "Rubber Gloves Rehearsal Studios, 411 E. Sycamore St., Denton",
    "description": "Get ready for an unforgettable night as Cash Only Tonys takes the stage at The Showroom at Rubber Gloves Rehearsal Studios in Denton, Texas! Known for their electrifying performances and unique sound, this alternative…",
    "sourceURL": "https://www.discoverdenton.com/event/cash-only-tonys-denton/12595/"
+  },
+  {
+   "title": "Winter Break",
+   "startDate": "2026-12-29",
+   "location": "All campuses",
+   "sourceURL": "https://guyerhs.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "district:denton-isd"
+   ],
+   "audience": "local",
+   "id": "sch-denton-isd-2026-12-29-winter-break"
   },
   {
    "title": "Guyer girls basketball at Sandra Meadows Classic",
@@ -928,6 +873,20 @@
    ],
    "audience": "local",
    "id": "sch-guyer-hs-2026-12-29-guyer-girls-basketball-at-sandra-meadows-classic"
+  },
+  {
+   "title": "Guyer boys basketball at LD Bell",
+   "startDate": "2026-12-29",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "Chisholm Trail HS",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "09:30",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2026-12-29-guyer-boys-basketball-at-ld-bell"
   },
   {
    "title": "Lake Dallas boys basketball at Fossil Ridge FRHS Panthers",
@@ -2167,6 +2126,15 @@
    "startTime": "15:00"
   },
   {
+   "id": "2027-01-18-mlk-jr-day-celebration",
+   "category": "holiday",
+   "title": "MLK Jr. Day Celebration",
+   "startDate": "2027-01-18",
+   "location": "MLK Jr. Rec Center, Park, and Playground, 1300 Wilson, Denton",
+   "description": "Honoring the legacy of Dr. Martin Luther King Jr., a prominent civil rights leader who advocated for nonviolent resistance against racial segregation. This day reminds us of his contributions to equality and justice, …",
+   "sourceURL": "https://www.discoverdenton.com/event/mlk-jr-day-celebration/12667/"
+  },
+  {
    "title": "District Closed - Holiday",
    "startDate": "2027-01-18",
    "location": "All campuses",
@@ -2925,6 +2893,18 @@
    "sourceURL": "https://www.discoverdenton.com/event/books-music-%26-more-lecture-series%3a-26-books-from-2026-with-dr-jean-greenlaw/12613/"
   },
   {
+   "title": "Fun Run: Glow Run",
+   "startDate": "2027-01-28",
+   "location": "Nelson Elementary",
+   "sourceURL": "https://nelsones.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:nelson-es"
+   ],
+   "audience": "local",
+   "id": "sch-nelson-es-2027-01-28-fun-run-glow-run"
+  },
+  {
    "title": "Lake Dallas boys soccer vs. Gainesville GHS",
    "startDate": "2027-01-28",
    "tag": "Home",
@@ -3387,6 +3367,15 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
   },
   {
+   "id": "2027-02-05-humans-predators-and-prey-communities-in-texas-and-nearby-pl",
+   "category": "fest",
+   "title": "Humans, Predators, and Prey Communities in Texas (and nearby places)",
+   "startDate": "2027-02-05",
+   "location": "University of North Texas (UNT), 1155 Union Circle, Denton",
+   "description": "https://class.unt.edu/humanities/leaph/events.html",
+   "sourceURL": "https://www.discoverdenton.com/event/humans-predators-and-prey-communities-in-texas-(and-nearby-places)/12657/"
+  },
+  {
    "title": "LDE Parent Cafe",
    "startDate": "2027-02-05",
    "startTime": "09:00",
@@ -3514,6 +3503,15 @@
    "sourceURL": "https://www.discoverdenton.com/event/my-little-valentine-family-dance/12623/"
   },
   {
+   "id": "2027-02-06-black-history-month-celebration",
+   "category": "arts",
+   "title": "Black History Month Celebration",
+   "startDate": "2027-02-06",
+   "location": "MLK Jr. Rec Center, Park, and Playground, 1300 Wilson, Denton",
+   "description": "Celebrate Cultural Diversity in Denton, Texas. The national theme is \"Standing on the Shoulders of Giants\". Celebrate historic and modern Black visionaries across civil rights, STEM, arts, and entrepreneurship. The ev…",
+   "sourceURL": "https://www.discoverdenton.com/event/black-history-month-celebration/12669/"
+  },
+  {
    "title": "Band UIL Solo & Ensemble (Hold for Approval)",
    "startDate": "2027-02-06",
    "startTime": "08:00",
@@ -3611,20 +3609,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Lake Dallas boys golf at Ryan 47th Bi-Annual",
-   "startDate": "2027-02-08",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Oakmont Country Club",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
-   "startTime": "08:00",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-boys-golf-at-ryan-47th-bi-annual"
-  },
-  {
    "title": "Lake Dallas girls golf at 47th Annual Buffet",
    "startDate": "2027-02-08",
    "tag": "Away",
@@ -3637,6 +3621,20 @@
    ],
    "audience": "local",
    "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-girls-golf-at-47th-annual-buffet"
+  },
+  {
+   "title": "Lake Dallas boys golf at Ryan 47th Bi-Annual",
+   "startDate": "2027-02-08",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Oakmont Country Club",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-02-08-lake-dallas-boys-golf-at-ryan-47th-bi-annual"
   },
   {
    "title": "Lake Dallas girls soccer at Ponder",
@@ -4302,6 +4300,15 @@
    "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
    "startTime": "19:30",
    "tv": "ESPN"
+  },
+  {
+   "id": "2027-02-21-the-composer-s-paintbrush-early-european-musical-imagery",
+   "category": "music",
+   "title": "The Composer's Paintbrush: Early European Musical Imagery",
+   "startDate": "2027-02-21",
+   "location": "First Presbyterian Church, 1114 University Drive, Denton",
+   "description": "Denton Bach Choir Concert presents \"The Composer's Paintbrush: Early European Musical Imagery\" directed by Matt Carlson on Sunday, February21, 2017, 4pm, First Presbyterian Church",
+   "sourceURL": "https://www.discoverdenton.com/event/the-composers-paintbrush%3a-early-european-musical-imagery/12596/"
   },
   {
    "id": "2027-02-21-meangreen-bb-at-florida-atlantic",
@@ -4978,6 +4985,18 @@
    "location": "The Rubber Room at Rubber Gloves Rehearsal Studios, The Rubber Room at Rubber Gloves Rehea",
    "description": "\"Get ready for an unforgettable night as Midrift takes the stage for \"\"Midrift - Denton\"\" at The Rubber Room at Rubber Gloves Rehearsal Studios! Nestled in the heart of Denton, Texas, this intimate venue is known for …",
    "sourceURL": "https://www.discoverdenton.com/event/midrift-denton/12549/"
+  },
+  {
+   "title": "Spring Break",
+   "startDate": "2027-03-08",
+   "location": "All campuses",
+   "sourceURL": "https://guyerhs.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "district:denton-isd"
+   ],
+   "audience": "local",
+   "id": "sch-denton-isd-2027-03-08-spring-break"
   },
   {
    "id": "2027-03-08-mavs-at-thunder",
@@ -5781,6 +5800,18 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "KFAA 29 or MavsTV+"
+  },
+  {
+   "title": "LDE Student Holiday/No School",
+   "startDate": "2027-03-29",
+   "location": "Lake Dallas Elementary",
+   "sourceURL": "https://lde.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-es"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-es-2027-03-29-lde-student-holiday-no-school"
   },
   {
    "id": "2027-03-29-mavs-at-bucks",
@@ -6836,19 +6867,19 @@
    "url": "https://www.corinthtx.gov/CivicAlerts.aspx?aid=28",
    "source": "City of Corinth",
    "until": "2027-01-01",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "collector": "civic"
   },
   {
-   "id": "corinth-school-denton-isd-planned-2026-12-28",
+   "id": "corinth-school-denton-isd-planned-2026-12-29",
    "kind": "school",
-   "title": "No school Dec 28 (Denton ISD)",
-   "detail": "Denton ISD calendar: no school Dec 28. (Winter Break)",
+   "title": "No school Dec 29 (Denton ISD)",
+   "detail": "Denton ISD calendar: no school Dec 29. (Winter Break)",
    "level": "info",
    "url": "https://guyerhs.dentonisd.org/",
    "source": "Denton ISD",
-   "asOf": "2026-12-28",
-   "until": "2026-12-28",
+   "asOf": "2026-12-29",
+   "until": "2026-12-29",
    "tags": [
     "district:denton-isd"
    ],
@@ -6856,14 +6887,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-es-planned-2026-12-28",
+   "id": "corinth-school-lake-dallas-es-planned-2026-12-29",
    "kind": "school",
-   "title": "No school Dec 28 to Jan 4 (Lake Dallas ES)",
-   "detail": "Lake Dallas ES calendar: no school Dec 28 to Jan 4. (LDE Student Holiday/No School)",
+   "title": "No school Dec 29 to Jan 4 (Lake Dallas ES)",
+   "detail": "Lake Dallas ES calendar: no school Dec 29 to Jan 4. (LDE Student Holiday/No School)",
    "level": "info",
    "url": "https://lde.ldisd.net/",
    "source": "Lake Dallas ES campus calendar",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-es"
@@ -6872,14 +6903,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-hs-planned-2026-12-28",
+   "id": "corinth-school-lake-dallas-hs-planned-2026-12-29",
    "kind": "school",
-   "title": "No school Dec 28 to Jan 1 (Lake Dallas HS)",
-   "detail": "Lake Dallas HS calendar: no school Dec 28 to Jan 1. (District Closed - Winter Break)",
+   "title": "No school Dec 29 to Jan 1 (Lake Dallas HS)",
+   "detail": "Lake Dallas HS calendar: no school Dec 29 to Jan 1. (District Closed - Winter Break)",
    "level": "info",
    "url": "https://ldhs.ldisd.net/",
    "source": "Lake Dallas HS campus calendar",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-01-01",
    "tags": [
     "school:lake-dallas-hs"
@@ -6888,14 +6919,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-ms-planned-2026-12-28",
+   "id": "corinth-school-lake-dallas-ms-planned-2026-12-29",
    "kind": "school",
-   "title": "No school Dec 28 to Jan 4 (Lake Dallas MS)",
-   "detail": "Lake Dallas MS calendar: no school Dec 28 to Jan 4. (Winter Break)",
+   "title": "No school Dec 29 to Jan 4 (Lake Dallas MS)",
+   "detail": "Lake Dallas MS calendar: no school Dec 29 to Jan 4. (Winter Break)",
    "level": "info",
    "url": "https://ldms.ldisd.net/",
    "source": "Lake Dallas MS campus calendar",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-ms"
@@ -6911,7 +6942,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "collector": "utilities"
   },
   {
@@ -6922,7 +6953,7 @@
    "level": "warn",
    "url": "https://www.corinthtx.gov/3233/Fireworks",
    "source": "City of Corinth",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-01-01",
    "collector": "utilities"
   }
