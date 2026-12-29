@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "timeZone": "America/Chicago",
  "title": "Boerne Event Calendar",
  "city": {
@@ -2167,71 +2167,6 @@
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/smoky-justice-car-club-takeover?instance_id=20261227120000"
   },
   {
-   "title": "Boerne boys soccer at Alamo Heights Bruce Fink…",
-   "startDate": "2026-12-28",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Alamo Heights Bruce Fink…",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-28-boerne-boys-soccer-at-alamo-heights-bruce-fink"
-  },
-  {
-   "title": "Boerne boys basketball vs. Boerne Isd Holiday Tournament",
-   "startDate": "2026-12-28",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Boerne High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-28-boerne-boys-basketball-vs-boerne-isd-holiday-tournament"
-  },
-  {
-   "title": "Boerne girls basketball vs. Boerne Isd Holiday Tournament",
-   "startDate": "2026-12-28",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Boerne High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-28-boerne-girls-basketball-vs-boerne-isd-holiday-tournamen"
-  },
-  {
-   "title": "Champion girls basketball vs. Boerne Isd Holiday Tournament",
-   "startDate": "2026-12-28",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Champion High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2026-12-28-champion-girls-basketball-vs-boerne-isd-holiday-tourn"
-  },
-  {
-   "title": "Champion boys basketball vs. Boerne Isd Holiday Tournament",
-   "startDate": "2026-12-28",
-   "tag": "Home",
-   "category": "hs-basketball",
-   "location": "Champion High School Gym",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2026-12-28-champion-boys-basketball-vs-boerne-isd-holiday-tourna"
-  },
-  {
    "id": "2026-12-28-holiday-open-gym-at-the-little-gym-of-boerne",
    "category": "holiday",
    "title": "Holiday Open Gym at The Little Gym of Boerne",
@@ -2317,6 +2252,17 @@
    ],
    "audience": "local",
    "id": "sch-champion-hs-2026-12-29-champion-girls-basketball-vs-boerne-isd-holiday-tourn"
+  },
+  {
+   "id": "2026-12-29-holiday-open-gym-at-the-little-gym-of-boerne",
+   "category": "holiday",
+   "title": "Holiday Open Gym at The Little Gym of Boerne",
+   "startDate": "2026-12-29",
+   "startTime": "09:30",
+   "endTime": "12:30",
+   "location": "The Little Gym of Boerne, 1433 S Main St",
+   "description": "Keep the holiday fun going with extra opportunities for little ones to jump, climb, play, and burn off some seasonal energy at The Little Gym of Boerne. Holiday Open Gym sessions are scheduled for December 28, 29, and…",
+   "sourceURL": "https://theboernelife.com/events/holiday-open-gym-at-the-little-gym-of-boerne/2026-12-29/"
   },
   {
    "id": "2026-12-29-horns-bb-vs-east-texas-a-m",
@@ -3613,6 +3559,16 @@
    "tv": "MavsTV+ or League Pass"
   },
   {
+   "id": "2027-01-15-the-last-night-of-ballyhoo",
+   "category": "arts",
+   "title": "The Last Night of Ballyhoo",
+   "startDate": "2027-01-15",
+   "endDate": "2027-01-24",
+   "location": "Boerne Community Theatre, 907 E Blanco Rd",
+   "description": "Several performances; pick a date and time on the ticket page.",
+   "sourceURL": "https://buy.ticketstothecity.com/venue.php?org_id=389"
+  },
+  {
    "title": "Champion girls soccer at Game 2 Dependent On W",
    "startDate": "2027-01-15",
    "tag": "Away",
@@ -4166,20 +4122,6 @@
    "tv": "Space City Home Network"
   },
   {
-   "title": "Boerne girls basketball at South San",
-   "startDate": "2027-01-22",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "South San Athletic Complex",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2027-01-22-boerne-girls-basketball-at-south-san"
-  },
-  {
    "title": "Boerne girls soccer at Harlandale",
    "startDate": "2027-01-22",
    "tag": "Away",
@@ -4194,18 +4136,18 @@
    "id": "sch-boerne-hs-2027-01-22-boerne-girls-soccer-at-harlandale"
   },
   {
-   "title": "Boerne boys basketball vs. South San",
+   "title": "Boerne girls basketball at South San",
    "startDate": "2027-01-22",
-   "tag": "Home",
+   "tag": "Away",
    "category": "hs-basketball",
-   "location": "Boerne High School Gym",
+   "location": "South San Athletic Complex",
    "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
    "startTime": "18:30",
    "tags": [
     "school:boerne-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-hs-2027-01-22-boerne-boys-basketball-vs-south-san"
+   "id": "sch-boerne-hs-2027-01-22-boerne-girls-basketball-at-south-san"
   },
   {
    "title": "Boerne boys soccer vs. Harlandale",
@@ -4220,6 +4162,20 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2027-01-22-boerne-boys-soccer-vs-harlandale"
+  },
+  {
+   "title": "Boerne boys basketball vs. South San",
+   "startDate": "2027-01-22",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Boerne High School Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-01-22-boerne-boys-basketball-vs-south-san"
   },
   {
    "title": "Champion girls soccer vs. John Jay",
@@ -4528,20 +4484,6 @@
    "id": "sch-boerne-hs-2027-01-26-boerne-girls-basketball-vs-mccollum"
   },
   {
-   "title": "Champion boys basketball at South San",
-   "startDate": "2027-01-26",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "SOUTH SAN HIGH SCHOOL",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:champion-hs"
-   ],
-   "audience": "local",
-   "id": "sch-champion-hs-2027-01-26-champion-boys-basketball-at-south-san"
-  },
-  {
    "title": "Champion boys soccer at Harlandale",
    "startDate": "2027-01-26",
    "tag": "Away",
@@ -4554,6 +4496,20 @@
    ],
    "audience": "local",
    "id": "sch-champion-hs-2027-01-26-champion-boys-soccer-at-harlandale"
+  },
+  {
+   "title": "Champion boys basketball at South San",
+   "startDate": "2027-01-26",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "SOUTH SAN HIGH SCHOOL",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-01-26-champion-boys-basketball-at-south-san"
   },
   {
    "title": "Champion girls basketball vs. South San",
@@ -4748,20 +4704,6 @@
    "sourceURL": "https://theboernelife.com/events/mardi-gras-masquerade-at-cibolo-ballroom/"
   },
   {
-   "title": "Boerne girls basketball at Alamo Heights",
-   "startDate": "2027-01-29",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "ALAMO HEIGHTS HIGH SCHOOL",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2027-01-29-boerne-girls-basketball-at-alamo-heights"
-  },
-  {
    "title": "Boerne boys soccer at South San",
    "startDate": "2027-01-29",
    "tag": "Away",
@@ -4776,18 +4718,18 @@
    "id": "sch-boerne-hs-2027-01-29-boerne-boys-soccer-at-south-san"
   },
   {
-   "title": "Boerne boys basketball vs. Alamo Heights",
+   "title": "Boerne girls basketball at Alamo Heights",
    "startDate": "2027-01-29",
-   "tag": "Home",
+   "tag": "Away",
    "category": "hs-basketball",
-   "location": "Boerne High School Gym",
+   "location": "ALAMO HEIGHTS HIGH SCHOOL",
    "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
    "startTime": "18:30",
    "tags": [
     "school:boerne-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-hs-2027-01-29-boerne-boys-basketball-vs-alamo-heights"
+   "id": "sch-boerne-hs-2027-01-29-boerne-girls-basketball-at-alamo-heights"
   },
   {
    "title": "Boerne girls soccer vs. South San",
@@ -4802,6 +4744,20 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2027-01-29-boerne-girls-soccer-vs-south-san"
+  },
+  {
+   "title": "Boerne boys basketball vs. Alamo Heights",
+   "startDate": "2027-01-29",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Boerne High School Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-01-29-boerne-boys-basketball-vs-alamo-heights"
   },
   {
    "title": "Champion girls basketball at Mcccollum",
@@ -5031,20 +4987,6 @@
    "id": "sch-boerne-ms-north-ms-2027-02-02-rising-6th-grade-parent-night-auditorium"
   },
   {
-   "title": "Boerne girls basketball at Champion",
-   "startDate": "2027-02-02",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Boerne Champion High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2027-02-02-boerne-girls-basketball-at-champion"
-  },
-  {
    "title": "Boerne girls soccer at Mccollum",
    "startDate": "2027-02-02",
    "tag": "Away",
@@ -5059,18 +5001,18 @@
    "id": "sch-boerne-hs-2027-02-02-boerne-girls-soccer-at-mccollum"
   },
   {
-   "title": "Boerne boys basketball vs. Champion",
+   "title": "Boerne girls basketball at Champion",
    "startDate": "2027-02-02",
-   "tag": "Home",
+   "tag": "Away",
    "category": "hs-basketball",
-   "location": "Boerne High School Gym",
+   "location": "Boerne Champion High School",
    "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
    "startTime": "18:30",
    "tags": [
     "school:boerne-hs"
    ],
    "audience": "local",
-   "id": "sch-boerne-hs-2027-02-02-boerne-boys-basketball-vs-champion"
+   "id": "sch-boerne-hs-2027-02-02-boerne-girls-basketball-at-champion"
   },
   {
    "title": "Boerne boys soccer vs. Mccollum",
@@ -5085,6 +5027,20 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2027-02-02-boerne-boys-soccer-vs-mccollum"
+  },
+  {
+   "title": "Boerne boys basketball vs. Champion",
+   "startDate": "2027-02-02",
+   "tag": "Home",
+   "category": "hs-basketball",
+   "location": "Boerne High School Gym",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-02-boerne-boys-basketball-vs-champion"
   },
   {
    "title": "Champion girls soccer at South San",
@@ -5591,6 +5547,17 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
+   "id": "2027-02-07-galentine-s-at-tapatio-springs",
+   "category": "fest",
+   "title": "Galentine's at Tapatio Springs",
+   "startDate": "2027-02-07",
+   "startTime": "09:00",
+   "endTime": "13:00",
+   "location": "La Cascada Table & Bar @ La Cascada Table & Bar, 1 Resort Way, Boerne",
+   "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/creative-vintage-breakfast-with-coffee-fruits-1-1_lBo2.jpg' /></div><div style='font-family:…",
+   "sourceURL": "https://events.timely.fun/e6hnx1k2/event/galentines-at-tapatio-springs?instance_id=20270207090000"
+  },
+  {
    "id": "2027-02-07-utsa-bb-vs-rice",
    "category": "utsa-bb",
    "title": "UTSA vs. Rice",
@@ -5673,20 +5640,6 @@
    "tv": "ESPN"
   },
   {
-   "title": "Boerne boys basketball at Harlandale",
-   "startDate": "2027-02-09",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "HARLANDALE ISD MULTI-CENTER",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "startTime": "18:30",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2027-02-09-boerne-boys-basketball-at-harlandale"
-  },
-  {
    "title": "Boerne boys soccer at Champion",
    "startDate": "2027-02-09",
    "tag": "Away",
@@ -5699,6 +5652,20 @@
    ],
    "audience": "local",
    "id": "sch-boerne-hs-2027-02-09-boerne-boys-soccer-at-champion"
+  },
+  {
+   "title": "Boerne boys basketball at Harlandale",
+   "startDate": "2027-02-09",
+   "tag": "Away",
+   "category": "hs-basketball",
+   "location": "HARLANDALE ISD MULTI-CENTER",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "startTime": "18:30",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-09-boerne-boys-basketball-at-harlandale"
   },
   {
    "title": "Boerne girls soccer vs. Champion",
@@ -7018,6 +6985,58 @@
    "tv": "MavsTV+ or League Pass"
   },
   {
+   "title": "Boerne girls softball at Dripping Springs Tournament",
+   "startDate": "2027-02-27",
+   "tag": "Away",
+   "category": "hs-baseball",
+   "location": "Dripping Springs High School",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-27-boerne-girls-softball-at-dripping-springs-tournament"
+  },
+  {
+   "title": "Boerne tennis at Neisd Invitational",
+   "startDate": "2027-02-27",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "BLOSSOM ATHLETIC COMPLEX",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
+   "tags": [
+    "school:boerne-hs"
+   ],
+   "audience": "local",
+   "id": "sch-boerne-hs-2027-02-27-boerne-tennis-at-neisd-invitational"
+  },
+  {
+   "title": "Champion tennis at North East Isd Invitational",
+   "startDate": "2027-02-27",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "BLOSSOM ATHLETIC COMPLEX",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-27-champion-tennis-at-north-east-isd-invitational"
+  },
+  {
+   "title": "Champion golf at State Preview",
+   "startDate": "2027-02-27",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "LEGACY HILLS GOLF CLUB",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-27-champion-golf-at-state-preview"
+  },
+  {
    "title": "Shining Stars Dance Competition -Crowdpleasers @ Dripping Springs",
    "startDate": "2027-02-27",
    "location": "Boerne Middle School North",
@@ -7053,6 +7072,20 @@
    "tag": "Away",
    "tv": "Apple TV",
    "sourceURL": "https://www.austinfc.com/news/austin-fc-announces-2027-mls-sprint-season-schedule"
+  },
+  {
+   "title": "Champion track & field at Smithson Valley Ranger Meet",
+   "startDate": "2027-02-27",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "SMITHSON VALLEY RANGER STADIUM",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5305&Mt=0",
+   "startTime": "16:00",
+   "tags": [
+    "school:champion-hs"
+   ],
+   "audience": "local",
+   "id": "sch-champion-hs-2027-02-27-champion-track-field-at-smithson-valley-ranger-meet"
   },
   {
    "id": "2027-02-27-utsa-bb-at-north-texas",
@@ -9426,40 +9459,56 @@
  ],
  "notices": [
   {
-   "id": "boerne-pet-50010419",
+   "id": "boerne-pet-50282766",
    "kind": "pets",
-   "title": "Adoptable: Beetlejuice, Domestic Longhair/Havana Brown",
-   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Sidney, 7-month-old mixed breed (medium)",
+   "detail": "Male dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/50010419-boerne-texas-cat",
+   "url": "https://www.adoptapet.com/pet/50282766-boerne-texas-mixed-breed-medium-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-29",
-   "asOf": "2026-12-28",
+   "until": "2026-12-30",
+   "asOf": "2026-12-29",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-50029171",
+   "id": "boerne-pet-50306878",
    "kind": "pets",
-   "title": "Adoptable: Russet, 5-month-old Domestic Shorthair",
-   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Bane, 3-year-old dachshund/labrador retriever",
+   "detail": "Male dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/50029171-boerne-texas-cat",
+   "url": "https://www.adoptapet.com/pet/50306878-boerne-texas-dachshund-labrador-retriever-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-29",
-   "asOf": "2026-12-28",
+   "until": "2026-12-30",
+   "asOf": "2026-12-29",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-50081266",
+   "id": "boerne-pet-50378141",
    "kind": "pets",
-   "title": "Adoptable: Jewel, 5-month-old Domestic Shorthair",
-   "detail": "Female cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Glock, 3-year-old american pit bull terrier",
+   "detail": "Male dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/50081266-boerne-texas-cat",
+   "url": "https://www.adoptapet.com/pet/50378141-boerne-texas-american-pit-bull-terrier-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-29",
-   "asOf": "2026-12-28",
+   "until": "2026-12-30",
+   "asOf": "2026-12-29",
    "collector": "civic"
+  },
+  {
+   "id": "boerne-school-cibolo-creek-es-planned-2027-01-05",
+   "kind": "school",
+   "title": "No school Jan 5 (Cibolo Creek ES)",
+   "detail": "Cibolo Creek ES calendar: no school Jan 5. (Student Holiday/Teacher Exchange)",
+   "level": "info",
+   "url": "https://cces.boerneisd.net/",
+   "source": "Cibolo Creek ES campus calendar",
+   "asOf": "2026-12-29",
+   "until": "2027-01-05",
+   "tags": [
+    "school:cibolo-creek-es"
+   ],
+   "audience": "local",
+   "collector": "schools_trash"
   },
   {
    "id": "boerne-trash-news-holiday-trash-and-recycling-schedule-for-boerne-wm",
@@ -9469,7 +9518,7 @@
    "level": "info",
    "url": "https://myboernenews.com/holiday-trash-and-recycling-schedule-for-boerne-wm-customers-2/",
    "source": "City of Boerne",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-01-04",
    "collector": "schools_trash"
   },
@@ -9481,7 +9530,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/1947/Water-Restrictions",
    "source": "City of Boerne (Boerne Utilities)",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -9505,7 +9554,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/FAQ.aspx?QID=66",
    "source": "City of Boerne",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-01-01",
    "collector": "utilities"
   }
