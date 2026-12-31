@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "timeZone": "America/Chicago",
  "title": "New Braunfels Event Calendar",
  "city": {
@@ -3368,61 +3368,6 @@
    "sourceURL": "https://gruenehall.com/event/two-ton-tuesday-holiday-show-7/"
   },
   {
-   "title": "New Braunfels boys basketball at Hays Tournament",
-   "startDate": "2026-12-30",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Hays HS",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=2647",
-   "tags": [
-    "school:new-braunfels-hs"
-   ],
-   "audience": "local",
-   "id": "sch-new-braunfels-hs-2026-12-30-new-braunfels-boys-basketball-at-hays-tournament"
-  },
-  {
-   "title": "Canyon wrestling at Reagan Dual Matches",
-   "startDate": "2026-12-30",
-   "tag": "Away",
-   "category": "hs-sports",
-   "location": "Reagan High School",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
-   "startTime": "09:00",
-   "tags": [
-    "school:canyon-hs"
-   ],
-   "audience": "local",
-   "id": "sch-canyon-hs-2026-12-30-canyon-wrestling-at-reagan-dual-matches"
-  },
-  {
-   "title": "Long Creek boys basketball at Akins",
-   "startDate": "2026-12-30",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Open Date",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
-   "startTime": "10:30",
-   "tags": [
-    "school:long-creek-hs"
-   ],
-   "audience": "local",
-   "id": "sch-long-creek-hs-2026-12-30-long-creek-boys-basketball-at-akins"
-  },
-  {
-   "title": "Long Creek boys basketball at Deer Park",
-   "startDate": "2026-12-30",
-   "tag": "Away",
-   "category": "hs-basketball",
-   "location": "Open Date",
-   "sourceURL": "https://app.rankone.com/Schedules/iCalFeed.aspx?P=0&D=00A83BA0-61D5-48DF-9AF9-48E7C4B9A71C&S=7400",
-   "startTime": "16:30",
-   "tags": [
-    "school:long-creek-hs"
-   ],
-   "audience": "local",
-   "id": "sch-long-creek-hs-2026-12-30-long-creek-boys-basketball-at-deer-park"
-  },
-  {
    "id": "2026-12-30-cody-canada-the-departed",
    "category": "music",
    "title": "Cody Canada & The Departed",
@@ -3431,17 +3376,6 @@
    "location": "Gruene Hall, 1281 Gruene Rd",
    "description": "Doors: 7pm Opener: Reed Brothers 8pm Cody Canada & The Departed: 9:30pm",
    "sourceURL": "https://gruenehall.com/event/cody-canada-the-departed-6/"
-  },
-  {
-   "id": "2026-12-30-rockets-at-warriors",
-   "category": "rockets",
-   "title": "Rockets at Warriors",
-   "startDate": "2026-12-30",
-   "startTime": "21:00",
-   "location": "San Francisco",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
    "title": "New Braunfels girls soccer at SCUC Tournament",
@@ -3600,17 +3534,6 @@
    "sourceURL": "https://www.visitnbtx.com/events/x-factory-at-krauses-cafe"
   },
   {
-   "id": "2027-01-01-rockets-vs-mavericks",
-   "category": "rockets",
-   "title": "Rockets vs. Mavericks",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-01-01-mavs-at-rockets",
    "category": "mavs",
    "title": "Mavericks at Rockets",
@@ -3620,6 +3543,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-01-01-rockets-vs-mavericks",
+   "category": "rockets",
+   "title": "Rockets vs. Mavericks",
+   "startDate": "2027-01-01",
+   "startTime": "19:30",
+   "location": "Toyota Center, Houston",
+   "tag": "Home",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-01-01-red-iron-push",
@@ -8170,17 +8104,6 @@
    "startTime": "13:00"
   },
   {
-   "id": "2027-01-31-rockets-at-mavericks",
-   "category": "rockets",
-   "title": "Rockets at Mavericks",
-   "startDate": "2027-01-31",
-   "startTime": "19:30",
-   "location": "Dallas",
-   "tag": "Away",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
    "id": "2027-01-31-mavs-vs-rockets",
    "category": "mavs",
    "title": "Mavericks vs. Rockets",
@@ -8190,6 +8113,17 @@
    "tag": "Home",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-01-31-rockets-at-mavericks",
+   "category": "rockets",
+   "title": "Rockets at Mavericks",
+   "startDate": "2027-01-31",
+   "startTime": "19:30",
+   "location": "Dallas",
+   "tag": "Away",
+   "tv": "NBC",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
    "id": "2027-02-01-bret-graham",
@@ -8373,20 +8307,6 @@
    "id": "sch-canyon-hs-2027-02-02-canyon-girls-soccer-vs-wagner-thunderbirds"
   },
   {
-   "title": "Canyon boys soccer at Wagner Thunderbirds",
-   "startDate": "2027-02-02",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Wagner HS",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
-   "startTime": "19:00",
-   "tags": [
-    "school:canyon-hs"
-   ],
-   "audience": "local",
-   "id": "sch-canyon-hs-2027-02-02-canyon-boys-soccer-at-wagner-thunderbirds"
-  },
-  {
    "title": "Canyon girls softball at Smithson Valley Rangers",
    "startDate": "2027-02-02",
    "tag": "Away",
@@ -8399,6 +8319,20 @@
    ],
    "audience": "local",
    "id": "sch-canyon-hs-2027-02-02-canyon-girls-softball-at-smithson-valley-rangers"
+  },
+  {
+   "title": "Canyon boys soccer at Wagner Thunderbirds",
+   "startDate": "2027-02-02",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Wagner HS",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-02-02-canyon-boys-soccer-at-wagner-thunderbirds"
   },
   {
    "title": "Davenport boys soccer vs. Marble Falls",
@@ -12045,6 +11979,19 @@
    "id": "sch-voss-farms-es-2027-03-01-spring-school-pictures"
   },
   {
+   "title": "Canyon powerlifting at GIRLS- Regionals",
+   "startDate": "2027-03-01",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "GIRLS- Regionals",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=9A2BC5C8-0EE5-45D9-8A26-0970995E25C8&S=657&Mt=0",
+   "tags": [
+    "school:canyon-hs"
+   ],
+   "audience": "local",
+   "id": "sch-canyon-hs-2027-03-01-canyon-powerlifting-at-girls-regionals"
+  },
+  {
    "title": "NBMS Choir - 6th Grade Concert, Cafe",
    "startDate": "2027-03-01",
    "startTime": "18:30",
@@ -12917,17 +12864,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-19-rockets-at-pelicans",
-   "category": "rockets",
-   "title": "Rockets at Pelicans",
-   "startDate": "2027-03-19",
-   "startTime": "19:00",
-   "location": "New Orleans",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-03-19-mavs-at-spurs",
    "category": "mavs",
    "title": "Mavericks at Spurs",
@@ -12937,6 +12873,17 @@
    "tag": "Away",
    "tv": "NBA TV",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-03-19-rockets-at-pelicans",
+   "category": "rockets",
+   "title": "Rockets at Pelicans",
+   "startDate": "2027-03-19",
+   "startTime": "19:00",
+   "location": "New Orleans",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-03-19-stoney-larue",
@@ -14188,17 +14135,6 @@
    "tv": "DAZN"
   },
   {
-   "id": "2027-04-11-rockets-at-timberwolves",
-   "category": "rockets",
-   "title": "Rockets at Timberwolves",
-   "startDate": "2027-04-11",
-   "startTime": "19:30",
-   "location": "Minneapolis",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-04-11-mavs-vs-grizzlies",
    "category": "mavs",
    "title": "Mavericks vs. Grizzlies",
@@ -14208,6 +14144,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-04-11-rockets-at-timberwolves",
+   "category": "rockets",
+   "title": "Rockets at Timberwolves",
+   "startDate": "2027-04-11",
+   "startTime": "19:30",
+   "location": "Minneapolis",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-04-12-design-review-and-compliance-workshop",
@@ -14927,30 +14874,6 @@
  ],
  "notices": [
   {
-   "id": "nb-pet-78431",
-   "kind": "pets",
-   "title": "Adoptable: Meeny, young adult Domestic Short Hair",
-   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
-   "level": "info",
-   "url": "https://hsnba.org/listing/78431-meeny-nfc202612395/",
-   "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-31",
-   "asOf": "2026-12-30",
-   "collector": "civic"
-  },
-  {
-   "id": "nb-pet-78432",
-   "kind": "pets",
-   "title": "Adoptable: Miny, young adult Domestic Short Hair",
-   "detail": "Cat available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
-   "level": "info",
-   "url": "https://hsnba.org/listing/78432-miny-nfc202612396/",
-   "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-31",
-   "asOf": "2026-12-30",
-   "collector": "civic"
-  },
-  {
    "id": "nb-pet-78443",
    "kind": "pets",
    "title": "Adoptable: Krampus, young adult Domestic Short Hair",
@@ -14958,19 +14881,43 @@
    "level": "info",
    "url": "https://hsnba.org/listing/78443-krampus-nfc202612402/",
    "source": "Humane Society of the New Braunfels Area",
-   "until": "2026-12-31",
-   "asOf": "2026-12-30",
+   "until": "2027-01-01",
+   "asOf": "2026-12-31",
    "collector": "civic"
   },
   {
-   "id": "new-braunfels-school-comal-isd-planned-2026-12-30",
+   "id": "nb-pet-78446",
+   "kind": "pets",
+   "title": "Adoptable: Blot, young adult cattle dog/heeler",
+   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "level": "info",
+   "url": "https://hsnba.org/listing/78446-blot-nfd202612403/",
+   "source": "Humane Society of the New Braunfels Area",
+   "until": "2027-01-01",
+   "asOf": "2026-12-31",
+   "collector": "civic"
+  },
+  {
+   "id": "nb-pet-78448",
+   "kind": "pets",
+   "title": "Adoptable: Ladybug, Labrador Retriever/Pit Bull Terrier",
+   "detail": "Dog available for adoption at HSNBA, 3353 Morningside Dr. Photos and adoption steps are on the listing.",
+   "level": "info",
+   "url": "https://hsnba.org/listing/78448-ladybug-nfd202612404/",
+   "source": "Humane Society of the New Braunfels Area",
+   "until": "2027-01-01",
+   "asOf": "2026-12-31",
+   "collector": "civic"
+  },
+  {
+   "id": "new-braunfels-school-comal-isd-planned-2026-12-31",
    "kind": "school",
-   "title": "No school Dec 30 to Jan 4 (Comal ISD)",
-   "detail": "Comal ISD calendar: no school Dec 30 to Jan 4. (Winter Break; Student Holiday)",
+   "title": "No school Dec 31 to Jan 4 (Comal ISD)",
+   "detail": "Comal ISD calendar: no school Dec 31 to Jan 4. (Winter Break; Student Holiday)",
    "level": "info",
    "url": "https://www.comalisd.org/apps/events/46144767/",
    "source": "Comal ISD",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "until": "2027-01-04",
    "tags": [
     "district:comal-isd"
@@ -14979,14 +14926,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "new-braunfels-school-nbisd-planned-2026-12-30",
+   "id": "new-braunfels-school-nbisd-planned-2026-12-31",
    "kind": "school",
-   "title": "No school Dec 30 to Jan 4 (NBISD)",
-   "detail": "NBISD calendar: no school Dec 30 to Jan 4. (Holiday Break (no school); Student Holiday / Staff Work Day)",
+   "title": "No school Dec 31 to Jan 4 (NBISD)",
+   "detail": "NBISD calendar: no school Dec 31 to Jan 4. (Holiday Break (no school); Student Holiday / Staff Work Day)",
    "level": "info",
    "url": "https://nbisd.org/wp-content/uploads/2026/03/26-27-School-Calendar-English-1-30-26-9-weeks.pdf",
    "source": "NBISD",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "until": "2027-01-04",
    "tags": [
     "district:nbisd"
@@ -15002,7 +14949,7 @@
    "level": "info",
    "url": "https://newbraunfels.gov/holidaytrash",
    "source": "City of New Braunfels",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "until": "2027-01-11",
    "collector": "schools_trash"
   },
@@ -15014,7 +14961,7 @@
    "level": "warn",
    "url": "https://www.nbutexas.com/current-drought-stage/",
    "source": "New Braunfels Utilities",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -15038,7 +14985,7 @@
    "level": "warn",
    "url": "https://www.newbraunfels.gov/313/Fire-Marshals-Office",
    "source": "New Braunfels Fire Marshal's Office",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "until": "2027-01-01",
    "collector": "utilities"
   }
@@ -15108,19 +15055,19 @@
    "url": "https://data.texas.gov/Government-and-Taxes/TABC-License-Information/7hf9-qc9f"
   },
   {
-   "name": "Gruene Saloon",
-   "kind": "bar",
-   "address": "1254 Gruene Rd",
-   "since": "2026-12-01",
-   "source": "Texas Comptroller sales-tax permits and Texas Alcoholic Beverage Commission",
-   "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
-  },
-  {
    "name": "Spotlight Concessions",
    "kind": "bar",
    "address": "278 W San Antonio St",
    "since": "2026-12-01",
    "source": "Texas Comptroller sales-tax permits",
+   "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
+  },
+  {
+   "name": "Gruene Saloon",
+   "kind": "bar",
+   "address": "1254 Gruene Rd",
+   "since": "2026-12-01",
+   "source": "Texas Comptroller sales-tax permits and Texas Alcoholic Beverage Commission",
    "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
   },
   {
@@ -15172,6 +15119,14 @@
    "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
   },
   {
+   "name": "Menchie's Frozen Yogurt - New Braunfels, Tx",
+   "kind": "quick bite",
+   "address": "323 Creekside Xing",
+   "since": "2026-09-30",
+   "source": "Texas Comptroller sales-tax permits",
+   "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
+  },
+  {
    "name": "Sip Society - Daiquiri Depot",
    "kind": "restaurant",
    "address": "857 S Tx-46",
@@ -15184,14 +15139,6 @@
    "kind": "coffee & treats",
    "address": "2292 Sophie Ln",
    "since": "2026-09-15",
-   "source": "Texas Comptroller sales-tax permits",
-   "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
-  },
-  {
-   "name": "Terry Black's Barbecue New Braunfels",
-   "kind": "quick bite",
-   "address": "1310 E Common St",
-   "since": "2026-09-14",
    "source": "Texas Comptroller sales-tax permits",
    "url": "https://data.texas.gov/Government-and-Taxes/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
   }
