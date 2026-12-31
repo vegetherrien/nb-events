@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "timeZone": "America/Chicago",
  "title": "Boerne Event Calendar",
  "city": {
@@ -2200,19 +2200,6 @@
    "sourceURL": "https://theboernelife.com/events/holiday-open-gym-at-the-little-gym-of-boerne/2026-12-29/"
   },
   {
-   "title": "Boerne boys soccer at Alamo Heights Bruce Fink…",
-   "startDate": "2026-12-30",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Alamo Heights Bruce Fink…",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=01118F4F-56CF-4098-98B8-373A1B3CC6C5&S=5304&Mt=0",
-   "tags": [
-    "school:boerne-hs"
-   ],
-   "audience": "local",
-   "id": "sch-boerne-hs-2026-12-30-boerne-boys-soccer-at-alamo-heights-bruce-fink"
-  },
-  {
    "id": "2026-12-30-holiday-open-gym-at-the-little-gym-of-boerne",
    "category": "holiday",
    "title": "Holiday Open Gym at The Little Gym of Boerne",
@@ -2233,17 +2220,6 @@
    "location": "248 North Main Chateau @ 248 North Main Street, Boerne",
    "description": "<div class='ai1ec-event-avatar alignleft timely'><img src='https://timelyapp-prod.s3.us-west-2.amazonaws.com/images/54730033/Cupcake%20Wars_HRcS.jpg' /></div><p style='line-height:90%;margin-top:10pt;margin-bottom:0pt…",
    "sourceURL": "https://events.timely.fun/e6hnx1k2/event/winter-break-social-club-cupcake-wars?instance_id=20261230110000"
-  },
-  {
-   "id": "2026-12-30-rockets-at-warriors",
-   "category": "rockets",
-   "title": "Rockets at Warriors",
-   "startDate": "2026-12-30",
-   "startTime": "21:00",
-   "location": "San Francisco",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
    "title": "Boerne girls soccer at Northside Isd Tournament",
@@ -2420,17 +2396,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-01-01-rockets-vs-mavericks",
-   "category": "rockets",
-   "title": "Rockets vs. Mavericks",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-01-01-mavs-at-rockets",
    "category": "mavs",
    "title": "Mavericks at Rockets",
@@ -2440,6 +2405,17 @@
    "tag": "Away",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-01-01-rockets-vs-mavericks",
+   "category": "rockets",
+   "title": "Rockets vs. Mavericks",
+   "startDate": "2027-01-01",
+   "startTime": "19:30",
+   "location": "Toyota Center, Houston",
+   "tag": "Home",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "title": "Boerne girls soccer at Northside Isd Tournament",
@@ -4830,17 +4806,6 @@
    "startTime": "13:00"
   },
   {
-   "id": "2027-01-31-rockets-at-mavericks",
-   "category": "rockets",
-   "title": "Rockets at Mavericks",
-   "startDate": "2027-01-31",
-   "startTime": "19:30",
-   "location": "Dallas",
-   "tag": "Away",
-   "tv": "NBC",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
-  },
-  {
    "id": "2027-01-31-mavs-vs-rockets",
    "category": "mavs",
    "title": "Mavericks vs. Rockets",
@@ -4850,6 +4815,17 @@
    "tag": "Home",
    "tv": "NBC",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-01-31-rockets-at-mavericks",
+   "category": "rockets",
+   "title": "Rockets at Mavericks",
+   "startDate": "2027-01-31",
+   "startTime": "19:30",
+   "location": "Dallas",
+   "tag": "Away",
+   "tv": "NBC",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/"
   },
   {
    "id": "2027-02-01-spurs-at-warriors",
@@ -7894,17 +7870,6 @@
    "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
   },
   {
-   "id": "2027-03-19-rockets-at-pelicans",
-   "category": "rockets",
-   "title": "Rockets at Pelicans",
-   "startDate": "2027-03-19",
-   "startTime": "19:00",
-   "location": "New Orleans",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-03-19-mavs-at-spurs",
    "category": "mavs",
    "title": "Mavericks at Spurs",
@@ -7914,6 +7879,17 @@
    "tag": "Away",
    "tv": "NBA TV",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/"
+  },
+  {
+   "id": "2027-03-19-rockets-at-pelicans",
+   "category": "rockets",
+   "title": "Rockets at Pelicans",
+   "startDate": "2027-03-19",
+   "startTime": "19:00",
+   "location": "New Orleans",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "title": "TECA Color Guard Contest @ NISD Sport Gym",
@@ -8879,17 +8855,6 @@
    "tv": "DAZN"
   },
   {
-   "id": "2027-04-11-rockets-at-timberwolves",
-   "category": "rockets",
-   "title": "Rockets at Timberwolves",
-   "startDate": "2027-04-11",
-   "startTime": "19:30",
-   "location": "Minneapolis",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
-  },
-  {
    "id": "2027-04-11-mavs-vs-grizzlies",
    "category": "mavs",
    "title": "Mavericks vs. Grizzlies",
@@ -8899,6 +8864,17 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "MavsTV+ or League Pass"
+  },
+  {
+   "id": "2027-04-11-rockets-at-timberwolves",
+   "category": "rockets",
+   "title": "Rockets at Timberwolves",
+   "startDate": "2027-04-11",
+   "startTime": "19:30",
+   "location": "Minneapolis",
+   "tag": "Away",
+   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
+   "tv": "Space City Home Network"
   },
   {
    "id": "2027-04-13-rangers-at-reds",
@@ -9377,39 +9353,39 @@
  ],
  "notices": [
   {
-   "id": "boerne-pet-50461009",
+   "id": "boerne-pet-41357499",
    "kind": "pets",
-   "title": "Adoptable: Kanata, 1-year-old chihuahua",
+   "title": "Adoptable: Matilda, young maltese",
    "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/50461009-boerne-texas-chihuahua-mix",
+   "url": "https://www.adoptapet.com/pet/41357499-boerne-texas-maltese-mix",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-31",
-   "asOf": "2026-12-30",
+   "until": "2027-01-01",
+   "asOf": "2026-12-31",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-41138855",
+   "id": "boerne-pet-41371359",
    "kind": "pets",
-   "title": "Adoptable: Zoe, adult terrier (unknown type, small)",
-   "detail": "Female dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Kane, kitten Siamese/Domestic Shorthair",
+   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/41138855-boerne-texas-terrier-unknown-type-small-mix",
+   "url": "https://www.adoptapet.com/pet/41371359-boerne-texas-cat",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-31",
-   "asOf": "2026-12-30",
+   "until": "2027-01-01",
+   "asOf": "2026-12-31",
    "collector": "civic"
   },
   {
-   "id": "boerne-pet-41290471",
+   "id": "boerne-pet-49477466",
    "kind": "pets",
-   "title": "Adoptable: Brownie, puppy american pit bull terrier",
-   "detail": "Male dog available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
+   "title": "Adoptable: Many Moons, 10-year-old American Shorthair",
+   "detail": "Male cat available for adoption at City of Boerne Animal Shelter, 330 S. Esser Rd. Photos and adoption steps are on the listing.",
    "level": "info",
-   "url": "https://www.adoptapet.com/pet/41290471-boerne-texas-american-pit-bull-terrier-mix",
+   "url": "https://www.adoptapet.com/pet/49477466-boerne-texas-cat",
    "source": "City of Boerne Animal Shelter (Adopt-a-Pet)",
-   "until": "2026-12-31",
-   "asOf": "2026-12-30",
+   "until": "2027-01-01",
+   "asOf": "2026-12-31",
    "collector": "civic"
   },
   {
@@ -9420,7 +9396,7 @@
    "level": "info",
    "url": "https://cces.boerneisd.net/",
    "source": "Cibolo Creek ES campus calendar",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "until": "2027-01-05",
    "tags": [
     "school:cibolo-creek-es"
@@ -9436,7 +9412,7 @@
    "level": "info",
    "url": "https://myboernenews.com/holiday-trash-and-recycling-schedule-for-boerne-wm-customers-2/",
    "source": "City of Boerne",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "until": "2027-01-04",
    "collector": "schools_trash"
   },
@@ -9448,7 +9424,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/1947/Water-Restrictions",
    "source": "City of Boerne (Boerne Utilities)",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "waterDays": {
     "0": "Monday",
     "1": "Monday",
@@ -9472,7 +9448,7 @@
    "level": "warn",
    "url": "https://www.ci.boerne.tx.us/FAQ.aspx?QID=66",
    "source": "City of Boerne",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "until": "2027-01-01",
    "collector": "utilities"
   }
