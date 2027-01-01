@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -860,53 +860,6 @@
    "featured": true
   },
   {
-   "title": "Winter Break",
-   "startDate": "2026-12-31",
-   "location": "All campuses",
-   "sourceURL": "https://guyerhs.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "district:denton-isd"
-   ],
-   "audience": "local",
-   "id": "sch-denton-isd-2026-12-31-winter-break"
-  },
-  {
-   "title": "Guyer boys soccer at Jackson Prep",
-   "startDate": "2026-12-31",
-   "tag": "Away",
-   "category": "hs-soccer",
-   "location": "Jackson Prep",
-   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
-   "startTime": "10:00",
-   "tags": [
-    "school:guyer-hs"
-   ],
-   "audience": "local",
-   "id": "sch-guyer-hs-2026-12-31-guyer-boys-soccer-at-jackson-prep"
-  },
-  {
-   "id": "2026-12-31-spurs-at-hornets",
-   "category": "spurs",
-   "title": "Spurs at Hornets",
-   "startDate": "2026-12-31",
-   "startTime": "12:00",
-   "location": "Spectrum Center, Charlotte",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
-  },
-  {
-   "id": "2026-12-31-meangreen-bb-at-wichita-state",
-   "category": "meangreen-bb",
-   "title": "Mean Green at Wichita State",
-   "startDate": "2026-12-31",
-   "location": "Charles Koch Arena, Wichita",
-   "tag": "Away",
-   "sourceURL": "https://meangreensports.com/sports/mens-basketball/schedule",
-   "startTime": "19:00"
-  },
-  {
    "id": "2027-01-01-breakfast-with-santa-mrs-claus-i-denton-woman-s-club",
    "category": "holiday",
    "title": "Breakfast with Santa & Mrs Claus I Denton Woman’s Club",
@@ -932,6 +885,18 @@
    "location": "Slick City Action Park, 2434 S. I-35E, Denton",
    "description": "Start 2027 with a glow at Slick City Action Park! Join us on Friday, January 1, from 8:00 PM to 10:00 PM for an exciting Neon Night celebration filled with colorful lights, high-energy fun, and unforgettable memories.…",
    "sourceURL": "https://www.discoverdenton.com/event/neon-night/12675/"
+  },
+  {
+   "title": "Winter Break",
+   "startDate": "2027-01-01",
+   "location": "All campuses",
+   "sourceURL": "https://guyerhs.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "district:denton-isd"
+   ],
+   "audience": "local",
+   "id": "sch-denton-isd-2027-01-01-winter-break"
   },
   {
    "id": "2027-01-01-spurs-at-wizards",
@@ -2339,6 +2304,15 @@
    "id": "sch-lake-dallas-es-2027-01-21-lde-2nd-grade-dance-expo-open-house"
   },
   {
+   "id": "2027-01-22-adults-only-slide-into-to-2027",
+   "category": "fest",
+   "title": "Adults Only: Slide Into to 2027",
+   "startDate": "2027-01-22",
+   "location": "Slick City Action Park, 2434 S. I-35E, Denton",
+   "description": "Who says kids get to have all the fun? Start 2027 with a night of big slides, great music, and nonstop excitement at Slick City Action Park in Denton! Join us on January 22 from 8 PM to 10 PM for an exciting 18+ Adult…",
+   "sourceURL": "https://www.discoverdenton.com/event/adults-only%3a-slide-into-to-2027/12679/"
+  },
+  {
    "title": "NTCA Winterguard Contest (Host)",
    "startDate": "2027-01-22",
    "startTime": "15:30",
@@ -2885,6 +2859,15 @@
    "tag": "Away",
    "sourceURL": "https://meangreensports.com/sports/mens-basketball/schedule",
    "startTime": "19:00"
+  },
+  {
+   "id": "2027-01-29-little-slider-club-winter-wonderland",
+   "category": "fest",
+   "title": "Little Slider Club: Winter Wonderland",
+   "startDate": "2027-01-29",
+   "location": "Slick City Action Park, 2434 S. I-35E, Denton",
+   "description": "Snowflakes, slides, and smiles! Get ready for a magical morning of winter-themed fun at Slick City Action Park in Denton! Join us on Friday, January 29, from 9 AM to 10 AM for our special Little Sliders Club: Winter W…",
+   "sourceURL": "https://www.discoverdenton.com/event/little-slider-club%3a-winter-wonderland/12680/"
   },
   {
    "title": "LDE Leadership Assembly",
@@ -4331,6 +4314,20 @@
    "id": "sch-lake-dallas-ms-2027-02-23-track-krum"
   },
   {
+   "title": "Chick-fil-A Spirit Night with 1st Grade",
+   "startDate": "2027-02-23",
+   "startTime": "06:00",
+   "endTime": "21:30",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2027-02-23-chick-fil-a-spirit-night-with-1st-grade"
+  },
+  {
    "title": "Band Chamber Concert",
    "startDate": "2027-02-23",
    "startTime": "18:30",
@@ -4696,6 +4693,20 @@
    "startTime": "18:00"
   },
   {
+   "title": "Guyer girls soccer vs. Little Elm Lady Lobos",
+   "startDate": "2027-03-02",
+   "tag": "Home",
+   "category": "hs-soccer",
+   "location": "Guyer High (Football/Track)",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "19:00",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2027-03-02-guyer-girls-soccer-vs-little-elm-lady-lobos"
+  },
+  {
    "id": "2027-03-02-mavs-vs-warriors",
    "category": "mavs",
    "title": "Mavericks vs. Warriors",
@@ -4705,6 +4716,20 @@
    "tag": "Home",
    "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
    "tv": "KFAA 29 or MavsTV+"
+  },
+  {
+   "title": "Guyer boys soccer at Little Elm Lobos",
+   "startDate": "2027-03-02",
+   "tag": "Away",
+   "category": "hs-soccer",
+   "location": "Little Elm Lobos",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=730FD002-2D34-4C63-8FFD-03CCDD940EFB&S=54&Mt=0",
+   "startTime": "19:30",
+   "tags": [
+    "school:guyer-hs"
+   ],
+   "audience": "local",
+   "id": "sch-guyer-hs-2027-03-02-guyer-boys-soccer-at-little-elm-lobos"
   },
   {
    "title": "Band UIL Concert & Sightreading Eval. @ Krum",
@@ -5938,6 +5963,20 @@
    "tv": "Space City Home Network"
   },
   {
+   "title": "LDHS Band UIL C&SR Evaluation (Hold for Approval)",
+   "startDate": "2027-04-01",
+   "startTime": "09:00",
+   "endTime": "15:00",
+   "location": "Lake Dallas High School",
+   "sourceURL": "https://ldhs.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-04-01-ldhs-band-uil-c-sr-evaluation-hold-for-approval"
+  },
+  {
    "id": "2027-04-01-rangers-vs-athletics",
    "category": "rangers",
    "title": "Rangers vs. Athletics",
@@ -5946,6 +5985,34 @@
    "tag": "Home",
    "sourceURL": "https://www.mlb.com/rangers/schedule",
    "startTime": "16:10"
+  },
+  {
+   "title": "Shady Shores Elementary School's Hosts Family Night",
+   "startDate": "2027-04-01",
+   "startTime": "17:30",
+   "endTime": "19:00",
+   "location": "Shady Shores Elementary",
+   "sourceURL": "https://sse.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:shady-shores-es"
+   ],
+   "audience": "local",
+   "id": "sch-shady-shores-es-2027-04-01-shady-shores-elementary-school-s-hosts-family-nig"
+  },
+  {
+   "title": "LDE 5th Grade Music Showcase & Open House",
+   "startDate": "2027-04-01",
+   "startTime": "18:30",
+   "endTime": "19:30",
+   "location": "Lake Dallas Elementary",
+   "sourceURL": "https://lde.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-es"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-es-2027-04-01-lde-5th-grade-music-showcase-open-house"
   },
   {
    "id": "2027-04-02-astros-at-braves",
@@ -6865,19 +6932,19 @@
    "url": "https://www.corinthtx.gov/CivicAlerts.aspx?aid=28",
    "source": "City of Corinth",
    "until": "2027-01-01",
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "collector": "civic"
   },
   {
-   "id": "corinth-school-denton-isd-planned-2026-12-31",
+   "id": "corinth-school-denton-isd-planned-2027-01-01",
    "kind": "school",
-   "title": "No school Dec 31 (Denton ISD)",
-   "detail": "Denton ISD calendar: no school Dec 31. (Winter Break)",
+   "title": "No school Jan 1 (Denton ISD)",
+   "detail": "Denton ISD calendar: no school Jan 1. (Winter Break)",
    "level": "info",
    "url": "https://guyerhs.dentonisd.org/",
    "source": "Denton ISD",
-   "asOf": "2026-12-31",
-   "until": "2026-12-31",
+   "asOf": "2027-01-01",
+   "until": "2027-01-01",
    "tags": [
     "district:denton-isd"
    ],
@@ -6885,14 +6952,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-es-planned-2026-12-31",
+   "id": "corinth-school-lake-dallas-es-planned-2027-01-01",
    "kind": "school",
-   "title": "No school Dec 31 to Jan 4 (Lake Dallas ES)",
-   "detail": "Lake Dallas ES calendar: no school Dec 31 to Jan 4. (LDE Student Holiday/No School)",
+   "title": "No school Jan 1 to 4 (Lake Dallas ES)",
+   "detail": "Lake Dallas ES calendar: no school Jan 1 to 4. (LDE Student Holiday/No School)",
    "level": "info",
    "url": "https://lde.ldisd.net/",
    "source": "Lake Dallas ES campus calendar",
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-es"
@@ -6901,30 +6968,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-hs-planned-2026-12-31",
+   "id": "corinth-school-lake-dallas-ms-planned-2027-01-01",
    "kind": "school",
-   "title": "No school Dec 31 to Jan 1 (Lake Dallas HS)",
-   "detail": "Lake Dallas HS calendar: no school Dec 31 to Jan 1. (District Closed - Winter Break)",
-   "level": "info",
-   "url": "https://ldhs.ldisd.net/",
-   "source": "Lake Dallas HS campus calendar",
-   "asOf": "2026-12-31",
-   "until": "2027-01-01",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "collector": "schools_trash"
-  },
-  {
-   "id": "corinth-school-lake-dallas-ms-planned-2026-12-31",
-   "kind": "school",
-   "title": "No school Dec 31 to Jan 4 (Lake Dallas MS)",
-   "detail": "Lake Dallas MS calendar: no school Dec 31 to Jan 4. (Winter Break)",
+   "title": "No school Jan 1 to 4 (Lake Dallas MS)",
+   "detail": "Lake Dallas MS calendar: no school Jan 1 to 4. (Winter Break)",
    "level": "info",
    "url": "https://ldms.ldisd.net/",
    "source": "Lake Dallas MS campus calendar",
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-ms"
@@ -6940,7 +6991,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "collector": "utilities"
   },
   {
@@ -6951,7 +7002,7 @@
    "level": "warn",
    "url": "https://www.corinthtx.gov/3233/Fireworks",
    "source": "City of Corinth",
-   "asOf": "2026-12-31",
+   "asOf": "2027-01-01",
    "until": "2027-01-01",
    "collector": "utilities"
   }
