@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "timeZone": "America/Chicago",
  "title": "Corinth Event Calendar",
  "city": {
@@ -802,19 +802,6 @@
    "sourceURL": "https://www.discoverdenton.com/event/christmas-eve-3-course-dinner/12646/"
   },
   {
-   "title": "District Closed - Winter Break",
-   "startDate": "2026-12-28",
-   "endDate": "2027-01-01",
-   "location": "Lake Dallas High School",
-   "sourceURL": "https://ldhs.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-hs"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-hs-2026-12-28-district-closed-winter-break"
-  },
-  {
    "title": "Winter Break",
    "startDate": "2026-12-28",
    "endDate": "2027-01-02",
@@ -826,19 +813,6 @@
    ],
    "audience": "local",
    "id": "sch-lake-dallas-ms-2026-12-28-winter-break"
-  },
-  {
-   "title": "LDE Student Holiday/No School",
-   "startDate": "2026-12-28",
-   "endDate": "2027-01-01",
-   "location": "Lake Dallas Elementary",
-   "sourceURL": "https://lde.ldisd.net/",
-   "category": "school",
-   "tags": [
-    "school:lake-dallas-es"
-   ],
-   "audience": "local",
-   "id": "sch-lake-dallas-es-2026-12-28-lde-student-holiday-no-school"
   },
   {
    "id": "2026-12-29-cash-only-tonys-denton",
@@ -885,51 +859,6 @@
    "location": "Slick City Action Park, 2434 S. I-35E, Denton",
    "description": "Start 2027 with a glow at Slick City Action Park! Join us on Friday, January 1, from 8:00 PM to 10:00 PM for an exciting Neon Night celebration filled with colorful lights, high-energy fun, and unforgettable memories.…",
    "sourceURL": "https://www.discoverdenton.com/event/neon-night/12675/"
-  },
-  {
-   "title": "Winter Break",
-   "startDate": "2027-01-01",
-   "location": "All campuses",
-   "sourceURL": "https://guyerhs.dentonisd.org/",
-   "category": "school",
-   "tags": [
-    "district:denton-isd"
-   ],
-   "audience": "local",
-   "id": "sch-denton-isd-2027-01-01-winter-break"
-  },
-  {
-   "id": "2027-01-01-spurs-at-wizards",
-   "category": "spurs",
-   "title": "Spurs at Wizards",
-   "startDate": "2027-01-01",
-   "startTime": "16:00",
-   "location": "Capital One Arena, Washington",
-   "tag": "Away",
-   "tv": "NBA TV",
-   "sourceURL": "https://www.cbssports.com/nba/teams/SA/san-antonio-spurs/schedule/"
-  },
-  {
-   "id": "2027-01-01-mavs-at-rockets",
-   "category": "mavs",
-   "title": "Mavericks at Rockets",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Houston",
-   "tag": "Away",
-   "sourceURL": "https://www.cbssports.com/nba/teams/DAL/dallas-mavericks/schedule/",
-   "tv": "KFAA 29 or MavsTV+"
-  },
-  {
-   "id": "2027-01-01-rockets-vs-mavericks",
-   "category": "rockets",
-   "title": "Rockets vs. Mavericks",
-   "startDate": "2027-01-01",
-   "startTime": "19:30",
-   "location": "Toyota Center, Houston",
-   "tag": "Home",
-   "sourceURL": "https://www.cbssports.com/nba/teams/HOU/houston-rockets/schedule/",
-   "tv": "Space City Home Network"
   },
   {
    "id": "2027-01-02-start-2027-with-intention-vision-boards-wheel-of-life",
@@ -989,7 +918,7 @@
    "tag": "Home",
    "sourceURL": "https://texaslonghorns.com/sports/mens-basketball/schedule",
    "startTime": "17:00",
-   "tv": "ESPN"
+   "tv": "ESPN2"
   },
   {
    "id": "2027-01-02-mavs-at-hawks",
@@ -4532,6 +4461,18 @@
    "tv": "KFAA 29 or MavsTV+"
   },
   {
+   "title": "Copa Familia GOAL Game Day",
+   "startDate": "2027-02-27",
+   "location": "McNair Elementary",
+   "sourceURL": "https://mcnaires.dentonisd.org/",
+   "category": "school",
+   "tags": [
+    "school:mcnair-es"
+   ],
+   "audience": "local",
+   "id": "sch-mcnair-es-2027-02-27-copa-familia-goal-game-day"
+  },
+  {
    "id": "2027-02-27-austinfc-at-st-louis-city-sc",
    "category": "austinfc",
    "title": "Austin FC at St. Louis CITY SC",
@@ -4743,6 +4684,34 @@
    ],
    "audience": "local",
    "id": "sch-lake-dallas-ms-2027-03-03-band-uil-concert-sightreading-eval-krum"
+  },
+  {
+   "title": "Lake Dallas girls golf at Walk with Legends",
+   "startDate": "2027-03-03",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Tour 18 Golf Club",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-03-03-lake-dallas-girls-golf-at-walk-with-legends"
+  },
+  {
+   "title": "Lake Dallas boys golf at Walk with Legends",
+   "startDate": "2027-03-03",
+   "tag": "Away",
+   "category": "hs-sports",
+   "location": "Tour 18 Golf Club",
+   "sourceURL": "https://app.rankone.com/Schedules/View_Schedule_All_Web.aspx?P=0&D=49C22C3B-F8C8-4316-BB3C-D8F9A4CBD557&S=1245&Mt=0",
+   "startTime": "08:00",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-03-03-lake-dallas-boys-golf-at-walk-with-legends"
   },
   {
    "id": "2027-03-03-austinfc-vs-colorado-rapids",
@@ -6015,6 +5984,20 @@
    "id": "sch-lake-dallas-es-2027-04-01-lde-5th-grade-music-showcase-open-house"
   },
   {
+   "title": "LDE Parent Cafe",
+   "startDate": "2027-04-02",
+   "startTime": "09:00",
+   "endTime": "10:00",
+   "location": "Lake Dallas Elementary",
+   "sourceURL": "https://lde.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-es"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-es-2027-04-02-lde-parent-cafe"
+  },
+  {
    "id": "2027-04-02-astros-at-braves",
    "category": "astros",
    "title": "Astros at Braves",
@@ -6023,6 +6006,20 @@
    "tag": "Away",
    "sourceURL": "https://www.mlb.com/astros/schedule",
    "startTime": "18:15"
+  },
+  {
+   "title": "Highstepper Spring Show",
+   "startDate": "2027-04-02",
+   "startTime": "18:30",
+   "endTime": "21:30",
+   "location": "Lake Dallas High School",
+   "sourceURL": "https://ldhs.ldisd.net/",
+   "category": "school",
+   "tags": [
+    "school:lake-dallas-hs"
+   ],
+   "audience": "local",
+   "id": "sch-lake-dallas-hs-2027-04-02-highstepper-spring-show"
   },
   {
    "id": "2027-04-02-mavs-vs-kings",
@@ -6924,42 +6921,14 @@
  ],
  "notices": [
   {
-   "id": "corinth-road-corinth-2026-holiday-closures-2027-01-01",
-   "kind": "road",
-   "title": "Street closure Fri Jan 1: CORINTH 2026 HOLIDAY CLOSURES",
-   "detail": "Fri Jan 1: City offices will be closed on Friday, January 1, 2027, for the New Year’s Holiday.",
-   "level": "info",
-   "url": "https://www.corinthtx.gov/CivicAlerts.aspx?aid=28",
-   "source": "City of Corinth",
-   "until": "2027-01-01",
-   "asOf": "2027-01-01",
-   "collector": "civic"
-  },
-  {
-   "id": "corinth-school-denton-isd-planned-2027-01-01",
+   "id": "corinth-school-lake-dallas-es-planned-2027-01-04",
    "kind": "school",
-   "title": "No school Jan 1 (Denton ISD)",
-   "detail": "Denton ISD calendar: no school Jan 1. (Winter Break)",
-   "level": "info",
-   "url": "https://guyerhs.dentonisd.org/",
-   "source": "Denton ISD",
-   "asOf": "2027-01-01",
-   "until": "2027-01-01",
-   "tags": [
-    "district:denton-isd"
-   ],
-   "audience": "local",
-   "collector": "schools_trash"
-  },
-  {
-   "id": "corinth-school-lake-dallas-es-planned-2027-01-01",
-   "kind": "school",
-   "title": "No school Jan 1 to 4 (Lake Dallas ES)",
-   "detail": "Lake Dallas ES calendar: no school Jan 1 to 4. (LDE Student Holiday/No School)",
+   "title": "No school Jan 4 (Lake Dallas ES)",
+   "detail": "Lake Dallas ES calendar: no school Jan 4. (LDE Student Holiday/No School)",
    "level": "info",
    "url": "https://lde.ldisd.net/",
    "source": "Lake Dallas ES campus calendar",
-   "asOf": "2027-01-01",
+   "asOf": "2027-01-02",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-es"
@@ -6968,14 +6937,14 @@
    "collector": "schools_trash"
   },
   {
-   "id": "corinth-school-lake-dallas-ms-planned-2027-01-01",
+   "id": "corinth-school-lake-dallas-ms-planned-2027-01-04",
    "kind": "school",
-   "title": "No school Jan 1 to 4 (Lake Dallas MS)",
-   "detail": "Lake Dallas MS calendar: no school Jan 1 to 4. (Winter Break)",
+   "title": "No school Jan 4 (Lake Dallas MS)",
+   "detail": "Lake Dallas MS calendar: no school Jan 4. (Winter Break)",
    "level": "info",
    "url": "https://ldms.ldisd.net/",
    "source": "Lake Dallas MS campus calendar",
-   "asOf": "2027-01-01",
+   "asOf": "2027-01-02",
    "until": "2027-01-04",
    "tags": [
     "school:lake-dallas-ms"
@@ -6991,19 +6960,7 @@
    "level": "info",
    "url": "https://www.corinthtx.gov/3258/Water-Conservation-and-Drought-Contingen",
    "source": "Upper Trinity Regional Water District",
-   "asOf": "2027-01-01",
-   "collector": "utilities"
-  },
-  {
-   "id": "corinth-fireworks",
-   "kind": "fireworks",
-   "title": "Fireworks not allowed in Corinth city limits",
-   "detail": "Official rule: “It is illegal to sell, possess, or discharge fireworks within Corinth city limits.”",
-   "level": "warn",
-   "url": "https://www.corinthtx.gov/3233/Fireworks",
-   "source": "City of Corinth",
-   "asOf": "2027-01-01",
-   "until": "2027-01-01",
+   "asOf": "2027-01-02",
    "collector": "utilities"
   }
  ],
